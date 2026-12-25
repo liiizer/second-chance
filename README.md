@@ -31,3 +31,7 @@ bash lab/run-local.sh lab/intake.py https://github.com/tesseract-ocr/tesseract/i
 ```
 
 站点的 [原始报告](https://liiizer.github.io/second-chance/report.json) 保留每张样本的预期、实际识别文本、底层错误、引擎版本及提交。 [预先排名](https://liiizer.github.io/second-chance/plan.json) 和 [进度日志](https://liiizer.github.io/second-chance/progress.log) 可直接回查。各案例中的原始 issue 及第三方模型适用各自条款。
+
+## 定时研究
+
+[每日扫描](https://github.com/liiizer/second-chance/actions/workflows/scan.yml) 每天北京时间 08:17 扫描 50 个不同历史项目，完整清单和独立复核保存在 [research 分支](https://github.com/liiizer/second-chance/tree/research/maintenance)。[维护规格](maintenance/SPEC.md) 记录采样方式、日报和五日迭代的验收条件。

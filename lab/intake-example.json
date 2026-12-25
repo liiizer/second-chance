@@ -1,0 +1,6 @@
+{
+  "html_url": "https://github.com/tesseract-ocr/tesseract/issues/4370",
+  "created_at": "2024-12-16T17:10:32Z",
+  "title": "Automatic page segmentation misses a single text line",
+  "body": "The reporter used Tesseract 5.3.0 on Debian. The default page segmentation produced no text when the input consisted of one line. An explicit segmentation mode produced a result. This small fixture paraphrases the public issue for offline extraction verification."
+}

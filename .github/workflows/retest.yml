@@ -50,11 +50,18 @@ jobs:
         run: |
           echo "Benchmark log: $GITHUB_WORKSPACE/.runtime/run/progress.log"
           bash lab/run-local.sh lab/experiment.py --run-dir .runtime/run
-      - name: Verify public-issue intake
+      - name: Verify issue extraction and matching offline
         shell: bash
         run: |
-          bash lab/run-local.sh lab/intake.py https://github.com/tesseract-ocr/tesseract/issues/4370 > .runtime/run/intake-example.json
+          bash lab/run-local.sh lab/intake.py https://github.com/tesseract-ocr/tesseract/issues/4370 --issue-json lab/intake-example.json > .runtime/run/intake-example.json
           /usr/bin/python3 -B -c 'import json; d=json.load(open(".runtime/run/intake-example.json")); assert d["status"]=="needs_review" and d["evidence_candidates"] and d["alternatives"]'
+      - name: Verify live public issue intake
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          bash lab/run-local.sh lab/intake.py https://github.com/tesseract-ocr/tesseract/issues/4370 > .runtime/run/intake-live.json
       - name: Save experiment outputs and checkpoints
         if: always()
         uses: actions/upload-artifact@v7

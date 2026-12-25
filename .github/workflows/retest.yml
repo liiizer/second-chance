@@ -9,6 +9,8 @@ on:
       - 'data/**'
       - 'lab/**'
       - 'site/**'
+      - 'maintenance/**'
+      - '.github/workflows/scan.yml'
       - 'SPEC.md'
   workflow_dispatch:
     inputs:

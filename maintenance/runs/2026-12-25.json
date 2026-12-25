@@ -1,0 +1,1160 @@
+{
+  "date": "2026-12-25",
+  "status": "complete",
+  "workflow_url": "https://github.com/liiizer/second-chance/actions/runs/51737944033",
+  "commit": "8edbe8ee093d413f3bd276f81a6b1ada61625965",
+  "target": 50,
+  "scanned": 50,
+  "candidate_repositories": 581,
+  "cutoff": "2024-12-25",
+  "repos_with_old_issues": 40,
+  "repos_with_leads": 18,
+  "repos_without_issues_access": 1,
+  "revisited_from_previous_7_days": 0,
+  "queries": [
+    {
+      "query": "topic:ocr created:<=2024-12-25 stars:3..10000 fork:false is:public",
+      "returned": 100,
+      "total": 2555
+    },
+    {
+      "query": "ocr in:name,description created:<=2024-12-25 stars:3..10000 fork:false is:public",
+      "returned": 100,
+      "total": 5966
+    },
+    {
+      "query": "\"document scanner\" in:name,description created:<=2024-12-25 stars:3..10000 fork:false is:public",
+      "returned": 100,
+      "total": 231
+    },
+    {
+      "query": "topic:document-scanner created:<=2024-12-25 stars:3..10000 fork:false is:public",
+      "returned": 93,
+      "total": 93
+    },
+    {
+      "query": "ocr in:description topic:pdf created:<=2024-12-25 stars:3..10000 fork:false is:public",
+      "returned": 70,
+      "total": 70
+    },
+    {
+      "query": "topic:document-analysis created:<=2024-12-25 stars:3..10000 fork:false is:public",
+      "returned": 68,
+      "total": 68
+    },
+    {
+      "query": "\"text detection\" in:description created:<=2024-12-25 stars:3..10000 fork:false is:public",
+      "returned": 100,
+      "total": 352
+    },
+    {
+      "query": "\"document layout\" in:description created:<=2024-12-25 stars:3..10000 fork:false is:public",
+      "returned": 44,
+      "total": 44
+    }
+  ],
+  "triage_shortlist": [
+    {
+      "number": 29,
+      "title": "Native Memory leak bug",
+      "source": "https://github.com/clean-apps/CleanSCAN/issues/29",
+      "opened": "2020-09-06",
+      "comments": 2,
+      "signals": [
+        "资源",
+        "失败"
+      ],
+      "triage_score": 6,
+      "repo": "clean-apps/CleanSCAN"
+    },
+    {
+      "number": 122,
+      "title": "visualize does not work with 0.7.5",
+      "source": "https://github.com/emedvedev/attention-ocr/issues/122",
+      "opened": "2018-11-28",
+      "comments": 5,
+      "signals": [
+        "图像质量",
+        "失败"
+      ],
+      "triage_score": 5,
+      "repo": "emedvedev/attention-ocr"
+    },
+    {
+      "number": 8,
+      "title": "Android Crash - 64 bit architecture missing",
+      "source": "https://github.com/NeutrinosPlatform/cordova-plugin-document-scanner/issues/8",
+      "opened": "2018-05-08",
+      "comments": 29,
+      "signals": [
+        "失败"
+      ],
+      "triage_score": 3,
+      "repo": "NeutrinosPlatform/cordova-plugin-document-scanner"
+    },
+    {
+      "number": 547,
+      "title": "Unable to Login for a specific user",
+      "source": "https://github.com/sismics/docs/issues/547",
+      "opened": "2021-06-09",
+      "comments": 17,
+      "signals": [
+        "失败"
+      ],
+      "triage_score": 3,
+      "repo": "sismics/docs"
+    },
+    {
+      "number": 23,
+      "title": "Tesseract Process Timeout",
+      "source": "https://github.com/ianzhao/textshot/issues/23",
+      "opened": "2020-06-26",
+      "comments": 12,
+      "signals": [
+        "失败"
+      ],
+      "triage_score": 3,
+      "repo": "ianzhao/textshot"
+    },
+    {
+      "number": 3,
+      "title": "Traing strategy",
+      "source": "https://github.com/masyagin1998/robin/issues/3",
+      "opened": "2019-05-15",
+      "comments": 12,
+      "signals": [
+        "资源"
+      ],
+      "triage_score": 3,
+      "repo": "masyagin1998/robin"
+    },
+    {
+      "number": 143,
+      "title": "urllib.error.HTTPError: HTTP Error 500: Server Error (indexing not working anymore)",
+      "source": "https://github.com/opensemanticsearch/open-semantic-search/issues/143",
+      "opened": "2018-12-04",
+      "comments": 10,
+      "signals": [
+        "失败"
+      ],
+      "triage_score": 3,
+      "repo": "opensemanticsearch/open-semantic-search"
+    },
+    {
+      "number": 4,
+      "title": "Problems using convertapi-js with Next.js & React.js",
+      "source": "https://github.com/ConvertAPI/convertapi-library-js/issues/4",
+      "opened": "2021-02-01",
+      "comments": 7,
+      "signals": [
+        "失败"
+      ],
+      "triage_score": 3,
+      "repo": "ConvertAPI/convertapi-library-js"
+    },
+    {
+      "number": 339,
+      "title": "cpu 模式一个很奇怪的现象，请教一下",
+      "source": "https://github.com/chineseocr/chineseocr/issues/339",
+      "opened": "2019-08-25",
+      "comments": 4,
+      "signals": [
+        "失败"
+      ],
+      "triage_score": 3,
+      "repo": "chineseocr/chineseocr"
+    },
+    {
+      "number": 26,
+      "title": "full capacity",
+      "source": "https://github.com/qcf-568/DocTamper/issues/26",
+      "opened": "2023-12-19",
+      "comments": 4,
+      "signals": [
+        "资源"
+      ],
+      "triage_score": 3,
+      "repo": "qcf-568/DocTamper"
+    }
+  ],
+  "repositories": [
+    {
+      "id": 60787328,
+      "repo": "kmonkeyhead/MORT",
+      "url": "https://github.com/kmonkeyhead/MORT",
+      "created_at": "2016-06-09",
+      "stars": 1872,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 17,
+      "leads": [
+        {
+          "number": 18,
+          "title": "Request to Add EasyOCR to MORT",
+          "source": "https://github.com/kmonkeyhead/MORT/issues/18",
+          "opened": "2023-10-07",
+          "comments": 3,
+          "signals": [
+            "图像质量"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 148780954,
+      "repo": "Patil-Kranti/DocScan",
+      "url": "https://github.com/Patil-Kranti/DocScan",
+      "created_at": "2018-09-14",
+      "stars": 17,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 2,
+      "leads": []
+    },
+    {
+      "id": 727250788,
+      "repo": "ZeroBone/OfficialEye",
+      "url": "https://github.com/ZeroBone/OfficialEye",
+      "created_at": "2023-12-04",
+      "stars": 7,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 6,
+      "leads": [
+        {
+          "number": 1,
+          "title": "Enforce a minimum amount of keypoints to be matched",
+          "source": "https://github.com/ZeroBone/OfficialEye/issues/1",
+          "opened": "2023-12-13",
+          "comments": 3,
+          "signals": [
+            "图像质量"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 168155905,
+      "repo": "Wovchena/text-detection-fots.pytorch",
+      "url": "https://github.com/Wovchena/text-detection-fots.pytorch",
+      "created_at": "2019-01-29",
+      "stars": 79,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 8,
+      "leads": [
+        {
+          "number": 11,
+          "title": "Hmean: 83.3%",
+          "source": "https://github.com/Wovchena/text-detection-fots.pytorch/issues/11",
+          "opened": "2020-01-08",
+          "comments": 1,
+          "signals": [
+            "图像质量"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 55076350,
+      "repo": "opensemanticsearch/open-semantic-search",
+      "url": "https://github.com/opensemanticsearch/open-semantic-search",
+      "created_at": "2016-03-30",
+      "stars": 1241,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 39,
+      "leads": [
+        {
+          "number": 143,
+          "title": "urllib.error.HTTPError: HTTP Error 500: Server Error (indexing not working anymore)",
+          "source": "https://github.com/opensemanticsearch/open-semantic-search/issues/143",
+          "opened": "2018-12-04",
+          "comments": 10,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 639962025,
+      "repo": "doo/scanbot-sdk-maui-example",
+      "url": "https://github.com/doo/scanbot-sdk-maui-example",
+      "created_at": "2023-05-12",
+      "stars": 30,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 133849236,
+      "repo": "ConvertAPI/convertapi-library-ruby",
+      "url": "https://github.com/ConvertAPI/convertapi-library-ruby",
+      "created_at": "2018-05-17",
+      "stars": 13,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 14,
+      "leads": [
+        {
+          "number": 4,
+          "title": "Change default Timeout from 600 to 180",
+          "source": "https://github.com/ConvertAPI/convertapi-library-ruby/issues/4",
+          "opened": "2018-07-13",
+          "comments": 1,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 13,
+          "title": "Increase default TimeOut to 1000",
+          "source": "https://github.com/ConvertAPI/convertapi-library-ruby/issues/13",
+          "opened": "2020-08-26",
+          "comments": 1,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 643771590,
+      "repo": "yafuly/MAGE",
+      "url": "https://github.com/yafuly/MAGE",
+      "created_at": "2023-05-22",
+      "stars": 233,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 14,
+      "leads": [
+        {
+          "number": 14,
+          "title": "Some questions about reported metrics",
+          "source": "https://github.com/yafuly/MAGE/issues/14",
+          "opened": "2024-09-30",
+          "comments": 4,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 5,
+          "title": "Maybe a typo on page 5",
+          "source": "https://github.com/yafuly/MAGE/issues/5",
+          "opened": "2023-10-05",
+          "comments": 1,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 97976723,
+      "repo": "emedvedev/attention-ocr",
+      "url": "https://github.com/emedvedev/attention-ocr",
+      "created_at": "2017-07-21",
+      "stars": 1086,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 35,
+      "leads": [
+        {
+          "number": 122,
+          "title": "visualize does not work with 0.7.5",
+          "source": "https://github.com/emedvedev/attention-ocr/issues/122",
+          "opened": "2018-11-28",
+          "comments": 5,
+          "signals": [
+            "图像质量",
+            "失败"
+          ],
+          "triage_score": 5
+        },
+        {
+          "number": 102,
+          "title": "Trouble trying using the exported .pb frozen graph",
+          "source": "https://github.com/emedvedev/attention-ocr/issues/102",
+          "opened": "2018-07-05",
+          "comments": 6,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 441081376,
+      "repo": "yushulx/android-camera-barcode-mrz-document-scanner",
+      "url": "https://github.com/yushulx/android-camera-barcode-mrz-document-scanner",
+      "created_at": "2021-12-23",
+      "stars": 16,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 1,
+      "leads": []
+    },
+    {
+      "id": 823509054,
+      "repo": "pranavdhawann/PDF-table-OCR",
+      "url": "https://github.com/pranavdhawann/PDF-table-OCR",
+      "created_at": "2024-07-03",
+      "stars": 3,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 179931170,
+      "repo": "looput/PSENet-Tensorflow",
+      "url": "https://github.com/looput/PSENet-Tensorflow",
+      "created_at": "2019-04-07",
+      "stars": 48,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 7,
+      "leads": []
+    },
+    {
+      "id": 11707440,
+      "repo": "sismics/docs",
+      "url": "https://github.com/sismics/docs",
+      "created_at": "2013-07-27",
+      "stars": 2575,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 32,
+      "leads": [
+        {
+          "number": 547,
+          "title": "Unable to Login for a specific user",
+          "source": "https://github.com/sismics/docs/issues/547",
+          "opened": "2021-06-09",
+          "comments": 17,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 678,
+          "title": "Sporadic LDAP timeouts",
+          "source": "https://github.com/sismics/docs/issues/678",
+          "opened": "2023-04-16",
+          "comments": 17,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 450261865,
+      "repo": "dariyd/react-native-document-scanner",
+      "url": "https://github.com/dariyd/react-native-document-scanner",
+      "created_at": "2022-01-20",
+      "stars": 43,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 892965977,
+      "repo": "StabRise/spark-pdf",
+      "url": "https://github.com/StabRise/spark-pdf",
+      "created_at": "2024-11-23",
+      "stars": 83,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 5,
+      "leads": []
+    },
+    {
+      "id": 401625654,
+      "repo": "aqntks/Easy-Yolo-OCR",
+      "url": "https://github.com/aqntks/Easy-Yolo-OCR",
+      "created_at": "2021-08-31",
+      "stars": 251,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 1,
+      "leads": []
+    },
+    {
+      "id": 131722556,
+      "repo": "chineseocr/chineseocr",
+      "url": "https://github.com/chineseocr/chineseocr",
+      "created_at": "2018-05-01",
+      "stars": 6105,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 40,
+      "leads": [
+        {
+          "number": 339,
+          "title": "cpu 模式一个很奇怪的现象，请教一下",
+          "source": "https://github.com/chineseocr/chineseocr/issues/339",
+          "opened": "2019-08-25",
+          "comments": 4,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 126692743,
+      "repo": "Udayraj123/OMRChecker",
+      "url": "https://github.com/Udayraj123/OMRChecker",
+      "created_at": "2018-03-25",
+      "stars": 1214,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 12,
+      "leads": []
+    },
+    {
+      "id": 319846460,
+      "repo": "Mathpix/mpx-cli",
+      "url": "https://github.com/Mathpix/mpx-cli",
+      "created_at": "2020-12-09",
+      "stars": 122,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 2,
+      "leads": []
+    },
+    {
+      "id": 231718150,
+      "repo": "BADBADBADBOY/pytorch.ctpn",
+      "url": "https://github.com/BADBADBADBOY/pytorch.ctpn",
+      "created_at": "2020-01-04",
+      "stars": 138,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 16,
+      "leads": []
+    },
+    {
+      "id": 248118295,
+      "repo": "WenmuZhou/OCR_DataSet",
+      "url": "https://github.com/WenmuZhou/OCR_DataSet",
+      "created_at": "2020-03-18",
+      "stars": 968,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 3,
+      "leads": []
+    },
+    {
+      "id": 312255517,
+      "repo": "smaranjitghose/DocLense",
+      "url": "https://github.com/smaranjitghose/DocLense",
+      "created_at": "2020-11-12",
+      "stars": 162,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 20,
+      "leads": []
+    },
+    {
+      "id": 660173831,
+      "repo": "abdur75648/UTRNet-High-Resolution-Urdu-Text-Recognition",
+      "url": "https://github.com/abdur75648/UTRNet-High-Resolution-Urdu-Text-Recognition",
+      "created_at": "2023-06-29",
+      "stars": 80,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 7,
+      "leads": []
+    },
+    {
+      "id": 879555710,
+      "repo": "huseinzol05/dynamic-batch-RAG-pipeline",
+      "url": "https://github.com/huseinzol05/dynamic-batch-RAG-pipeline",
+      "created_at": "2024-10-28",
+      "stars": 14,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 1,
+      "leads": []
+    },
+    {
+      "id": 198452127,
+      "repo": "zacharywhitley/awesome-ocr",
+      "url": "https://github.com/zacharywhitley/awesome-ocr",
+      "created_at": "2019-07-23",
+      "stars": 1035,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 1,
+      "leads": [
+        {
+          "number": 4,
+          "title": "New papers on table recognition",
+          "source": "https://github.com/zacharywhitley/awesome-ocr/issues/4",
+          "opened": "2024-04-06",
+          "comments": 2,
+          "signals": [
+            "版面"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 195127925,
+      "repo": "Sparsh-Bansal/Document-Scanner",
+      "url": "https://github.com/Sparsh-Bansal/Document-Scanner",
+      "created_at": "2019-07-03",
+      "stars": 13,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 685855094,
+      "repo": "faizan1041/doc-understanding-gpt-langchain",
+      "url": "https://github.com/faizan1041/doc-understanding-gpt-langchain",
+      "created_at": "2023-09-01",
+      "stars": 4,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 615907524,
+      "repo": "qcf-568/DocTamper",
+      "url": "https://github.com/qcf-568/DocTamper",
+      "created_at": "2023-03-19",
+      "stars": 229,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 32,
+      "leads": [
+        {
+          "number": 26,
+          "title": "full capacity",
+          "source": "https://github.com/qcf-568/DocTamper/issues/26",
+          "opened": "2023-12-19",
+          "comments": 4,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 53,
+          "title": "About dataset setting for training and inference.",
+          "source": "https://github.com/qcf-568/DocTamper/issues/53",
+          "opened": "2024-04-18",
+          "comments": 3,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 163944509,
+      "repo": "XieZhiFa/IdCardOCR",
+      "url": "https://github.com/XieZhiFa/IdCardOCR",
+      "created_at": "2019-01-03",
+      "stars": 1138,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 29,
+      "leads": []
+    },
+    {
+      "id": 122965643,
+      "repo": "NeutrinosPlatform/cordova-plugin-document-scanner",
+      "url": "https://github.com/NeutrinosPlatform/cordova-plugin-document-scanner",
+      "created_at": "2018-02-26",
+      "stars": 86,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 39,
+      "leads": [
+        {
+          "number": 8,
+          "title": "Android Crash - 64 bit architecture missing",
+          "source": "https://github.com/NeutrinosPlatform/cordova-plugin-document-scanner/issues/8",
+          "opened": "2018-05-08",
+          "comments": 29,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 47,
+          "title": "App crash on Android - trying to draw too large",
+          "source": "https://github.com/NeutrinosPlatform/cordova-plugin-document-scanner/issues/47",
+          "opened": "2019-03-08",
+          "comments": 20,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 626570381,
+      "repo": "Xyntopia/pydoxtools",
+      "url": "https://github.com/Xyntopia/pydoxtools",
+      "created_at": "2023-04-11",
+      "stars": 87,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 644817506,
+      "repo": "TrustedLLM/LLMDet",
+      "url": "https://github.com/TrustedLLM/LLMDet",
+      "created_at": "2023-05-24",
+      "stars": 89,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 2,
+      "leads": []
+    },
+    {
+      "id": 65873290,
+      "repo": "KevinGong2013/ChineseIDCardOCR",
+      "url": "https://github.com/KevinGong2013/ChineseIDCardOCR",
+      "created_at": "2016-08-17",
+      "stars": 1018,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 13,
+      "leads": []
+    },
+    {
+      "id": 122950266,
+      "repo": "NeutrinosPlatform/scanlibrary",
+      "url": "https://github.com/NeutrinosPlatform/scanlibrary",
+      "created_at": "2018-02-26",
+      "stars": 22,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 4,
+      "leads": []
+    },
+    {
+      "id": 154698834,
+      "repo": "masyagin1998/robin",
+      "url": "https://github.com/masyagin1998/robin",
+      "created_at": "2018-10-25",
+      "stars": 184,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 9,
+      "leads": [
+        {
+          "number": 3,
+          "title": "Traing strategy",
+          "source": "https://github.com/masyagin1998/robin/issues/3",
+          "opened": "2019-05-15",
+          "comments": 12,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 5,
+          "title": "Achieving Speed and Accuracy ",
+          "source": "https://github.com/masyagin1998/robin/issues/5",
+          "opened": "2019-07-06",
+          "comments": 2,
+          "signals": [
+            "图像质量"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 170111458,
+      "repo": "ecomp-shONgit/olr-results",
+      "url": "https://github.com/ecomp-shONgit/olr-results",
+      "created_at": "2019-02-11",
+      "stars": 9,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": false,
+      "issue_read": "disabled",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 475335252,
+      "repo": "hiroi-sora/PaddleOCR-json",
+      "url": "https://github.com/hiroi-sora/PaddleOCR-json",
+      "created_at": "2022-03-29",
+      "stars": 1564,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 33,
+      "leads": [
+        {
+          "number": 160,
+          "title": "[PP OCR v4] Can't work correctly when update paddle model to v4",
+          "source": "https://github.com/hiroi-sora/PaddleOCR-json/issues/160",
+          "opened": "2024-11-15",
+          "comments": 5,
+          "signals": [
+            "图像质量"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 164327574,
+      "repo": "AdityaPai2398/CamScanner-In-Python",
+      "url": "https://github.com/AdityaPai2398/CamScanner-In-Python",
+      "created_at": "2019-01-06",
+      "stars": 136,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 2,
+      "leads": []
+    },
+    {
+      "id": 149262717,
+      "repo": "DecaTec/OCRmyFiles",
+      "url": "https://github.com/DecaTec/OCRmyFiles",
+      "created_at": "2018-09-18",
+      "stars": 5,
+      "archived": true,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 1,
+      "leads": []
+    },
+    {
+      "id": 204230479,
+      "repo": "kipcole9/text",
+      "url": "https://github.com/kipcole9/text",
+      "created_at": "2019-08-25",
+      "stars": 82,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 733253034,
+      "repo": "VikParuchuri/texify",
+      "url": "https://github.com/VikParuchuri/texify",
+      "created_at": "2023-12-18",
+      "stars": 1120,
+      "archived": true,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 4,
+      "leads": []
+    },
+    {
+      "id": 186027624,
+      "repo": "Pixelnetica/android-pdf-ocr-document-scanner",
+      "url": "https://github.com/Pixelnetica/android-pdf-ocr-document-scanner",
+      "created_at": "2019-05-10",
+      "stars": 73,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 3,
+      "leads": []
+    },
+    {
+      "id": 492048965,
+      "repo": "nainiayoub/pdf-text-data-extractor",
+      "url": "https://github.com/nainiayoub/pdf-text-data-extractor",
+      "created_at": "2022-05-13",
+      "stars": 96,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 2,
+      "leads": []
+    },
+    {
+      "id": 733015166,
+      "repo": "beingamanforever/LLM-Text-Detection",
+      "url": "https://github.com/beingamanforever/LLM-Text-Detection",
+      "created_at": "2023-12-18",
+      "stars": 60,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 145080024,
+      "repo": "kerlomz/captcha_trainer",
+      "url": "https://github.com/kerlomz/captcha_trainer",
+      "created_at": "2018-08-17",
+      "stars": 3211,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 32,
+      "leads": [
+        {
+          "number": 3,
+          "title": "训练时频繁出现与内存有关的报错",
+          "source": "https://github.com/kerlomz/captcha_trainer/issues/3",
+          "opened": "2018-11-03",
+          "comments": 3,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 16,
+          "title": "大佬我报这个错误之后，程序就停了，好像是gpu内存的问题，你能帮忙看看么?",
+          "source": "https://github.com/kerlomz/captcha_trainer/issues/16",
+          "opened": "2019-05-14",
+          "comments": 1,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 769692527,
+      "repo": "sangamprashant/Document-Scanner",
+      "url": "https://github.com/sangamprashant/Document-Scanner",
+      "created_at": "2024-03-09",
+      "stars": 5,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 258494889,
+      "repo": "ConvertAPI/convertapi-library-js",
+      "url": "https://github.com/ConvertAPI/convertapi-library-js",
+      "created_at": "2020-04-24",
+      "stars": 21,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 16,
+      "leads": [
+        {
+          "number": 4,
+          "title": "Problems using convertapi-js with Next.js & React.js",
+          "source": "https://github.com/ConvertAPI/convertapi-library-js/issues/4",
+          "opened": "2021-02-01",
+          "comments": 7,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 17,
+          "title": "Do not pass any TimeOut property to ConvertAPI and set HTTP Client timeout to 1800 seconds",
+          "source": "https://github.com/ConvertAPI/convertapi-library-js/issues/17",
+          "opened": "2022-05-11",
+          "comments": 2,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 176879099,
+      "repo": "Yuliang-Liu/TIoU-metric",
+      "url": "https://github.com/Yuliang-Liu/TIoU-metric",
+      "created_at": "2019-03-21",
+      "stars": 215,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 9,
+      "leads": []
+    },
+    {
+      "id": 265975639,
+      "repo": "ianzhao/textshot",
+      "url": "https://github.com/ianzhao/textshot",
+      "created_at": "2020-05-21",
+      "stars": 1775,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 22,
+      "leads": [
+        {
+          "number": 23,
+          "title": "Tesseract Process Timeout",
+          "source": "https://github.com/ianzhao/textshot/issues/23",
+          "opened": "2020-06-26",
+          "comments": 12,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 176056883,
+      "repo": "clean-apps/CleanSCAN",
+      "url": "https://github.com/clean-apps/CleanSCAN",
+      "created_at": "2019-03-17",
+      "stars": 195,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 24,
+      "leads": [
+        {
+          "number": 29,
+          "title": "Native Memory leak bug",
+          "source": "https://github.com/clean-apps/CleanSCAN/issues/29",
+          "opened": "2020-09-06",
+          "comments": 2,
+          "signals": [
+            "资源",
+            "失败"
+          ],
+          "triage_score": 6
+        },
+        {
+          "number": 30,
+          "title": "Issues on CLeanScan",
+          "source": "https://github.com/clean-apps/CleanSCAN/issues/30",
+          "opened": "2020-09-06",
+          "comments": 1,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        }
+      ]
+    }
+  ]
+}

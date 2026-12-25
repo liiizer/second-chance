@@ -1,0 +1,89 @@
+name: Retest and publish
+
+on:
+  workflow_dispatch:
+    inputs:
+      resume_run_id:
+        description: Optional prior workflow run ID for same-commit checkpoints
+        required: false
+        type: string
+      resume_attempt:
+        description: Attempt number of the prior workflow run
+        required: false
+        default: "1"
+        type: string
+
+permissions:
+  contents: read
+
+concurrency:
+  group: second-chance-pages
+  cancel-in-progress: false
+
+jobs:
+  benchmark:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    permissions:
+      contents: read
+      actions: read
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          clean: false
+          persist-credentials: false
+      - name: Prepare repository-scoped offline runtime
+        shell: bash
+        run: bash lab/setup-runtime.sh
+      - name: Restore previous checkpoints
+        if: inputs.resume_run_id != ''
+        uses: actions/download-artifact@v8
+        with:
+          name: retest-evidence-${{ inputs.resume_attempt }}
+          path: .runtime/run
+          run-id: ${{ inputs.resume_run_id }}
+          github-token: ${{ github.token }}
+      - name: Run CPU benchmark
+        shell: bash
+        env:
+          BENCHMARK_RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          echo "Benchmark log: $GITHUB_WORKSPACE/.runtime/run/progress.log"
+          bash lab/run-local.sh lab/experiment.py --run-dir .runtime/run
+      - name: Verify public-issue intake
+        shell: bash
+        run: |
+          bash lab/run-local.sh lab/intake.py https://github.com/tesseract-ocr/tesseract/issues/4370 > .runtime/run/intake-example.json
+          /usr/bin/python3 -B -c 'import json; d=json.load(open(".runtime/run/intake-example.json")); assert d["status"]=="needs_review" and d["evidence_candidates"] and d["alternatives"]'
+      - name: Save experiment outputs and checkpoints
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: retest-evidence-${{ github.run_attempt }}
+          path: |
+            .runtime/run/*.json
+            .runtime/run/progress.log
+            .runtime/run/checkpoints/*.json
+            .runtime/run/fixtures/*-preview.png
+          if-no-files-found: warn
+      - name: Validate evidence and build site
+        shell: bash
+        run: bash lab/run-local.sh lab/publish_bundle.py .runtime/run .runtime/pages
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: .runtime/pages
+
+  publish:
+    needs: benchmark
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - name: Deploy GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5

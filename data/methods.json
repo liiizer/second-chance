@@ -1,0 +1,11 @@
+[
+  {"id":"levels","name":"自适应灰度归一化","capability":"Digitize a washed-out, faded or low-contrast printed scan with uneven lighting. Background flattening and local contrast normalization expose weak ink, then OCR a uniform block."},
+  {"id":"invert","name":"自动极性反转","capability":"Read light or white text on a dark background, inverted screen labels and negative images. Detect the dominant dark background and invert it before single-line OCR."},
+  {"id":"line","name":"单行 OCR","capability":"Recognize one isolated horizontal short line, code, label or phone number when automatic page segmentation reports an empty page."},
+  {"id":"block","name":"固定文本块 OCR","capability":"Use a uniform block layout when default page segmentation returns empty on text, typeface test crops, italic words or short printed paragraphs."},
+  {"id":"rotate","name":"四方向置信度判向","capability":"Correct wrong page orientation or 90 and 180 degree rotations by scoring OCR confidence across four quarter-turn candidates."},
+  {"id":"sparse","name":"放大后稀疏分割","capability":"Read scattered sparse characters, mixed-size fields or numbers with too few characters for OSD. Enlarge the crop and OCR sparse text."},
+  {"id":"resize","name":"像素上限与缩采样","capability":"Reduce peak memory for an oversized high DPI document raster, huge PNG, large scanned image or high-resolution PDF page before running local OCR."},
+  {"id":"upscale","name":"小图插值与边距补偿","capability":"Recognize low-resolution tiny text in a tight crop. Upscale with Lanczos and add a white margin to stabilize OCR around small crop shifts."},
+  {"id":"serial","name":"标识符单行识别","capability":"Read case-sensitive alphanumeric serial IDs with ambiguous characters, especially S and 5, with an OCR engine without dictionary constraints."}
+]

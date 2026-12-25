@@ -1,0 +1,122 @@
+[
+  {
+    "id":"SC-01","category":"图像质量","title":"暗底上的反白文字","source":"https://github.com/tesseract-ocr/tesseract/issues/2052","date":"2018-11-14",
+    "need":"离线识别深色界面上的浅色标签。","failure":"Tesseract 4.0.0 将一行反白文字错读，报告者在 3.05.02 上曾得到正确结果。",
+    "signal":"White text on a dark gray background has reversed polarity. A short interface label is badly misread.",
+    "fixture":"inverted","scope":"三条独立的深灰底英文标签，不包含原启动画面。"
+  },
+  {
+    "id":"SC-02","category":"图像质量","title":"褪色扫描件还能读吗","source":"https://github.com/tesseract-ocr/tesseract/issues/1601","date":"2018-05-24",
+    "need":"在本机处理对比度很低的扫描件。","failure":"4.0.0 的 beta 构建在一张褪色图上触发断言，OCR 进程崩溃。",
+    "signal":"Washed-out scanned page with very low contrast and uneven brightness produces no text or crashes.",
+    "fixture":"faded","scope":"三张叠加亮度渐变的合成低对比文段。原崩溃路径需要原图和历史版本。"
+  },
+  {
+    "id":"SC-03","category":"版面","title":"只有一行，默认却报空白","source":"https://github.com/tesseract-ocr/tesseract/issues/4370","date":"2024-12-16",
+    "need":"直接识别一张只有一行字符的图片。","failure":"5.3.0 默认自动版面分割输出空页，手工指定分割模式后能返回文本。",
+    "signal":"Automatic page segmentation returns an empty page on an image containing one clear single line of text.",
+    "fixture":"code_line","scope":"三张单行字母和数字图片。"
+  },
+  {
+    "id":"SC-04","category":"版面","title":"斜体样本被当成空页","source":"https://github.com/tesseract-ocr/tesseract/issues/3670","date":"2021-12-02",
+    "need":"用默认设置识别印刷字体测试图。","failure":"默认页面分割在斜体样本上报告空页，已有报告用 PSM 6 读出文本。",
+    "signal":"Default layout gives an empty page on a synthetic typeface crop; treating it as a single uniform block can extract the text.",
+    "fixture":"italic","scope":"用剪切模拟三组斜体字符。与原 Charis SIL 字体有差异。"
+  },
+  {
+    "id":"SC-05","category":"方向","title":"横放的文档被转了 180°","source":"https://github.com/tesseract-ocr/tesseract/issues/2591","date":"2019-07-26",
+    "need":"自动判定 TIFF 文档的朝向。","failure":"在一个本来正向的样本上，方向检测接口返回了 180°。",
+    "signal":"Orientation and script detection returns the wrong 180 degree rotation; independently score quarter-turn OCR results on pages.",
+    "fixture":"rotation","baseline":"osd","scope":"三张分别旋转 0°、180°、90° 的短英文页面，以最终文本准确度评价。"
+  },
+  {
+    "id":"SC-06","category":"方向","title":"短编号让版面方向检测失效","source":"https://github.com/tesseract-ocr/tesseract/issues/4212","date":"2024-03-14",
+    "need":"识别上面只有少量数字的卡片。","failure":"报告者降低方向检测的最少字符参数后，仍收到字符太少及空页提示。",
+    "signal":"Only a handful of digits, too few characters for automatic orientation detection; sparse text recognition on scattered labels.",
+    "fixture":"sparse","baseline":"osd","scope":"三张六位数的稀疏网格卡，每个数字占一个格子，按行读取。"
+  },
+  {
+    "id":"SC-07","category":"资源","title":"超大报纸图转码后识别为空","source":"https://github.com/tesseract-ocr/tesseract/issues/756","date":"2017-03-10",
+    "need":"离线处理来自旧报纸的高分辨率扫描。","failure":"同一报纸图的 JPEG 2000 版本可识别，JPEG、TIFF 或 PNG 版本报告空页。",
+    "signal":"Oversized newspaper raster produces empty pages when converted to a large PNG without resolution metadata.",
+    "fixture":"huge_page","scope":"三张未写入 DPI 元数据的超大 PNG。只测像素和 OCR 约束，未比较原帖文件格式。"
+  },
+  {
+    "id":"SC-08","category":"版面","title":"同一行里的大小字","source":"https://github.com/tesseract-ocr/tesseract/issues/2166","date":"2019-01-18",
+    "need":"保留发票上同一行内的小字编号与标题。","failure":"大小字体水平相邻时，小字识别率显著下降；分行时较容易识别。",
+    "signal":"Mixed font sizes next to each other in one line make tiny text disappear; recognize sparse regions with an enlarged input.",
+    "fixture":"mixed","scope":"用三张缩小字号的标题和编号图验证小字段是否缺失。"
+  },
+  {
+    "id":"SC-09","category":"版面","title":"图片清楚，电话号码仍被漏读","source":"https://github.com/tesseract-ocr/tesseract/issues/3115","date":"2020-10-04",
+    "need":"准确读取剪裁后的电话号码。","failure":"默认调用返回空文本；单行模式能读出大部分号码，但仍有数字替换和额外标点。",
+    "signal":"A single line of clean numeric telephone digits yields no text with automatic page segmentation.",
+    "fixture":"phone","scope":"三条固定虚构号码，以完整字符串的字符错误率计分。"
+  },
+  {
+    "id":"SC-10","category":"字符","title":"标识符里的 5 被认成 S","source":"https://github.com/tesseract-ocr/tesseract/issues/3460","date":"2021-06-18",
+    "need":"可靠识别大小写敏感的字母数字标识。","failure":"4.1.1 将标识符内的数字 5 认成了字母 S。",
+    "signal":"Mixed-case alphanumeric serial identifier confuses digit 5 with letter S; avoid natural language dictionary priors.",
+    "fixture":"serial","scope":"三个固定虚构标识，同时包含 S 和 5。保留大小写，不对歧义字符做强制替换。"
+  },
+  {
+    "id":"SC-11","category":"图像质量","title":"裁剪差一个像素，结果突变","source":"https://github.com/tesseract-ocr/tesseract/issues/3053","date":"2020-07-02",
+    "need":"让检测框有轻微抖动时的文字识别保持稳定。","failure":"同一招牌的两个相近裁剪框缩放到 25 像素高后，识别内容明显不同。",
+    "signal":"A one-pixel crop shift and downscaling to tiny 25 pixel text causes unstable character recognition; upscale and add margin.",
+    "fixture":"tiny","baseline":"block","scope":"相同词组、三个确定性微小裁剪，以准确度约束三个样本的合计误差。"
+  },
+  {
+    "id":"SC-12","category":"资源","title":"大图撑高浏览器内存","source":"https://github.com/naptha/tesseract.js/issues/900","date":"2024-03-11",
+    "need":"端侧 OCR 接受大图而保持有限内存占用。","failure":"大图会推高 WASM 堆内存，worker 存活期间无法缩回。",
+    "signal":"Excessive memory usage on a large image raster. Cap pixel count before OCR to limit peak memory.",
+    "fixture":"huge_scan","scope":"测本机原生 OCR 的单张大图峰值 RSS，浏览器 WASM 堆持久增长仍待测。"
+  },
+  {
+    "id":"SC-13","category":"资源","title":"极高 DPI 扫描拖垮 PDF OCR","source":"https://github.com/ocrmypdf/OCRmyPDF/issues/1281","date":"2024-03-18",
+    "need":"让高分辨率 PDF 扫描件能在本机完成 OCR。","failure":"OCRmyPDF 16.1.1 处理一个复杂高分辨率 PDF 时，OCR 子进程报错；讨论提到图像降采样。",
+    "signal":"Very high DPI large raster from PDF causes OCR subprocess failure; bound the raster pixel budget with downsampling.",
+    "fixture":"huge_dense","scope":"测光栅阶段的内存和字符错误率。PDF 蒙版、渲染器和输出文件未覆盖。"
+  },
+  {
+    "id":"SC-14","category":"资源","title":"连续识别几十次后内存耗尽","source":"https://github.com/naptha/tesseract.js/issues/920","date":"2024-04-27",
+    "need":"在一个浏览器会话中连续离线识别。","failure":"重复触发 worker.recognize 时，演示代码经常在约 30 次以内报内存耗尽。",
+    "signal":"Repeated recognition over a long-lived WebAssembly browser worker exhausts memory after many calls.",
+    "pending":"固定图像和重复次数，对比 WASM worker 串行调用、背压与定期换代。需要浏览器长跑和堆追踪。"
+  },
+  {
+    "id":"SC-15","category":"资源","title":"千页 PDF 的扫描时间非线性增长","source":"https://github.com/ocrmypdf/OCRmyPDF/issues/1378","date":"2024-08-15",
+    "need":"在本地重做大文档 OCR，运行时间能随页数预估。","failure":"打开 redo-ocr 时，1000 页文件的内容扫描进度明显非线性；报告定位到逐页访问。",
+    "signal":"Repeated PDF page indexing inside redo OCR incurs superlinear document content scan time with thousands of pages.",
+    "pending":"用 pikepdf 逐页迭代构造 100、500、1000 页的计时曲线，对比逐位置索引和顺序读取。"
+  },
+  {
+    "id":"SC-16","category":"版面","title":"复杂表格里的文字行提取","source":"https://github.com/tesseract-ocr/tesseract/issues/1932","date":"2018-09-26",
+    "need":"在表格、图像与退化墨迹混排的页面上定位文字行。","failure":"功能提案指出，当时的版面分析擅长简单黑白印刷页，对复杂混排缺少稳定的文字行提取。",
+    "signal":"Complex page layout with tables, images and handwriting needs learned document line segmentation with annotated baselines.",
+    "pending":"用 PP-OCR 移动端文本检测模型对比传统页面分割，补齐含行框和阅读顺序标注的样本。"
+  },
+  {
+    "id":"SC-17","category":"字符","title":"中文「与」和「写」的混淆","source":"https://github.com/tesseract-ocr/tesseract/issues/3124","date":"2020-10-14",
+    "need":"本地简体中文 OCR 减少形近字误读。","failure":"使用 chi_sim best 的报告中，「写」被识别成「与」。",
+    "signal":"Chinese character recognition model confuses visually similar simplified Chinese glyphs.",
+    "pending":"对比简体中文 PP-OCR 移动识别模型与 chi_sim，构建含多个字体和上下文的平衡最小对样本。"
+  },
+  {
+    "id":"SC-18","category":"字符","title":"高精度中文模型插入多余空格","source":"https://github.com/tesseract-ocr/tesseract/issues/4031","date":"2023-03-18",
+    "need":"输出方便连续阅读和索引的中文 OCR 文本。","failure":"同一张图使用 best 模型时出现大量字间空格，fast 模型的输出更连续。",
+    "signal":"Chinese text recognition inserts unwanted spaces between ideographs; preserve punctuation and mixed language spacing.",
+    "pending":"对比 chi_sim fast 和基于 Unicode 文字类别的空格归一化，分别计中文误空格和中英文边界误删。"
+  },
+  {
+    "id":"SC-19","category":"字符","title":"Kannada 识别漏掉整词","source":"https://github.com/tesseract-ocr/tesseract/issues/681","date":"2017-01-26",
+    "need":"保留 Kannada（卡纳达语）扫描文档的完整文字。","failure":"报告者对照真值和 LSTM 输出，指出部分词在识别中整词缺失。",
+    "signal":"Kannada OCR misses entire words in printed lines; an Indic-script recognizer requires coverage tests.",
+    "pending":"准备有词级标注的 Kannada 印刷语料，比较当前语言包与支持该文字的本地模型，并统计删词率。"
+  },
+  {
+    "id":"SC-20","category":"方向","title":"hOCR 缺少文字方向坐标","source":"https://github.com/tesseract-ocr/tesseract/issues/2303","date":"2019-03-08",
+    "need":"从 hOCR 读取行级方向以便重排可搜索文档。","failure":"报告所用的 LSTM 输出缺少旧引擎提供的 textangle 属性。",
+    "signal":"Missing text angle metadata in hOCR layout output for rotated text lines.",
+    "pending":"从本地文本检测四边形计算行角度并导出 hOCR，逐行核对角误差和阅读顺序。"
+  }
+]

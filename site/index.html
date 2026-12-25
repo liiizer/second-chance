@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Second Chance 用今天的本地 OCR 技术，重新检验历史产品障碍。">
+  <meta name="theme-color" content="#f7f6ef">
+  <title>Second Chance · 旧问题，新实验</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <a class="skip" href="#archive">跳到案例档案</a>
+  <header class="masthead">
+    <div class="wrap nav">
+      <a href="./" class="brand" aria-label="Second Chance 首页">
+        <span class="monogram" aria-hidden="true">↻</span><span>Second Chance</span>
+      </a>
+      <nav aria-label="站点导航">
+        <a href="#archive">案例档案</a>
+        <a href="#experiment">实验对照</a>
+        <a class="github" href="https://github.com/liiizer/second-chance">GitHub <span aria-hidden="true">↗</span></a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <section class="hero" aria-labelledby="headline">
+      <div class="hero-content">
+        <p class="eyebrow"><span class="live-dot"></span> 本地 OCR 实验档案</p>
+        <h1 id="headline">旧问题，<br>新实验<span class="period">。</span></h1>
+        <p class="intro">有些设想搁置，是因为当时的技术还不够好。<br class="desktop">我们找回历史失败条件，用今天的工具重新测试。</p>
+        <a class="primary" href="#archive">浏览案例 <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure class="lab-window">
+        <div class="lab-window-header"><span>OCR / 合成样本</span><span><i></i> CPU ONLY</span></div>
+        <div class="sample-frame">
+          <div class="paper">
+            <img src="fixtures/SC-05-preview.png" alt="实验 SC-05 的英文合成文档样本" width="530" height="195">
+          </div>
+          <span class="corner tl"></span><span class="corner tr"></span>
+          <span class="corner bl"></span><span class="corner br"></span>
+          <div class="scanline"></div>
+        </div>
+        <figcaption><span>SC-05 · 方向检测</span><span>合成夹具 / 01</span></figcaption>
+      </figure>
+    </section>
+
+    <section class="stats" aria-label="案例汇总">
+      <div><span id="total">…</span><small>历史案例</small></div>
+      <div><span id="tested">…</span><small>完成实测</small></div>
+      <div><span id="improvements">…</span><small>代理验证改善</small></div>
+      <div><span id="pending">…</span><small>待建实验</small></div>
+    </section>
+
+    <section id="archive" class="section" aria-labelledby="archive-title">
+      <div class="section-heading">
+        <div><h2 id="archive-title">案例档案</h2><p>从失败条件出发，查看今天的可测方案。</p></div>
+        <label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="搜索问题、技术或编号" aria-label="搜索案例"></label>
+      </div>
+      <div class="controls">
+        <div class="filters" aria-label="按实验状态筛选">
+          <button type="button" data-filter="all" aria-pressed="true">全部</button>
+          <button type="button" data-filter="improved" aria-pressed="false">有改善</button>
+          <button type="button" data-filter="failed" aria-pressed="false">未达标</button>
+          <button type="button" data-filter="baseline_ok" aria-pressed="false">基线已达标</button>
+          <button type="button" data-filter="pending" aria-pressed="false">待验证</button>
+          <button type="button" data-filter="error" aria-pressed="false" hidden>运行异常</button>
+        </div>
+        <label class="sort"><span>排序</span> <select id="sort" aria-label="案例排序"><option value="id">案例编号</option><option value="match">模型匹配度</option><option value="new">时间最新</option></select></label>
+      </div>
+      <p id="count" class="count" role="status">正在读取案例…</p>
+      <div id="cards" class="cards"></div>
+      <noscript><p>需要 JavaScript 浏览档案。你也可以下载 <a href="cases.json">案例数据</a> 和 <a href="report.json">实测报告</a>。</p></noscript>
+    </section>
+
+    <section id="experiment" class="section experiment" aria-labelledby="experiment-title">
+      <div class="section-heading"><div><h2 id="experiment-title">模型筛选 vs. 随机挑选</h2><p>同一批代理实验，同样的选题数量。</p></div><a id="run-link" class="button secondary" href="https://github.com/liiizer/second-chance/actions/workflows/retest.yml">云端运行 ↗</a></div>
+      <div id="comparison"><p>正在读取实验结果…</p></div>
+      <details class="methodology">
+        <summary>实验口径与复现</summary>
+        <p>MiniLM 按英文失败描述与候选能力的语义相似度排序。前五名与可测集合中所有同规模的无放回随机组合比较，检验的是本轮筛选表现。</p>
+        <p>每条可测案例使用 3 张合成图和同一代 Tesseract 引擎。字符错误率按总编辑距离除以参考字符数，中位耗时来自 3 个冷进程，峰值 RSS 取进程树采样最大值。验收阈值为字符错误率 ≤ 5%、耗时 ≤ 3 秒、峰值 RSS ≤ 256 MiB，资源类另有内存改善判据。</p>
+        <p>这是小样本代理实验。历史附件、旧版本原始环境、实际端侧设备和独立测试集仍需专项验证。</p>
+        <div class="source-links"><a href="report.json">实验报告 ↗</a><a href="plan.json">预先排名 ↗</a><a href="progress.log">进度日志 ↗</a><a href="SPEC.md">实验规格 ↗</a></div>
+      </details>
+    </section>
+  </main>
+  <footer><div class="wrap"><span>Second Chance</span><span id="build-date">本地文档识别</span><a href="https://github.com/liiizer/second-chance">项目源码 ↗</a></div></footer>
+  <dialog id="detail" aria-labelledby="detail-title">
+    <div class="dialog-bar"><span>案例详情</span><form method="dialog"><button autofocus aria-label="关闭详情">×</button></form></div>
+    <div id="detail-body" class="dialog-body"></div>
+  </dialog>
+</body>
+</html>

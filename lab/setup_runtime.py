@@ -1,4 +1,4 @@
-"""Lay out the pinned Python wheels and model in the project runtime."""
+"""Lay out the pinned Ubuntu packages, Python wheels, and model in the project runtime."""
 import hashlib
 import io
 import json
@@ -24,3 +24,5 @@ for asset in json.loads((ROOT / "lab/runtime-lock.json").read_text()):
     if target.suffix == ".whl":
         with ZipFile(io.BytesIO(data)) as wheel:
             wheel.extractall(RUNTIME / "python")
+    if target.suffix == ".deb":
+        subprocess.run(["dpkg-deb", "-x", str(target), str(RUNTIME / "system")], check=True)

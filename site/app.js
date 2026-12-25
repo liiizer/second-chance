@@ -32,11 +32,14 @@ function card(item) {
     improved: "达到本轮改善判据", failed: "候选未通过本轮阈值",
     baseline_ok: "当前基线已通过本轮阈值", pending: "尚未运行专项实验", error: "保留异常实验记录",
   };
+  const evidence = item.fixture && result.candidate
+    ? `${escapeHtml(candidateLabel(item))} · CER ${percent(result.candidate.cer)}`
+    : summary[result.status];
   return `<article class="case">
     <div class="case-top"><span class="case-meta">${escapeHtml(item.id)} / ${escapeHtml(item.category)}</span>${badge(result.status)}</div>
     <h3>${escapeHtml(item.title)}</h3>
     <p>${escapeHtml(item.failure)}</p>
-    <div class="case-bottom"><small>${summary[result.status]}</small><button type="button" data-case="${item.id}" aria-label="查看${escapeHtml(item.title)}">查看详情 ↗</button></div>
+    <div class="case-bottom"><small>${evidence}</small><button type="button" data-case="${item.id}" aria-label="查看${escapeHtml(item.title)}">查看详情 ↗</button></div>
   </article>`;
 }
 

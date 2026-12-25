@@ -15,7 +15,7 @@
 
 从 [Actions](https://github.com/liiizer/second-chance/actions/workflows/retest.yml) 运行 **Retest and publish**。结果和进度日志保存在当次 run 的 `retest-evidence-<attempt>` 产物。填入原运行 ID 和 attempt 可尝试恢复同一提交、同类 CPU 的完成记录。运行有固定上限，候选提取和初始化需要联网，OCR 和排名使用本地文件。
 
-Ubuntu 24.04 x86-64、Python 3.12 和标准 Noble 软件源。
+使用 Ubuntu 24.04 x86-64、Python 3.12。运行库来自固定的 Ubuntu 软件包快照，软件包、Python wheels 和模型均校验 SHA-256。
 
 ```sh
 bash lab/setup-runtime.sh

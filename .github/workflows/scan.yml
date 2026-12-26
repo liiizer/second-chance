@@ -2,6 +2,9 @@ name: Daily historical project scan
 
 on:
   schedule:
+    # Primary: 01:37 Asia/Shanghai. Keep the 08:17 fallback for delayed/dropped runs.
+    # scan.py reuses a verified complete report for the same Beijing date.
+    - cron: '37 17 * * *'
     - cron: '17 0 * * *'
   workflow_dispatch:
     inputs:

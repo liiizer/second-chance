@@ -1,0 +1,1271 @@
+{
+  "date": "2026-12-27",
+  "status": "complete",
+  "workflow_url": "https://github.com/liiizer/second-chance/actions/runs/52008334995",
+  "commit": "206c7201304538cf0a9b3632d38c8effeabe2abd",
+  "target": 50,
+  "scanned": 50,
+  "candidate_repositories": 582,
+  "cutoff": "2024-12-27",
+  "repos_with_old_issues": 32,
+  "repos_with_leads": 21,
+  "repos_without_issues_access": 0,
+  "revisited_from_previous_7_days": 0,
+  "queries": [
+    {
+      "query": "topic:ocr created:<=2024-12-27 stars:3..10000 fork:false is:public",
+      "returned": 100,
+      "total": 2560
+    },
+    {
+      "query": "ocr in:name,description created:<=2024-12-27 stars:3..10000 fork:false is:public",
+      "returned": 100,
+      "total": 5971
+    },
+    {
+      "query": "\"document scanner\" in:name,description created:<=2024-12-27 stars:3..10000 fork:false is:public",
+      "returned": 100,
+      "total": 231
+    },
+    {
+      "query": "topic:document-scanner created:<=2024-12-27 stars:3..10000 fork:false is:public",
+      "returned": 93,
+      "total": 93
+    },
+    {
+      "query": "ocr in:description topic:pdf created:<=2024-12-27 stars:3..10000 fork:false is:public",
+      "returned": 71,
+      "total": 71
+    },
+    {
+      "query": "topic:document-analysis created:<=2024-12-27 stars:3..10000 fork:false is:public",
+      "returned": 68,
+      "total": 68
+    },
+    {
+      "query": "\"text detection\" in:description created:<=2024-12-27 stars:3..10000 fork:false is:public",
+      "returned": 100,
+      "total": 352
+    },
+    {
+      "query": "\"document layout\" in:description created:<=2024-12-27 stars:3..10000 fork:false is:public",
+      "returned": 44,
+      "total": 44
+    }
+  ],
+  "triage_shortlist": [
+    {
+      "number": 1,
+      "title": "[BUG] The search does not work in Russian.",
+      "source": "https://github.com/scambier/obsidian-text-extractor/issues/1",
+      "opened": "2023-01-14",
+      "comments": 9,
+      "signals": [
+        "图像质量",
+        "失败"
+      ],
+      "triage_score": 5,
+      "repo": "scambier/obsidian-text-extractor"
+    },
+    {
+      "number": 7,
+      "title": "loadSettings @ threads",
+      "source": "https://github.com/TUWien/ReadFramework/issues/7",
+      "opened": "2017-05-10",
+      "comments": 7,
+      "signals": [
+        "版面",
+        "失败"
+      ],
+      "triage_score": 5,
+      "repo": "TUWien/ReadFramework"
+    },
+    {
+      "number": 41,
+      "title": "Support for Training with Extremely Long Images (e.g., [48, 800] or Aspect Ratio ≥ 16)",
+      "source": "https://github.com/Topdu/OpenOCR/issues/41",
+      "opened": "2024-11-28",
+      "comments": 5,
+      "signals": [
+        "资源",
+        "图像质量"
+      ],
+      "triage_score": 5,
+      "repo": "Topdu/OpenOCR"
+    },
+    {
+      "number": 6,
+      "title": "pdftohtml does not create any scanned page with formats png and jpg",
+      "source": "https://github.com/WZBSocialScienceCenter/pdftabextract/issues/6",
+      "opened": "2017-12-14",
+      "comments": 1,
+      "signals": [
+        "版面",
+        "失败"
+      ],
+      "triage_score": 5,
+      "repo": "WZBSocialScienceCenter/pdftabextract"
+    },
+    {
+      "number": 6,
+      "title": "[Enhancement] Add visual embeddings (for LayoutLMv2 / LayoutXLM)",
+      "source": "https://github.com/aws-samples/amazon-textract-transformer-pipeline/issues/6",
+      "opened": "2021-11-17",
+      "comments": 0,
+      "signals": [
+        "资源",
+        "版面"
+      ],
+      "triage_score": 5,
+      "repo": "aws-samples/amazon-textract-transformer-pipeline"
+    },
+    {
+      "number": 325,
+      "title": "Officejet 6700 premium issue - No shortcut yet available",
+      "source": "https://github.com/manuc66/node-hp-scan-to/issues/325",
+      "opened": "2021-09-07",
+      "comments": 28,
+      "signals": [
+        "失败"
+      ],
+      "triage_score": 3,
+      "repo": "manuc66/node-hp-scan-to"
+    },
+    {
+      "number": 376,
+      "title": "Abnormal GPU memory use in training CondInst",
+      "source": "https://github.com/aim-uofa/AdelaiDet/issues/376",
+      "opened": "2021-05-27",
+      "comments": 10,
+      "signals": [
+        "资源"
+      ],
+      "triage_score": 3,
+      "repo": "aim-uofa/AdelaiDet"
+    },
+    {
+      "number": 12,
+      "title": "win10安装出现错误",
+      "source": "https://github.com/blaisewang/img2latex-mathpix/issues/12",
+      "opened": "2019-11-09",
+      "comments": 9,
+      "signals": [
+        "失败"
+      ],
+      "triage_score": 3,
+      "repo": "blaisewang/img2latex-mathpix"
+    },
+    {
+      "number": 156,
+      "title": "setup.py的问题",
+      "source": "https://github.com/MhLiao/DB/issues/156",
+      "opened": "2020-04-28",
+      "comments": 8,
+      "signals": [
+        "失败"
+      ],
+      "triage_score": 3,
+      "repo": "MhLiao/DB"
+    },
+    {
+      "number": 35,
+      "title": "How to reproduce the performance of f1-score=80.83 on ICDAR2015?",
+      "source": "https://github.com/argman/EAST/issues/35",
+      "opened": "2017-09-12",
+      "comments": 8,
+      "signals": [
+        "资源"
+      ],
+      "triage_score": 3,
+      "repo": "argman/EAST"
+    }
+  ],
+  "repositories": [
+    {
+      "id": 211710523,
+      "repo": "blaisewang/img2latex-mathpix",
+      "url": "https://github.com/blaisewang/img2latex-mathpix",
+      "created_at": "2019-09-29",
+      "stars": 1399,
+      "archived": true,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 39,
+      "leads": [
+        {
+          "number": 12,
+          "title": "win10安装出现错误",
+          "source": "https://github.com/blaisewang/img2latex-mathpix/issues/12",
+          "opened": "2019-11-09",
+          "comments": 9,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 74,
+          "title": "[Bug] Bash script does not execute JDK 11 but Gradle does",
+          "source": "https://github.com/blaisewang/img2latex-mathpix/issues/74",
+          "opened": "2020-04-17",
+          "comments": 9,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 265323358,
+      "repo": "ternaus/midv-500-models",
+      "url": "https://github.com/ternaus/midv-500-models",
+      "created_at": "2020-05-19",
+      "stars": 80,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 50837639,
+      "repo": "TUWien/ReadFramework",
+      "url": "https://github.com/TUWien/ReadFramework",
+      "created_at": "2016-02-01",
+      "stars": 5,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 5,
+      "leads": [
+        {
+          "number": 7,
+          "title": "loadSettings @ threads",
+          "source": "https://github.com/TUWien/ReadFramework/issues/7",
+          "opened": "2017-05-10",
+          "comments": 7,
+          "signals": [
+            "版面",
+            "失败"
+          ],
+          "triage_score": 5
+        }
+      ]
+    },
+    {
+      "id": 776812016,
+      "repo": "zhouying20/HMGC",
+      "url": "https://github.com/zhouying20/HMGC",
+      "created_at": "2024-03-24",
+      "stars": 60,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 3,
+      "leads": []
+    },
+    {
+      "id": 98879196,
+      "repo": "argman/EAST",
+      "url": "https://github.com/argman/EAST",
+      "created_at": "2017-07-31",
+      "stars": 3054,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 39,
+      "leads": [
+        {
+          "number": 35,
+          "title": "How to reproduce the performance of f1-score=80.83 on ICDAR2015?",
+          "source": "https://github.com/argman/EAST/issues/35",
+          "opened": "2017-09-12",
+          "comments": 8,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 10,
+          "title": "Problem during training",
+          "source": "https://github.com/argman/EAST/issues/10",
+          "opened": "2017-08-10",
+          "comments": 5,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 475597305,
+      "repo": "WebsiteBeaver/android-document-scanner",
+      "url": "https://github.com/WebsiteBeaver/android-document-scanner",
+      "created_at": "2022-03-29",
+      "stars": 90,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 21,
+      "leads": [
+        {
+          "number": 29,
+          "title": "OpenCV assertion issue causing multiple crashes",
+          "source": "https://github.com/WebsiteBeaver/android-document-scanner/issues/29",
+          "opened": "2023-03-01",
+          "comments": 6,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 41,
+          "title": "Crash on Landscape Camera Orientation",
+          "source": "https://github.com/WebsiteBeaver/android-document-scanner/issues/41",
+          "opened": "2023-12-01",
+          "comments": 3,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 434567138,
+      "repo": "fredericoo/pdf-parser",
+      "url": "https://github.com/fredericoo/pdf-parser",
+      "created_at": "2021-12-03",
+      "stars": 34,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 479707842,
+      "repo": "ViTAE-Transformer/ViTAE-Transformer-Scene-Text-Detection",
+      "url": "https://github.com/ViTAE-Transformer/ViTAE-Transformer-Scene-Text-Detection",
+      "created_at": "2022-04-09",
+      "stars": 95,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 8,
+      "leads": [
+        {
+          "number": 8,
+          "title": "Excessive graphic memory usage in inference phace",
+          "source": "https://github.com/ViTAE-Transformer/ViTAE-Transformer-Scene-Text-Detection/issues/8",
+          "opened": "2023-02-13",
+          "comments": 2,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 2,
+          "title": "如何训练自己的模型？",
+          "source": "https://github.com/ViTAE-Transformer/ViTAE-Transformer-Scene-Text-Detection/issues/2",
+          "opened": "2022-08-05",
+          "comments": 22,
+          "signals": [
+            "端侧"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 716799237,
+      "repo": "reworkd/tarsier",
+      "url": "https://github.com/reworkd/tarsier",
+      "created_at": "2023-11-09",
+      "stars": 1769,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 8,
+      "leads": []
+    },
+    {
+      "id": 228713529,
+      "repo": "HarvestProfit/react-native-rectangle-scanner",
+      "url": "https://github.com/HarvestProfit/react-native-rectangle-scanner",
+      "created_at": "2019-12-17",
+      "stars": 195,
+      "archived": true,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 33,
+      "leads": [
+        {
+          "number": 63,
+          "title": "Android device crashes while processing image.",
+          "source": "https://github.com/HarvestProfit/react-native-rectangle-scanner/issues/63",
+          "opened": "2020-07-30",
+          "comments": 1,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 61,
+          "title": "Unable to access cached Images when testing on device",
+          "source": "https://github.com/HarvestProfit/react-native-rectangle-scanner/issues/61",
+          "opened": "2020-07-18",
+          "comments": 4,
+          "signals": [
+            "端侧"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 106207858,
+      "repo": "gsauthof/adf2pdf",
+      "url": "https://github.com/gsauthof/adf2pdf",
+      "created_at": "2017-10-08",
+      "stars": 7,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 1,
+      "leads": []
+    },
+    {
+      "id": 6428448,
+      "repo": "munshkr/layout-analysis",
+      "url": "https://github.com/munshkr/layout-analysis",
+      "created_at": "2012-10-28",
+      "stars": 6,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 235718232,
+      "repo": "aim-uofa/AdelaiDet",
+      "url": "https://github.com/aim-uofa/AdelaiDet",
+      "created_at": "2020-01-23",
+      "stars": 3479,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 39,
+      "leads": [
+        {
+          "number": 376,
+          "title": "Abnormal GPU memory use in training CondInst",
+          "source": "https://github.com/aim-uofa/AdelaiDet/issues/376",
+          "opened": "2021-05-27",
+          "comments": 10,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 113709804,
+      "repo": "manuc66/node-hp-scan-to",
+      "url": "https://github.com/manuc66/node-hp-scan-to",
+      "created_at": "2017-12-09",
+      "stars": 318,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 17,
+      "leads": [
+        {
+          "number": 325,
+          "title": "Officejet 6700 premium issue - No shortcut yet available",
+          "source": "https://github.com/manuc66/node-hp-scan-to/issues/325",
+          "opened": "2021-09-07",
+          "comments": 28,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 998,
+          "title": "Support device with no Platen: `TypeError: Cannot read properties of undefined at get platenMaxWidth`",
+          "source": "https://github.com/manuc66/node-hp-scan-to/issues/998",
+          "opened": "2024-10-08",
+          "comments": 11,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 206486007,
+      "repo": "sohaib023/T-Truth",
+      "url": "https://github.com/sohaib023/T-Truth",
+      "created_at": "2019-09-05",
+      "stars": 3,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 713785080,
+      "repo": "Vidhi1290/LLM---Detect-AI-Generated-Text",
+      "url": "https://github.com/Vidhi1290/LLM---Detect-AI-Generated-Text",
+      "created_at": "2023-11-03",
+      "stars": 75,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 197900256,
+      "repo": "LinXueyuanStdio/LaTeX_OCR_PRO",
+      "url": "https://github.com/LinXueyuanStdio/LaTeX_OCR_PRO",
+      "created_at": "2019-07-20",
+      "stars": 1315,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 18,
+      "leads": []
+    },
+    {
+      "id": 511776325,
+      "repo": "yushulx/maui-barcode-mrz-document-scanner",
+      "url": "https://github.com/yushulx/maui-barcode-mrz-document-scanner",
+      "created_at": "2022-07-08",
+      "stars": 32,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 271505968,
+      "repo": "omni-us/research-ContentDistillation-HTR",
+      "url": "https://github.com/omni-us/research-ContentDistillation-HTR",
+      "created_at": "2020-06-11",
+      "stars": 5,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 147651977,
+      "repo": "FakerYFX/InceptText-Tensorflow",
+      "url": "https://github.com/FakerYFX/InceptText-Tensorflow",
+      "created_at": "2018-09-06",
+      "stars": 115,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 5,
+      "leads": []
+    },
+    {
+      "id": 48272416,
+      "repo": "bgshih/crnn",
+      "url": "https://github.com/bgshih/crnn",
+      "created_at": "2015-12-19",
+      "stars": 2105,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 40,
+      "leads": [
+        {
+          "number": 13,
+          "title": "Issues faced when changing Image Height from 32",
+          "source": "https://github.com/bgshih/crnn/issues/13",
+          "opened": "2016-06-14",
+          "comments": 2,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 52,
+          "title": "What version of this program does it work with?(32bit or 64bit)",
+          "source": "https://github.com/bgshih/crnn/issues/52",
+          "opened": "2017-05-01",
+          "comments": 2,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 165494444,
+      "repo": "17S051031/document-scanner",
+      "url": "https://github.com/17S051031/document-scanner",
+      "created_at": "2019-01-13",
+      "stars": 22,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 112627852,
+      "repo": "Yuliang-Liu/Curve-Text-Detector",
+      "url": "https://github.com/Yuliang-Liu/Curve-Text-Detector",
+      "created_at": "2017-11-30",
+      "stars": 651,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 40,
+      "leads": [
+        {
+          "number": 36,
+          "title": "Convert annotations of other datasets to CTW's format",
+          "source": "https://github.com/Yuliang-Liu/Curve-Text-Detector/issues/36",
+          "opened": "2019-05-10",
+          "comments": 4,
+          "signals": [
+            "版面"
+          ],
+          "triage_score": 2
+        },
+        {
+          "number": 19,
+          "title": "detect rotate rectangles",
+          "source": "https://github.com/Yuliang-Liu/Curve-Text-Detector/issues/19",
+          "opened": "2018-10-17",
+          "comments": 2,
+          "signals": [
+            "版面"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 332045320,
+      "repo": "LivingSkyTechnologies/Dense_Article_Dataset_DAD",
+      "url": "https://github.com/LivingSkyTechnologies/Dense_Article_Dataset_DAD",
+      "created_at": "2021-01-22",
+      "stars": 16,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 410550513,
+      "repo": "wangfreexx/wangfreexx-tianruoocr-cl-paddle",
+      "url": "https://github.com/wangfreexx/wangfreexx-tianruoocr-cl-paddle",
+      "created_at": "2021-09-26",
+      "stars": 1346,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 36,
+      "leads": []
+    },
+    {
+      "id": 596038243,
+      "repo": "doo/scanbot-sdk-example-ionic-react",
+      "url": "https://github.com/doo/scanbot-sdk-example-ionic-react",
+      "created_at": "2023-02-01",
+      "stars": 17,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 62884666,
+      "repo": "WZBSocialScienceCenter/pdftabextract",
+      "url": "https://github.com/WZBSocialScienceCenter/pdftabextract",
+      "created_at": "2016-07-08",
+      "stars": 2251,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 18,
+      "leads": [
+        {
+          "number": 6,
+          "title": "pdftohtml does not create any scanned page with formats png and jpg",
+          "source": "https://github.com/WZBSocialScienceCenter/pdftabextract/issues/6",
+          "opened": "2017-12-14",
+          "comments": 1,
+          "signals": [
+            "版面",
+            "失败"
+          ],
+          "triage_score": 5
+        },
+        {
+          "number": 11,
+          "title": "Not able to create  vertical lines and  recognize clusters",
+          "source": "https://github.com/WZBSocialScienceCenter/pdftabextract/issues/11",
+          "opened": "2018-02-20",
+          "comments": 3,
+          "signals": [
+            "图像质量",
+            "版面"
+          ],
+          "triage_score": 4
+        }
+      ]
+    },
+    {
+      "id": 78339035,
+      "repo": "rbaguila/document-layout-analysis",
+      "url": "https://github.com/rbaguila/document-layout-analysis",
+      "created_at": "2017-01-08",
+      "stars": 126,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 103164952,
+      "repo": "tesseract-ocr/tessdata_best",
+      "url": "https://github.com/tesseract-ocr/tessdata_best",
+      "created_at": "2017-09-11",
+      "stars": 1624,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 29,
+      "leads": [
+        {
+          "number": 8,
+          "title": "crash when use tesseract 4 from cocoapod",
+          "source": "https://github.com/tesseract-ocr/tessdata_best/issues/8",
+          "opened": "2017-10-06",
+          "comments": 4,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 67,
+          "title": "Ara language is showing \"empty page!!\" on one laptop and gives the answer on another  ",
+          "source": "https://github.com/tesseract-ocr/tessdata_best/issues/67",
+          "opened": "2022-01-19",
+          "comments": 4,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 563683701,
+      "repo": "tony-xlh/react-native-document-scanner",
+      "url": "https://github.com/tony-xlh/react-native-document-scanner",
+      "created_at": "2022-11-09",
+      "stars": 44,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 4,
+      "leads": [
+        {
+          "number": 2,
+          "title": "Project Fails to Start - Incompatible DynamsoftDocumentNormalizer Version",
+          "source": "https://github.com/tony-xlh/react-native-document-scanner/issues/2",
+          "opened": "2023-07-08",
+          "comments": 2,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 3,
+          "title": "Build failed cmake",
+          "source": "https://github.com/tony-xlh/react-native-document-scanner/issues/3",
+          "opened": "2024-02-04",
+          "comments": 3,
+          "signals": [
+            "端侧"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 808665467,
+      "repo": "Topdu/OpenOCR",
+      "url": "https://github.com/Topdu/OpenOCR",
+      "created_at": "2024-05-31",
+      "stars": 1542,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 18,
+      "leads": [
+        {
+          "number": 41,
+          "title": "Support for Training with Extremely Long Images (e.g., [48, 800] or Aspect Ratio ≥ 16)",
+          "source": "https://github.com/Topdu/OpenOCR/issues/41",
+          "opened": "2024-11-28",
+          "comments": 5,
+          "signals": [
+            "资源",
+            "图像质量"
+          ],
+          "triage_score": 5
+        },
+        {
+          "number": 15,
+          "title": "Why is the test accuracy of SMTR only 0.746？",
+          "source": "https://github.com/Topdu/OpenOCR/issues/15",
+          "opened": "2024-08-29",
+          "comments": 15,
+          "signals": [
+            "图像质量"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 387539898,
+      "repo": "SamuelMosesA/DocumentLayoutSegmentation",
+      "url": "https://github.com/SamuelMosesA/DocumentLayoutSegmentation",
+      "created_at": "2021-07-19",
+      "stars": 6,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 890457827,
+      "repo": "kalinjul/EasyDocumentScan",
+      "url": "https://github.com/kalinjul/EasyDocumentScan",
+      "created_at": "2024-11-18",
+      "stars": 13,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 611747675,
+      "repo": "svitlana1209/OCR-search",
+      "url": "https://github.com/svitlana1209/OCR-search",
+      "created_at": "2023-03-09",
+      "stars": 6,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 112569794,
+      "repo": "hwalsuklee/awesome-deep-text-detection-recognition",
+      "url": "https://github.com/hwalsuklee/awesome-deep-text-detection-recognition",
+      "created_at": "2017-11-30",
+      "stars": 2531,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 4,
+      "leads": [
+        {
+          "number": 1,
+          "title": "waiting paper list (CVPR 2019)",
+          "source": "https://github.com/hwalsuklee/awesome-deep-text-detection-recognition/issues/1",
+          "opened": "2019-02-26",
+          "comments": 2,
+          "signals": [
+            "端侧"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 314762563,
+      "repo": "endalk200/document-scanner",
+      "url": "https://github.com/endalk200/document-scanner",
+      "created_at": "2020-11-21",
+      "stars": 32,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 770242527,
+      "repo": "pleb631/pdfLayoutDet",
+      "url": "https://github.com/pleb631/pdfLayoutDet",
+      "created_at": "2024-03-11",
+      "stars": 9,
+      "archived": true,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 145804560,
+      "repo": "ZER-0-NE/EAST-Detector-for-text-detection-using-OpenCV",
+      "url": "https://github.com/ZER-0-NE/EAST-Detector-for-text-detection-using-OpenCV",
+      "created_at": "2018-08-23",
+      "stars": 113,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 4,
+      "leads": []
+    },
+    {
+      "id": 747244333,
+      "repo": "Saeed-Biabani/Document-Scanner",
+      "url": "https://github.com/Saeed-Biabani/Document-Scanner",
+      "created_at": "2024-01-23",
+      "stars": 20,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 628559386,
+      "repo": "awesome-yasin/PDF-Verse",
+      "url": "https://github.com/awesome-yasin/PDF-Verse",
+      "created_at": "2023-04-16",
+      "stars": 282,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 4,
+      "leads": [
+        {
+          "number": 35,
+          "title": "Text in PDF is a bit blurry-like on PDF Editor Tool",
+          "source": "https://github.com/awesome-yasin/PDF-Verse/issues/35",
+          "opened": "2023-12-28",
+          "comments": 0,
+          "signals": [
+            "图像质量"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 222452465,
+      "repo": "MhLiao/DB",
+      "url": "https://github.com/MhLiao/DB",
+      "created_at": "2019-11-18",
+      "stars": 2273,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 38,
+      "leads": [
+        {
+          "number": 156,
+          "title": "setup.py的问题",
+          "source": "https://github.com/MhLiao/DB/issues/156",
+          "opened": "2020-04-28",
+          "comments": 8,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 351,
+          "title": "Do the text boundary boxes in annotation files have to be as close as possible to the text itself?",
+          "source": "https://github.com/MhLiao/DB/issues/351",
+          "opened": "2022-10-24",
+          "comments": 5,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 13492546,
+      "repo": "otiai10/gosseract",
+      "url": "https://github.com/otiai10/gosseract",
+      "created_at": "2013-10-11",
+      "stars": 3150,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 29,
+      "leads": [
+        {
+          "number": 124,
+          "title": "Tesseract BaseAPI memory leak",
+          "source": "https://github.com/otiai10/gosseract/issues/124",
+          "opened": "2018-04-25",
+          "comments": 6,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 237308877,
+      "repo": "murtazahassan/Document-Scanner",
+      "url": "https://github.com/murtazahassan/Document-Scanner",
+      "created_at": "2020-01-30",
+      "stars": 148,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 580440966,
+      "repo": "scambier/obsidian-text-extractor",
+      "url": "https://github.com/scambier/obsidian-text-extractor",
+      "created_at": "2022-12-20",
+      "stars": 661,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 28,
+      "leads": [
+        {
+          "number": 1,
+          "title": "[BUG] The search does not work in Russian.",
+          "source": "https://github.com/scambier/obsidian-text-extractor/issues/1",
+          "opened": "2023-01-14",
+          "comments": 9,
+          "signals": [
+            "图像质量",
+            "失败"
+          ],
+          "triage_score": 5
+        },
+        {
+          "number": 62,
+          "title": "[Feature request] \n\nIs it possible to someday support mobile? I use the Text Generator plugin which uses this plugin. But because I travel a lot, I use my Android phone almost excl",
+          "source": "https://github.com/scambier/obsidian-text-extractor/issues/62",
+          "opened": "2024-08-16",
+          "comments": 1,
+          "signals": [
+            "端侧",
+            "失败"
+          ],
+          "triage_score": 5
+        }
+      ]
+    },
+    {
+      "id": 98090802,
+      "repo": "shinjayne/shinTB",
+      "url": "https://github.com/shinjayne/shinTB",
+      "created_at": "2017-07-23",
+      "stars": 89,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 2,
+      "leads": []
+    },
+    {
+      "id": 82686448,
+      "repo": "ypwhs/captcha_break",
+      "url": "https://github.com/ypwhs/captcha_break",
+      "created_at": "2017-02-21",
+      "stars": 2822,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 19,
+      "leads": []
+    },
+    {
+      "id": 116018105,
+      "repo": "andreluisjunqueira/react-native-document-scanner-android",
+      "url": "https://github.com/andreluisjunqueira/react-native-document-scanner-android",
+      "created_at": "2018-01-02",
+      "stars": 84,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 6,
+      "leads": []
+    },
+    {
+      "id": 406439678,
+      "repo": "aws-samples/amazon-textract-transformer-pipeline",
+      "url": "https://github.com/aws-samples/amazon-textract-transformer-pipeline",
+      "created_at": "2021-09-14",
+      "stars": 106,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 8,
+      "leads": [
+        {
+          "number": 6,
+          "title": "[Enhancement] Add visual embeddings (for LayoutLMv2 / LayoutXLM)",
+          "source": "https://github.com/aws-samples/amazon-textract-transformer-pipeline/issues/6",
+          "opened": "2021-11-17",
+          "comments": 0,
+          "signals": [
+            "资源",
+            "版面"
+          ],
+          "triage_score": 5
+        },
+        {
+          "number": 22,
+          "title": "[Enhancement] Drop-in alternative open-source OCR engine(s)",
+          "source": "https://github.com/aws-samples/amazon-textract-transformer-pipeline/issues/22",
+          "opened": "2022-09-14",
+          "comments": 0,
+          "signals": [
+            "版面",
+            "端侧"
+          ],
+          "triage_score": 4
+        }
+      ]
+    },
+    {
+      "id": 162658256,
+      "repo": "YukangWang/TextField",
+      "url": "https://github.com/YukangWang/TextField",
+      "created_at": "2018-12-21",
+      "stars": 100,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 2,
+      "leads": []
+    },
+    {
+      "id": 106088927,
+      "repo": "senlinuc/caffe_ocr",
+      "url": "https://github.com/senlinuc/caffe_ocr",
+      "created_at": "2017-10-07",
+      "stars": 1302,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 40,
+      "leads": [
+        {
+          "number": 131,
+          "title": "大佬好！关于 train.prototxt 的 label",
+          "source": "https://github.com/senlinuc/caffe_ocr/issues/131",
+          "opened": "2020-07-13",
+          "comments": 5,
+          "signals": [
+            "端侧"
+          ],
+          "triage_score": 2
+        },
+        {
+          "number": 62,
+          "title": "win7+gtx970  cuda8.0 编译报错 \"C:\\Program Files\\NVIDIA GPU Computing Toolkit\\CUDA\\v8.0\\bin\\nvcc.exe\" -gencode=arch=compute_20,code=\\\"sm_20,compute_20\\\" --",
+          "source": "https://github.com/senlinuc/caffe_ocr/issues/62",
+          "opened": "2018-05-06",
+          "comments": 1,
+          "signals": [
+            "端侧"
+          ],
+          "triage_score": 2
+        }
+      ]
+    }
+  ]
+}

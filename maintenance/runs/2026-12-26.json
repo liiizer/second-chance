@@ -1,0 +1,1092 @@
+{
+  "date": "2026-12-26",
+  "status": "complete",
+  "workflow_url": "https://github.com/liiizer/second-chance/actions/runs/51904850592",
+  "commit": "9f16b93ad15b361c1b1f90e299fe3cf7c0de9f26",
+  "target": 50,
+  "scanned": 50,
+  "candidate_repositories": 581,
+  "cutoff": "2024-12-26",
+  "repos_with_old_issues": 30,
+  "repos_with_leads": 14,
+  "repos_without_issues_access": 3,
+  "revisited_from_previous_7_days": 0,
+  "queries": [
+    {
+      "query": "topic:ocr created:<=2024-12-26 stars:3..10000 fork:false is:public",
+      "returned": 100,
+      "total": 2555
+    },
+    {
+      "query": "ocr in:name,description created:<=2024-12-26 stars:3..10000 fork:false is:public",
+      "returned": 100,
+      "total": 5967
+    },
+    {
+      "query": "\"document scanner\" in:name,description created:<=2024-12-26 stars:3..10000 fork:false is:public",
+      "returned": 100,
+      "total": 231
+    },
+    {
+      "query": "topic:document-scanner created:<=2024-12-26 stars:3..10000 fork:false is:public",
+      "returned": 93,
+      "total": 93
+    },
+    {
+      "query": "ocr in:description topic:pdf created:<=2024-12-26 stars:3..10000 fork:false is:public",
+      "returned": 70,
+      "total": 70
+    },
+    {
+      "query": "topic:document-analysis created:<=2024-12-26 stars:3..10000 fork:false is:public",
+      "returned": 68,
+      "total": 68
+    },
+    {
+      "query": "\"text detection\" in:description created:<=2024-12-26 stars:3..10000 fork:false is:public",
+      "returned": 100,
+      "total": 352
+    },
+    {
+      "query": "\"document layout\" in:description created:<=2024-12-26 stars:3..10000 fork:false is:public",
+      "returned": 44,
+      "total": 44
+    }
+  ],
+  "triage_shortlist": [
+    {
+      "number": 2,
+      "title": "Adnan Ul-Hasan的博士论文-参考文献",
+      "source": "https://github.com/wanghaisheng/awesome-ocr/issues/2",
+      "opened": "2016-04-16",
+      "comments": 6,
+      "signals": [
+        "资源",
+        "图像质量",
+        "版面"
+      ],
+      "triage_score": 7,
+      "repo": "wanghaisheng/awesome-ocr"
+    },
+    {
+      "number": 24,
+      "title": "Regarding the inference relation head in the GeoLayoutLM and LayoutLMv3 models",
+      "source": "https://github.com/AlibabaResearch/AdvancedLiterateMachinery/issues/24",
+      "opened": "2023-05-25",
+      "comments": 2,
+      "signals": [
+        "图像质量",
+        "版面"
+      ],
+      "triage_score": 4,
+      "repo": "AlibabaResearch/AdvancedLiterateMachinery"
+    },
+    {
+      "number": 465,
+      "title": "Performance issue with some pdf files using streams API - workaround?",
+      "source": "https://github.com/UglyToad/PdfPig/issues/465",
+      "opened": "2022-06-23",
+      "comments": 13,
+      "signals": [
+        "资源"
+      ],
+      "triage_score": 3,
+      "repo": "UglyToad/PdfPig"
+    },
+    {
+      "number": 68,
+      "title": "Consistent socket hang up errors",
+      "source": "https://github.com/ConvertAPI/convertapi-library-node/issues/68",
+      "opened": "2023-09-19",
+      "comments": 11,
+      "signals": [
+        "失败"
+      ],
+      "triage_score": 3,
+      "repo": "ConvertAPI/convertapi-library-node"
+    },
+    {
+      "number": 5,
+      "title": "does it work with bun ?",
+      "source": "https://github.com/gutenye/ocr/issues/5",
+      "opened": "2024-05-19",
+      "comments": 11,
+      "signals": [
+        "资源"
+      ],
+      "triage_score": 3,
+      "repo": "gutenye/ocr"
+    },
+    {
+      "number": 167,
+      "title": "Does not work with FastAPI",
+      "source": "https://github.com/deepdoctection/deepdoctection/issues/167",
+      "opened": "2023-06-26",
+      "comments": 8,
+      "signals": [
+        "失败"
+      ],
+      "triage_score": 3,
+      "repo": "deepdoctection/deepdoctection"
+    },
+    {
+      "number": 46,
+      "title": "Degraded performace after reinstall.",
+      "source": "https://github.com/kha-white/manga-ocr/issues/46",
+      "opened": "2023-09-07",
+      "comments": 6,
+      "signals": [
+        "资源"
+      ],
+      "triage_score": 3,
+      "repo": "kha-white/manga-ocr"
+    },
+    {
+      "number": 4,
+      "title": "Improve mass processing",
+      "source": "https://github.com/qurator-spk/sbb_column_classifier/issues/4",
+      "opened": "2022-02-10",
+      "comments": 6,
+      "signals": [
+        "资源"
+      ],
+      "triage_score": 3,
+      "repo": "qurator-spk/sbb_column_classifier"
+    },
+    {
+      "number": 89,
+      "title": "Directory setting instructions are unclear; Google Collab doesn't work",
+      "source": "https://github.com/kha-white/mokuro/issues/89",
+      "opened": "2024-02-12",
+      "comments": 5,
+      "signals": [
+        "失败"
+      ],
+      "triage_score": 3,
+      "repo": "kha-white/mokuro"
+    },
+    {
+      "number": 84,
+      "title": "mac m1 monterey 打不开 0.4.0+11",
+      "source": "https://github.com/beyondtranslate/beyondtranslate/issues/84",
+      "opened": "2022-09-16",
+      "comments": 2,
+      "signals": [
+        "失败"
+      ],
+      "triage_score": 3,
+      "repo": "beyondtranslate/beyondtranslate"
+    }
+  ],
+  "repositories": [
+    {
+      "id": 873548300,
+      "repo": "software-mansion/react-native-executorch",
+      "url": "https://github.com/software-mansion/react-native-executorch",
+      "created_at": "2024-10-16",
+      "stars": 1831,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 219796864,
+      "repo": "doo/scanbot-sdk-example-flutter",
+      "url": "https://github.com/doo/scanbot-sdk-example-flutter",
+      "created_at": "2019-11-05",
+      "stars": 107,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 233217932,
+      "repo": "daniperez/nautilus-ocr",
+      "url": "https://github.com/daniperez/nautilus-ocr",
+      "created_at": "2020-01-11",
+      "stars": 3,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 134434825,
+      "repo": "deepthinking-qichao/EAST_ICPR2018",
+      "url": "https://github.com/deepthinking-qichao/EAST_ICPR2018",
+      "created_at": "2018-05-22",
+      "stars": 48,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 828078589,
+      "repo": "sMythicalBird/ZenlessZoneZero-Auto",
+      "url": "https://github.com/sMythicalBird/ZenlessZoneZero-Auto",
+      "created_at": "2024-07-13",
+      "stars": 1376,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 36,
+      "leads": []
+    },
+    {
+      "id": 59402818,
+      "repo": "ad-si/awesome-scanning",
+      "url": "https://github.com/ad-si/awesome-scanning",
+      "created_at": "2016-05-22",
+      "stars": 540,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 26,
+      "leads": [
+        {
+          "number": 25,
+          "title": "Docutain & Docutain SDK",
+          "source": "https://github.com/ad-si/awesome-scanning/issues/25",
+          "opened": "2023-06-19",
+          "comments": 5,
+          "signals": [
+            "端侧"
+          ],
+          "triage_score": 2
+        },
+        {
+          "number": 32,
+          "title": "I have collected some algorithms for text deskew",
+          "source": "https://github.com/ad-si/awesome-scanning/issues/32",
+          "opened": "2024-06-01",
+          "comments": 1,
+          "signals": [
+            "图像质量"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 761489079,
+      "repo": "danem/ocrtools",
+      "url": "https://github.com/danem/ocrtools",
+      "created_at": "2024-02-21",
+      "stars": 3,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 332045069,
+      "repo": "LivingSkyTechnologies/Document_Layout_Segmentation",
+      "url": "https://github.com/LivingSkyTechnologies/Document_Layout_Segmentation",
+      "created_at": "2021-01-22",
+      "stars": 19,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 1,
+      "leads": []
+    },
+    {
+      "id": 355337917,
+      "repo": "tstanislawek/awesome-document-understanding",
+      "url": "https://github.com/tstanislawek/awesome-document-understanding",
+      "created_at": "2021-04-06",
+      "stars": 1546,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 2,
+      "leads": []
+    },
+    {
+      "id": 207165463,
+      "repo": "hansemannn/titanium-scanner",
+      "url": "https://github.com/hansemannn/titanium-scanner",
+      "created_at": "2019-09-08",
+      "stars": 18,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 2,
+      "leads": []
+    },
+    {
+      "id": 745884532,
+      "repo": "JKamlah/PagePlus",
+      "url": "https://github.com/JKamlah/PagePlus",
+      "created_at": "2024-01-20",
+      "stars": 15,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 542606488,
+      "repo": "AlibabaResearch/AdvancedLiterateMachinery",
+      "url": "https://github.com/AlibabaResearch/AdvancedLiterateMachinery",
+      "created_at": "2022-09-28",
+      "stars": 1840,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 38,
+      "leads": [
+        {
+          "number": 24,
+          "title": "Regarding the inference relation head in the GeoLayoutLM and LayoutLMv3 models",
+          "source": "https://github.com/AlibabaResearch/AdvancedLiterateMachinery/issues/24",
+          "opened": "2023-05-25",
+          "comments": 2,
+          "signals": [
+            "图像质量",
+            "版面"
+          ],
+          "triage_score": 4
+        },
+        {
+          "number": 36,
+          "title": "Inference GeoLayoutLM",
+          "source": "https://github.com/AlibabaResearch/AdvancedLiterateMachinery/issues/36",
+          "opened": "2023-07-25",
+          "comments": 7,
+          "signals": [
+            "版面"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 508167413,
+      "repo": "sileaver/Document-Scanner",
+      "url": "https://github.com/sileaver/Document-Scanner",
+      "created_at": "2022-06-28",
+      "stars": 33,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": false,
+      "issue_read": "disabled",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 156976657,
+      "repo": "HCIILAB/DeRPN",
+      "url": "https://github.com/HCIILAB/DeRPN",
+      "created_at": "2018-11-10",
+      "stars": 155,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 5,
+      "leads": []
+    },
+    {
+      "id": 436510608,
+      "repo": "deepdoctection/deepdoctection",
+      "url": "https://github.com/deepdoctection/deepdoctection",
+      "created_at": "2021-12-09",
+      "stars": 3297,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 30,
+      "leads": [
+        {
+          "number": 167,
+          "title": "Does not work with FastAPI",
+          "source": "https://github.com/deepdoctection/deepdoctection/issues/167",
+          "opened": "2023-06-26",
+          "comments": 8,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 344,
+          "title": "Error in reproducing \"analyzer_with_table_transformer_notebook.md\"",
+          "source": "https://github.com/deepdoctection/deepdoctection/issues/344",
+          "opened": "2024-06-13",
+          "comments": 5,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 399335181,
+      "repo": "Salmik/OCR-ios-app-",
+      "url": "https://github.com/Salmik/OCR-ios-app-",
+      "created_at": "2021-08-24",
+      "stars": 11,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 249220142,
+      "repo": "FitLayout/FitLayout",
+      "url": "https://github.com/FitLayout/FitLayout",
+      "created_at": "2020-03-22",
+      "stars": 16,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 2,
+      "leads": [
+        {
+          "number": 17,
+          "title": "Best way to integrate with a service that already does rendering",
+          "source": "https://github.com/FitLayout/FitLayout/issues/17",
+          "opened": "2024-01-02",
+          "comments": 2,
+          "signals": [
+            "版面"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 115844205,
+      "repo": "Li-Ming-Fan/OCR-DETECTION-CTPN",
+      "url": "https://github.com/Li-Ming-Fan/OCR-DETECTION-CTPN",
+      "created_at": "2017-12-31",
+      "stars": 201,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 3,
+      "leads": [
+        {
+          "number": 8,
+          "title": "error when i try training ?",
+          "source": "https://github.com/Li-Ming-Fan/OCR-DETECTION-CTPN/issues/8",
+          "opened": "2018-11-22",
+          "comments": 0,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 448343090,
+      "repo": "kha-white/manga-ocr",
+      "url": "https://github.com/kha-white/manga-ocr",
+      "created_at": "2022-01-15",
+      "stars": 2870,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 34,
+      "leads": [
+        {
+          "number": 46,
+          "title": "Degraded performace after reinstall.",
+          "source": "https://github.com/kha-white/manga-ocr/issues/46",
+          "opened": "2023-09-07",
+          "comments": 6,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 50,
+          "title": "Manga_ocr OFFLINE (enhancement) ",
+          "source": "https://github.com/kha-white/manga-ocr/issues/50",
+          "opened": "2023-10-11",
+          "comments": 3,
+          "signals": [
+            "端侧"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 892913976,
+      "repo": "MiniAiLive/ID-DocumentRecognition-Docker",
+      "url": "https://github.com/MiniAiLive/ID-DocumentRecognition-Docker",
+      "created_at": "2024-11-23",
+      "stars": 21,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 284279851,
+      "repo": "BuddhaNag12/InScan",
+      "url": "https://github.com/BuddhaNag12/InScan",
+      "created_at": "2020-08-01",
+      "stars": 6,
+      "archived": true,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 200523208,
+      "repo": "RubanSeven/CRAFT_keras",
+      "url": "https://github.com/RubanSeven/CRAFT_keras",
+      "created_at": "2019-08-04",
+      "stars": 164,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 7,
+      "leads": []
+    },
+    {
+      "id": 216210734,
+      "repo": "ripperhe/Bob",
+      "url": "https://github.com/ripperhe/Bob",
+      "created_at": "2019-10-19",
+      "stars": 9776,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 40,
+      "leads": []
+    },
+    {
+      "id": 627916154,
+      "repo": "Docutain/Docutain-SDK-Example-iOS-Swift",
+      "url": "https://github.com/Docutain/Docutain-SDK-Example-iOS-Swift",
+      "created_at": "2023-04-14",
+      "stars": 6,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 434412240,
+      "repo": "qurator-spk/sbb_column_classifier",
+      "url": "https://github.com/qurator-spk/sbb_column_classifier",
+      "created_at": "2021-12-03",
+      "stars": 3,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 4,
+      "leads": [
+        {
+          "number": 4,
+          "title": "Improve mass processing",
+          "source": "https://github.com/qurator-spk/sbb_column_classifier/issues/4",
+          "opened": "2022-02-10",
+          "comments": 6,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 474047072,
+      "repo": "bolgebrygg/extract-and-classify-images-from-geoscience-documents",
+      "url": "https://github.com/bolgebrygg/extract-and-classify-images-from-geoscience-documents",
+      "created_at": "2022-03-25",
+      "stars": 12,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 579375422,
+      "repo": "STranslate/STranslate",
+      "url": "https://github.com/STranslate/STranslate",
+      "created_at": "2022-12-17",
+      "stars": 9014,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 16,
+      "leads": []
+    },
+    {
+      "id": 49348335,
+      "repo": "vipul-sharma20/document-scanner",
+      "url": "https://github.com/vipul-sharma20/document-scanner",
+      "created_at": "2016-01-10",
+      "stars": 826,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": false,
+      "issue_read": "disabled",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 367911796,
+      "repo": "ihdia/docvisor",
+      "url": "https://github.com/ihdia/docvisor",
+      "created_at": "2021-05-16",
+      "stars": 22,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 2,
+      "leads": []
+    },
+    {
+      "id": 794459165,
+      "repo": "gutenye/ocr",
+      "url": "https://github.com/gutenye/ocr",
+      "created_at": "2024-05-01",
+      "stars": 218,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 13,
+      "leads": [
+        {
+          "number": 5,
+          "title": "does it work with bun ?",
+          "source": "https://github.com/gutenye/ocr/issues/5",
+          "opened": "2024-05-19",
+          "comments": 11,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 21,
+          "title": "Question: Can I skip the detection and only go with the recognition?",
+          "source": "https://github.com/gutenye/ocr/issues/21",
+          "opened": "2024-12-04",
+          "comments": 1,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 56208209,
+      "repo": "wanghaisheng/awesome-ocr",
+      "url": "https://github.com/wanghaisheng/awesome-ocr",
+      "created_at": "2016-04-14",
+      "stars": 1711,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 39,
+      "leads": [
+        {
+          "number": 2,
+          "title": "Adnan Ul-Hasan的博士论文-参考文献",
+          "source": "https://github.com/wanghaisheng/awesome-ocr/issues/2",
+          "opened": "2016-04-16",
+          "comments": 6,
+          "signals": [
+            "资源",
+            "图像质量",
+            "版面"
+          ],
+          "triage_score": 7
+        },
+        {
+          "number": 81,
+          "title": "Adnan Ul-Hasan的博士论文-第五章 印刷体的OCR",
+          "source": "https://github.com/wanghaisheng/awesome-ocr/issues/81",
+          "opened": "2018-04-20",
+          "comments": 5,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 671932181,
+      "repo": "Docutain/Docutain-SDK-Example-.NET-MAUI",
+      "url": "https://github.com/Docutain/Docutain-SDK-Example-.NET-MAUI",
+      "created_at": "2023-07-28",
+      "stars": 5,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": false,
+      "issue_read": "disabled",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 406197958,
+      "repo": "NewComer00/chinese-pdf-ocr",
+      "url": "https://github.com/NewComer00/chinese-pdf-ocr",
+      "created_at": "2021-09-14",
+      "stars": 118,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 2,
+      "leads": []
+    },
+    {
+      "id": 801530474,
+      "repo": "RiverNA/Lightweight-Cross-Attention-based-HookNet",
+      "url": "https://github.com/RiverNA/Lightweight-Cross-Attention-based-HookNet",
+      "created_at": "2024-05-16",
+      "stars": 4,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 544592629,
+      "repo": "ballerine-io/ballerine",
+      "url": "https://github.com/ballerine-io/ballerine",
+      "created_at": "2022-10-02",
+      "stars": 2455,
+      "archived": true,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 891021276,
+      "repo": "ahmedzein-dev/document_camera_frame",
+      "url": "https://github.com/ahmedzein-dev/document_camera_frame",
+      "created_at": "2024-11-19",
+      "stars": 10,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 140835661,
+      "repo": "ConvertAPI/convertapi-library-node",
+      "url": "https://github.com/ConvertAPI/convertapi-library-node",
+      "created_at": "2018-07-13",
+      "stars": 51,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 21,
+      "leads": [
+        {
+          "number": 68,
+          "title": "Consistent socket hang up errors",
+          "source": "https://github.com/ConvertAPI/convertapi-library-node/issues/68",
+          "opened": "2023-09-19",
+          "comments": 11,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 31,
+          "title": "Update typings after version 1.18.0",
+          "source": "https://github.com/ConvertAPI/convertapi-library-node/issues/31",
+          "opened": "2021-01-12",
+          "comments": 5,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 25198193,
+      "repo": "PRImA-Research-Lab/prima-page-metadata-scanner",
+      "url": "https://github.com/PRImA-Research-Lab/prima-page-metadata-scanner",
+      "created_at": "2014-10-14",
+      "stars": 3,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 345123160,
+      "repo": "beyondtranslate/beyondtranslate",
+      "url": "https://github.com/beyondtranslate/beyondtranslate",
+      "created_at": "2021-03-06",
+      "stars": 1447,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 39,
+      "leads": [
+        {
+          "number": 84,
+          "title": "mac m1 monterey 打不开 0.4.0+11",
+          "source": "https://github.com/beyondtranslate/beyondtranslate/issues/84",
+          "opened": "2022-09-16",
+          "comments": 2,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 131445665,
+      "repo": "aashari/example-android-camera-scanner",
+      "url": "https://github.com/aashari/example-android-camera-scanner",
+      "created_at": "2018-04-28",
+      "stars": 124,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 2,
+      "leads": []
+    },
+    {
+      "id": 168213678,
+      "repo": "nicolaspearson/node.ts.ocr",
+      "url": "https://github.com/nicolaspearson/node.ts.ocr",
+      "created_at": "2019-01-29",
+      "stars": 8,
+      "archived": true,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 1,
+      "leads": [
+        {
+          "number": 1,
+          "title": "Error: spawn pdftotext ENOENT",
+          "source": "https://github.com/nicolaspearson/node.ts.ocr/issues/1",
+          "opened": "2019-07-25",
+          "comments": 2,
+          "signals": [
+            "版面"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 422887501,
+      "repo": "TongkunGuan/RFN",
+      "url": "https://github.com/TongkunGuan/RFN",
+      "created_at": "2021-10-30",
+      "stars": 86,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 9,
+      "leads": []
+    },
+    {
+      "id": 178167554,
+      "repo": "Kr1s77/Python-crawler-tutorial-starts-from-zero",
+      "url": "https://github.com/Kr1s77/Python-crawler-tutorial-starts-from-zero",
+      "created_at": "2019-03-28",
+      "stars": 4618,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 11,
+      "leads": []
+    },
+    {
+      "id": 695635651,
+      "repo": "edonv/DocumentScannerView",
+      "url": "https://github.com/edonv/DocumentScannerView",
+      "created_at": "2023-09-23",
+      "stars": 18,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 110156007,
+      "repo": "UglyToad/PdfPig",
+      "url": "https://github.com/UglyToad/PdfPig",
+      "created_at": "2017-11-09",
+      "stars": 2663,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 17,
+      "leads": [
+        {
+          "number": 465,
+          "title": "Performance issue with some pdf files using streams API - workaround?",
+          "source": "https://github.com/UglyToad/PdfPig/issues/465",
+          "opened": "2022-06-23",
+          "comments": 13,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 844,
+          "title": "XYLeaf.GetLines collect lines not robust enough",
+          "source": "https://github.com/UglyToad/PdfPig/issues/844",
+          "opened": "2024-06-07",
+          "comments": 19,
+          "signals": [
+            "版面"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 838185660,
+      "repo": "VeronikaHurska/DocumentTranslator",
+      "url": "https://github.com/VeronikaHurska/DocumentTranslator",
+      "created_at": "2024-08-05",
+      "stars": 3,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 3,
+      "leads": []
+    },
+    {
+      "id": 482251689,
+      "repo": "kha-white/mokuro",
+      "url": "https://github.com/kha-white/mokuro",
+      "created_at": "2022-04-16",
+      "stars": 1812,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 25,
+      "leads": [
+        {
+          "number": 89,
+          "title": "Directory setting instructions are unclear; Google Collab doesn't work",
+          "source": "https://github.com/kha-white/mokuro/issues/89",
+          "opened": "2024-02-12",
+          "comments": 5,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 767402433,
+      "repo": "KaushalVasava/DocumentScanner",
+      "url": "https://github.com/KaushalVasava/DocumentScanner",
+      "created_at": "2024-03-05",
+      "stars": 25,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 613143,
+      "repo": "gkovacs/pdfocr",
+      "url": "https://github.com/gkovacs/pdfocr",
+      "created_at": "2010-04-16",
+      "stars": 329,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 4,
+      "leads": []
+    },
+    {
+      "id": 209213635,
+      "repo": "BboyHanat/TextGenerator",
+      "url": "https://github.com/BboyHanat/TextGenerator",
+      "created_at": "2019-09-18",
+      "stars": 147,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 3,
+      "leads": []
+    }
+  ]
+}

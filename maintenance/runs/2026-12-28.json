@@ -1,0 +1,1220 @@
+{
+  "date": "2026-12-28",
+  "status": "complete",
+  "workflow_url": "https://github.com/liiizer/second-chance/actions/runs/52174907262",
+  "commit": "206c7201304538cf0a9b3632d38c8effeabe2abd",
+  "target": 50,
+  "scanned": 50,
+  "candidate_repositories": 582,
+  "cutoff": "2024-12-28",
+  "repos_with_old_issues": 32,
+  "repos_with_leads": 20,
+  "repos_without_issues_access": 1,
+  "revisited_from_previous_7_days": 0,
+  "queries": [
+    {
+      "query": "topic:ocr created:<=2024-12-28 stars:3..10000 fork:false is:public",
+      "returned": 100,
+      "total": 2560
+    },
+    {
+      "query": "ocr in:name,description created:<=2024-12-28 stars:3..10000 fork:false is:public",
+      "returned": 100,
+      "total": 5974
+    },
+    {
+      "query": "\"document scanner\" in:name,description created:<=2024-12-28 stars:3..10000 fork:false is:public",
+      "returned": 100,
+      "total": 231
+    },
+    {
+      "query": "topic:document-scanner created:<=2024-12-28 stars:3..10000 fork:false is:public",
+      "returned": 93,
+      "total": 93
+    },
+    {
+      "query": "ocr in:description topic:pdf created:<=2024-12-28 stars:3..10000 fork:false is:public",
+      "returned": 71,
+      "total": 71
+    },
+    {
+      "query": "topic:document-analysis created:<=2024-12-28 stars:3..10000 fork:false is:public",
+      "returned": 68,
+      "total": 68
+    },
+    {
+      "query": "\"text detection\" in:description created:<=2024-12-28 stars:3..10000 fork:false is:public",
+      "returned": 100,
+      "total": 352
+    },
+    {
+      "query": "\"document layout\" in:description created:<=2024-12-28 stars:3..10000 fork:false is:public",
+      "returned": 44,
+      "total": 44
+    }
+  ],
+  "triage_shortlist": [
+    {
+      "number": 5,
+      "title": "crash on rotated image",
+      "source": "https://github.com/sirfz/tesserocr/issues/5",
+      "opened": "2016-05-18",
+      "comments": 13,
+      "signals": [
+        "版面",
+        "失败"
+      ],
+      "triage_score": 5,
+      "repo": "sirfz/tesserocr"
+    },
+    {
+      "number": 84,
+      "title": "[webm] You have uploaded 0 valid files to HRConvert2.",
+      "source": "https://github.com/zelon88/HRConvert2/issues/84",
+      "opened": "2024-10-16",
+      "comments": 5,
+      "signals": [
+        "图像质量",
+        "失败"
+      ],
+      "triage_score": 5,
+      "repo": "zelon88/HRConvert2"
+    },
+    {
+      "number": 136,
+      "title": "[AutoLayoutModel] Outdated docs and silent error",
+      "source": "https://github.com/Layout-Parser/layout-parser/issues/136",
+      "opened": "2022-04-30",
+      "comments": 2,
+      "signals": [
+        "版面",
+        "失败"
+      ],
+      "triage_score": 5,
+      "repo": "Layout-Parser/layout-parser"
+    },
+    {
+      "number": 188,
+      "title": "Global slowness",
+      "source": "https://github.com/openpaperwork/paperwork/issues/188",
+      "opened": "2013-06-13",
+      "comments": 50,
+      "signals": [
+        "资源"
+      ],
+      "triage_score": 3,
+      "repo": "openpaperwork/paperwork"
+    },
+    {
+      "number": 65,
+      "title": "Paperless-ng crashes webbrowser Safari (MacOS) when clicking the edit-icon",
+      "source": "https://github.com/jonaswinkler/paperless-ng/issues/65",
+      "opened": "2020-11-28",
+      "comments": 21,
+      "signals": [
+        "失败"
+      ],
+      "triage_score": 3,
+      "repo": "jonaswinkler/paperless-ng"
+    },
+    {
+      "number": 99,
+      "title": "performance degradation for versions > 0.2.5",
+      "source": "https://github.com/Calamari-OCR/calamari/issues/99",
+      "opened": "2019-05-21",
+      "comments": 14,
+      "signals": [
+        "资源"
+      ],
+      "triage_score": 3,
+      "repo": "Calamari-OCR/calamari"
+    },
+    {
+      "number": 31,
+      "title": "Suppport windows 10 other languages ",
+      "source": "https://github.com/TheJoeFin/Text-Grab/issues/31",
+      "opened": "2021-04-16",
+      "comments": 13,
+      "signals": [
+        "失败"
+      ],
+      "triage_score": 3,
+      "repo": "TheJoeFin/Text-Grab"
+    },
+    {
+      "number": 13,
+      "title": "Documind core fails to install required libreoffice",
+      "source": "https://github.com/DocumindHQ/documind/issues/13",
+      "opened": "2024-11-28",
+      "comments": 11,
+      "signals": [
+        "失败"
+      ],
+      "triage_score": 3,
+      "repo": "DocumindHQ/documind"
+    },
+    {
+      "number": 136,
+      "title": "Tesseract not recognising character which is in training data for German",
+      "source": "https://github.com/tesseract-ocr/tessdata/issues/136",
+      "opened": "2020-01-23",
+      "comments": 10,
+      "signals": [
+        "失败"
+      ],
+      "triage_score": 3,
+      "repo": "tesseract-ocr/tessdata"
+    },
+    {
+      "number": 28,
+      "title": "Why use abn instead of bn?",
+      "source": "https://github.com/HRNet/HRNet-Semantic-Segmentation/issues/28",
+      "opened": "2019-07-15",
+      "comments": 8,
+      "signals": [
+        "资源"
+      ],
+      "triage_score": 3,
+      "repo": "HRNet/HRNet-Semantic-Segmentation"
+    }
+  ],
+  "repositories": [
+    {
+      "id": 271377309,
+      "repo": "Layout-Parser/layout-parser",
+      "url": "https://github.com/Layout-Parser/layout-parser",
+      "created_at": "2020-06-10",
+      "stars": 5780,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 33,
+      "leads": [
+        {
+          "number": 136,
+          "title": "[AutoLayoutModel] Outdated docs and silent error",
+          "source": "https://github.com/Layout-Parser/layout-parser/issues/136",
+          "opened": "2022-04-30",
+          "comments": 2,
+          "signals": [
+            "版面",
+            "失败"
+          ],
+          "triage_score": 5
+        },
+        {
+          "number": 31,
+          "title": "Handling skewed text",
+          "source": "https://github.com/Layout-Parser/layout-parser/issues/31",
+          "opened": "2021-04-16",
+          "comments": 2,
+          "signals": [
+            "图像质量",
+            "版面"
+          ],
+          "triage_score": 4
+        }
+      ]
+    },
+    {
+      "id": 352554853,
+      "repo": "Dynamsoft/capture-vision-react-native-samples",
+      "url": "https://github.com/Dynamsoft/capture-vision-react-native-samples",
+      "created_at": "2021-03-29",
+      "stars": 19,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 13,
+      "leads": [
+        {
+          "number": 41,
+          "title": "Error with Severe hang after multiple barcode readers",
+          "source": "https://github.com/Dynamsoft/capture-vision-react-native-samples/issues/41",
+          "opened": "2023-06-16",
+          "comments": 15,
+          "signals": [
+            "版面"
+          ],
+          "triage_score": 2
+        },
+        {
+          "number": 32,
+          "title": "dynamsoft-capture-vision-react-native/js/DynamsoftCameraView.tsx typescript definition incompatible with RN 0.70.6",
+          "source": "https://github.com/Dynamsoft/capture-vision-react-native-samples/issues/32",
+          "opened": "2023-03-10",
+          "comments": 7,
+          "signals": [
+            "版面"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 169987297,
+      "repo": "clawsoftware/clawPDF",
+      "url": "https://github.com/clawsoftware/clawPDF",
+      "created_at": "2019-02-10",
+      "stars": 1975,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 39,
+      "leads": [
+        {
+          "number": 30,
+          "title": "profiles and templates don't work (не работают профили и шаблоны )",
+          "source": "https://github.com/clawsoftware/clawPDF/issues/30",
+          "opened": "2020-07-15",
+          "comments": 2,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 404252676,
+      "repo": "buptlihang/CDLA",
+      "url": "https://github.com/buptlihang/CDLA",
+      "created_at": "2021-09-08",
+      "stars": 293,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 48203815,
+      "repo": "sirfz/tesserocr",
+      "url": "https://github.com/sirfz/tesserocr",
+      "created_at": "2015-12-17",
+      "stars": 2183,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 34,
+      "leads": [
+        {
+          "number": 5,
+          "title": "crash on rotated image",
+          "source": "https://github.com/sirfz/tesserocr/issues/5",
+          "opened": "2016-05-18",
+          "comments": 13,
+          "signals": [
+            "版面",
+            "失败"
+          ],
+          "triage_score": 5
+        },
+        {
+          "number": 60,
+          "title": "tesserocr fails to detect Tesseract 4",
+          "source": "https://github.com/sirfz/tesserocr/issues/60",
+          "opened": "2017-07-06",
+          "comments": 12,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 614793360,
+      "repo": "Docutain/Docutain-SDK-Example-Android-Kotlin",
+      "url": "https://github.com/Docutain/Docutain-SDK-Example-Android-Kotlin",
+      "created_at": "2023-03-16",
+      "stars": 11,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 1,
+      "leads": [
+        {
+          "number": 1,
+          "title": "Build Error when trying to build the example project",
+          "source": "https://github.com/Docutain/Docutain-SDK-Example-Android-Kotlin/issues/1",
+          "opened": "2024-11-09",
+          "comments": 1,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 348967338,
+      "repo": "montanaflynn/gocr",
+      "url": "https://github.com/montanaflynn/gocr",
+      "created_at": "2021-03-18",
+      "stars": 3,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 681989160,
+      "repo": "yeungchenwa/Recommendations-Diffusion-Text-Image",
+      "url": "https://github.com/yeungchenwa/Recommendations-Diffusion-Text-Image",
+      "created_at": "2023-08-23",
+      "stars": 272,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 2,
+      "leads": []
+    },
+    {
+      "id": 373703878,
+      "repo": "tony-xlh/BlazorTWAIN",
+      "url": "https://github.com/tony-xlh/BlazorTWAIN",
+      "created_at": "2021-06-04",
+      "stars": 8,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 800009983,
+      "repo": "FreeOCR-AI/yolo-doclaynet",
+      "url": "https://github.com/FreeOCR-AI/yolo-doclaynet",
+      "created_at": "2024-05-13",
+      "stars": 165,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 3,
+      "leads": []
+    },
+    {
+      "id": 893775065,
+      "repo": "Jiaqi-Chen-00/ImBD",
+      "url": "https://github.com/Jiaqi-Chen-00/ImBD",
+      "created_at": "2024-11-25",
+      "stars": 267,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 126039059,
+      "repo": "Calamari-OCR/calamari",
+      "url": "https://github.com/Calamari-OCR/calamari",
+      "created_at": "2018-03-20",
+      "stars": 1207,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 37,
+      "leads": [
+        {
+          "number": 99,
+          "title": "performance degradation for versions > 0.2.5",
+          "source": "https://github.com/Calamari-OCR/calamari/issues/99",
+          "opened": "2019-05-21",
+          "comments": 14,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 246,
+          "title": "TypeError: metaclass conflict (problem with tfaip?)",
+          "source": "https://github.com/Calamari-OCR/calamari/issues/246",
+          "opened": "2021-05-15",
+          "comments": 9,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 98137739,
+      "repo": "Dynamsoft/capture-vision-cordova-samples",
+      "url": "https://github.com/Dynamsoft/capture-vision-cordova-samples",
+      "created_at": "2017-07-24",
+      "stars": 5,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 7,
+      "leads": [
+        {
+          "number": 20,
+          "title": " Cannot read property 'barcoeScanner' of undefined\", source: ",
+          "source": "https://github.com/Dynamsoft/capture-vision-cordova-samples/issues/20",
+          "opened": "2019-11-17",
+          "comments": 1,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 47,
+          "title": "iOS issue",
+          "source": "https://github.com/Dynamsoft/capture-vision-cordova-samples/issues/47",
+          "opened": "2022-12-14",
+          "comments": 10,
+          "signals": [
+            "端侧"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 213093487,
+      "repo": "writecrow/ocr2text",
+      "url": "https://github.com/writecrow/ocr2text",
+      "created_at": "2019-10-06",
+      "stars": 165,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 2,
+      "leads": [
+        {
+          "number": 10,
+          "title": "OSError: [Errno 28] No space left on device",
+          "source": "https://github.com/writecrow/ocr2text/issues/10",
+          "opened": "2022-02-01",
+          "comments": 1,
+          "signals": [
+            "端侧"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 730514619,
+      "repo": "ychensu/LRANet",
+      "url": "https://github.com/ychensu/LRANet",
+      "created_at": "2023-12-12",
+      "stars": 48,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 7,
+      "leads": []
+    },
+    {
+      "id": 260468353,
+      "repo": "alisen39/TrWebOCR",
+      "url": "https://github.com/alisen39/TrWebOCR",
+      "created_at": "2020-05-01",
+      "stars": 2867,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 30,
+      "leads": [
+        {
+          "number": 1,
+          "title": "请问点识别的时候报错是怎么回事呢？",
+          "source": "https://github.com/alisen39/TrWebOCR/issues/1",
+          "opened": "2020-05-08",
+          "comments": 2,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 284826976,
+      "repo": "Furkan-Gulsen/Document-Scanner-Web-App",
+      "url": "https://github.com/Furkan-Gulsen/Document-Scanner-Web-App",
+      "created_at": "2020-08-03",
+      "stars": 14,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 809910072,
+      "repo": "LebToki/Chat-with-Ollama",
+      "url": "https://github.com/LebToki/Chat-with-Ollama",
+      "created_at": "2024-06-03",
+      "stars": 13,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 1,
+      "leads": []
+    },
+    {
+      "id": 518973795,
+      "repo": "astro-community/doc",
+      "url": "https://github.com/astro-community/doc",
+      "created_at": "2022-07-28",
+      "stars": 5,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 122707902,
+      "repo": "zelon88/HRConvert2",
+      "url": "https://github.com/zelon88/HRConvert2",
+      "created_at": "2018-02-24",
+      "stars": 1411,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 30,
+      "leads": [
+        {
+          "number": 84,
+          "title": "[webm] You have uploaded 0 valid files to HRConvert2.",
+          "source": "https://github.com/zelon88/HRConvert2/issues/84",
+          "opened": "2024-10-16",
+          "comments": 5,
+          "signals": [
+            "图像质量",
+            "失败"
+          ],
+          "triage_score": 5
+        },
+        {
+          "number": 60,
+          "title": "Docker image missing rar command",
+          "source": "https://github.com/zelon88/HRConvert2/issues/60",
+          "opened": "2024-03-12",
+          "comments": 5,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 414516071,
+      "repo": "Kasra1377/document-invoice",
+      "url": "https://github.com/Kasra1377/document-invoice",
+      "created_at": "2021-10-07",
+      "stars": 7,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 47656686,
+      "repo": "bookalope/Bookalope",
+      "url": "https://github.com/bookalope/Bookalope",
+      "created_at": "2015-12-08",
+      "stars": 16,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 4,
+      "leads": []
+    },
+    {
+      "id": 118643705,
+      "repo": "azmiozgen/text-detection",
+      "url": "https://github.com/azmiozgen/text-detection",
+      "created_at": "2018-01-23",
+      "stars": 200,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 9,
+      "leads": []
+    },
+    {
+      "id": 317531562,
+      "repo": "TheJoeFin/Text-Grab",
+      "url": "https://github.com/TheJoeFin/Text-Grab",
+      "created_at": "2020-12-01",
+      "stars": 5151,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 18,
+      "leads": [
+        {
+          "number": 31,
+          "title": "Suppport windows 10 other languages ",
+          "source": "https://github.com/TheJoeFin/Text-Grab/issues/31",
+          "opened": "2021-04-16",
+          "comments": 13,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 176,
+          "title": "[Feature Idea] Scan folder of images",
+          "source": "https://github.com/TheJoeFin/Text-Grab/issues/176",
+          "opened": "2022-07-11",
+          "comments": 14,
+          "signals": [
+            "版面"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 105510354,
+      "repo": "zenners/flask-document-scanner",
+      "url": "https://github.com/zenners/flask-document-scanner",
+      "created_at": "2017-10-02",
+      "stars": 17,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 679286014,
+      "repo": "aws-solutions/enhanced-document-understanding-on-aws",
+      "url": "https://github.com/aws-solutions/enhanced-document-understanding-on-aws",
+      "created_at": "2023-08-16",
+      "stars": 41,
+      "archived": true,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 12,
+      "leads": []
+    },
+    {
+      "id": 628704190,
+      "repo": "CaseDrive/publaynet-models",
+      "url": "https://github.com/CaseDrive/publaynet-models",
+      "created_at": "2023-04-16",
+      "stars": 27,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 33837127,
+      "repo": "tesseract-ocr/tessdata",
+      "url": "https://github.com/tesseract-ocr/tessdata",
+      "created_at": "2015-04-12",
+      "stars": 7704,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 30,
+      "leads": [
+        {
+          "number": 136,
+          "title": "Tesseract not recognising character which is in training data for German",
+          "source": "https://github.com/tesseract-ocr/tessdata/issues/136",
+          "opened": "2020-01-23",
+          "comments": 10,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 75,
+          "title": "Best traineddata doesn't seem to work with current nuget package",
+          "source": "https://github.com/tesseract-ocr/tessdata/issues/75",
+          "opened": "2017-08-19",
+          "comments": 4,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 842526262,
+      "repo": "Spidy20/Indian-Document-Extraction-AWS",
+      "url": "https://github.com/Spidy20/Indian-Document-Extraction-AWS",
+      "created_at": "2024-08-14",
+      "stars": 7,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 132747941,
+      "repo": "ConvertAPI/convertapi-library-php",
+      "url": "https://github.com/ConvertAPI/convertapi-library-php",
+      "created_at": "2018-05-09",
+      "stars": 50,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 28,
+      "leads": [
+        {
+          "number": 30,
+          "title": "Do not pass any TimeOut property to ConvertAPI and set HTTP Client timeout to 1800 seconds",
+          "source": "https://github.com/ConvertAPI/convertapi-library-php/issues/30",
+          "opened": "2022-05-11",
+          "comments": 2,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 21,
+          "title": "Increase default TimeOut to 1000",
+          "source": "https://github.com/ConvertAPI/convertapi-library-php/issues/21",
+          "opened": "2020-08-26",
+          "comments": 1,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 78812734,
+      "repo": "HsiehYiChia/Scene-text-recognition",
+      "url": "https://github.com/HsiehYiChia/Scene-text-recognition",
+      "created_at": "2017-01-13",
+      "stars": 168,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 9,
+      "leads": []
+    },
+    {
+      "id": 889684712,
+      "repo": "DocumindHQ/documind",
+      "url": "https://github.com/DocumindHQ/documind",
+      "created_at": "2024-11-17",
+      "stars": 1527,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 7,
+      "leads": [
+        {
+          "number": 13,
+          "title": "Documind core fails to install required libreoffice",
+          "source": "https://github.com/DocumindHQ/documind/issues/13",
+          "opened": "2024-11-28",
+          "comments": 11,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 59292030,
+      "repo": "DroidNinja/Document-Scanner",
+      "url": "https://github.com/DroidNinja/Document-Scanner",
+      "created_at": "2016-05-20",
+      "stars": 68,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 2,
+      "leads": []
+    },
+    {
+      "id": 286849458,
+      "repo": "PSPDFKit/PSPDFKitOCR-SP",
+      "url": "https://github.com/PSPDFKit/PSPDFKitOCR-SP",
+      "created_at": "2020-08-11",
+      "stars": 13,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": false,
+      "issue_read": "disabled",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 211587084,
+      "repo": "wangyuxin87/R-Net",
+      "url": "https://github.com/wangyuxin87/R-Net",
+      "created_at": "2019-09-29",
+      "stars": 62,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 3,
+      "leads": []
+    },
+    {
+      "id": 414027423,
+      "repo": "xushengfeng/eSearch",
+      "url": "https://github.com/xushengfeng/eSearch",
+      "created_at": "2021-10-06",
+      "stars": 7659,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 33,
+      "leads": []
+    },
+    {
+      "id": 281395743,
+      "repo": "Kuama-IT/android-document-scanner",
+      "url": "https://github.com/Kuama-IT/android-document-scanner",
+      "created_at": "2020-07-21",
+      "stars": 166,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 6,
+      "leads": [
+        {
+          "number": 10,
+          "title": "Crash",
+          "source": "https://github.com/Kuama-IT/android-document-scanner/issues/10",
+          "opened": "2021-07-07",
+          "comments": 2,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 496303474,
+      "repo": "lin-tan/DocTer",
+      "url": "https://github.com/lin-tan/DocTer",
+      "created_at": "2022-05-25",
+      "stars": 40,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 185396384,
+      "repo": "Neerajj9/Text-Detection-using-Yolo-Algorithm-in-keras-tensorflow",
+      "url": "https://github.com/Neerajj9/Text-Detection-using-Yolo-Algorithm-in-keras-tensorflow",
+      "created_at": "2019-05-07",
+      "stars": 151,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 3,
+      "leads": []
+    },
+    {
+      "id": 180372347,
+      "repo": "HRNet/HRNet-Semantic-Segmentation",
+      "url": "https://github.com/HRNet/HRNet-Semantic-Segmentation",
+      "created_at": "2019-04-09",
+      "stars": 3341,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 40,
+      "leads": [
+        {
+          "number": 28,
+          "title": "Why use abn instead of bn?",
+          "source": "https://github.com/HRNet/HRNet-Semantic-Segmentation/issues/28",
+          "opened": "2019-07-15",
+          "comments": 8,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 6,
+          "title": "LIP Dataset Performance",
+          "source": "https://github.com/HRNet/HRNet-Semantic-Segmentation/issues/6",
+          "opened": "2019-05-10",
+          "comments": 7,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 298683750,
+      "repo": "ApryseSDK/pdftron-android-ocr-scanner-sample",
+      "url": "https://github.com/ApryseSDK/pdftron-android-ocr-scanner-sample",
+      "created_at": "2020-09-25",
+      "stars": 34,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 297685448,
+      "repo": "hpanwar08/document-layout-analysis-app",
+      "url": "https://github.com/hpanwar08/document-layout-analysis-app",
+      "created_at": "2020-09-22",
+      "stars": 18,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 3,
+      "leads": [
+        {
+          "number": 1,
+          "title": "Error running flask-api: RuntimeError: [enforce fail at inline_container.cc:208] . file not found: /version",
+          "source": "https://github.com/hpanwar08/document-layout-analysis-app/issues/1",
+          "opened": "2020-10-07",
+          "comments": 4,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 2,
+          "title": "Handle grayscale images in backend",
+          "source": "https://github.com/hpanwar08/document-layout-analysis-app/issues/2",
+          "opened": "2020-10-07",
+          "comments": 1,
+          "signals": [
+            "版面"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 327949189,
+      "repo": "mindee/doctr",
+      "url": "https://github.com/mindee/doctr",
+      "created_at": "2021-01-08",
+      "stars": 6480,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 5,
+      "leads": [
+        {
+          "number": 1738,
+          "title": "UnboundLocalError: local variable 'l1_loss' referenced before assignment",
+          "source": "https://github.com/mindee/doctr/issues/1738",
+          "opened": "2024-09-30",
+          "comments": 41,
+          "signals": [
+            "版面"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 269299127,
+      "repo": "limitedeternity/Scanner",
+      "url": "https://github.com/limitedeternity/Scanner",
+      "created_at": "2020-06-04",
+      "stars": 17,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 794726238,
+      "repo": "samestrin/llm-pdf-ocr-api",
+      "url": "https://github.com/samestrin/llm-pdf-ocr-api",
+      "created_at": "2024-05-01",
+      "stars": 37,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 97100258,
+      "repo": "appcoda/TextDetection",
+      "url": "https://github.com/appcoda/TextDetection",
+      "created_at": "2017-07-13",
+      "stars": 188,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 1955800,
+      "repo": "openpaperwork/paperwork",
+      "url": "https://github.com/openpaperwork/paperwork",
+      "created_at": "2011-06-26",
+      "stars": 2431,
+      "archived": true,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 37,
+      "leads": [
+        {
+          "number": 188,
+          "title": "Global slowness",
+          "source": "https://github.com/openpaperwork/paperwork/issues/188",
+          "opened": "2013-06-13",
+          "comments": 50,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 248,
+          "title": "HP officejet 8600 plus only use ADF",
+          "source": "https://github.com/openpaperwork/paperwork/issues/248",
+          "opened": "2013-09-27",
+          "comments": 30,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 591909137,
+      "repo": "AndroidWithRossyn/Scanny-Document-Scanner-CamScanner",
+      "url": "https://github.com/AndroidWithRossyn/Scanny-Document-Scanner-CamScanner",
+      "created_at": "2023-01-22",
+      "stars": 28,
+      "archived": true,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 702417043,
+      "repo": "junchaoIU/LLM-generated-Text-Detection",
+      "url": "https://github.com/junchaoIU/LLM-generated-Text-Detection",
+      "created_at": "2023-10-09",
+      "stars": 84,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 138872921,
+      "repo": "jonaswinkler/paperless-ng",
+      "url": "https://github.com/jonaswinkler/paperless-ng",
+      "created_at": "2018-06-27",
+      "stars": 5403,
+      "archived": true,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 22,
+      "leads": [
+        {
+          "number": 65,
+          "title": "Paperless-ng crashes webbrowser Safari (MacOS) when clicking the edit-icon",
+          "source": "https://github.com/jonaswinkler/paperless-ng/issues/65",
+          "opened": "2020-11-28",
+          "comments": 21,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 78,
+          "title": "document_exporter gives an error during the export",
+          "source": "https://github.com/jonaswinkler/paperless-ng/issues/78",
+          "opened": "2020-12-02",
+          "comments": 13,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    }
+  ]
+}

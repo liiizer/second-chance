@@ -1,0 +1,1225 @@
+{
+  "date": "2026-12-29",
+  "status": "complete",
+  "workflow_url": "https://github.com/liiizer/second-chance/actions/runs/52423517790",
+  "commit": "206c7201304538cf0a9b3632d38c8effeabe2abd",
+  "target": 50,
+  "scanned": 50,
+  "candidate_repositories": 582,
+  "cutoff": "2024-12-29",
+  "repos_with_old_issues": 32,
+  "repos_with_leads": 20,
+  "repos_without_issues_access": 0,
+  "revisited_from_previous_7_days": 0,
+  "queries": [
+    {
+      "query": "topic:ocr created:<=2024-12-29 stars:3..10000 fork:false is:public",
+      "returned": 100,
+      "total": 2560
+    },
+    {
+      "query": "ocr in:name,description created:<=2024-12-29 stars:3..10000 fork:false is:public",
+      "returned": 100,
+      "total": 5972
+    },
+    {
+      "query": "\"document scanner\" in:name,description created:<=2024-12-29 stars:3..10000 fork:false is:public",
+      "returned": 100,
+      "total": 231
+    },
+    {
+      "query": "topic:document-scanner created:<=2024-12-29 stars:3..10000 fork:false is:public",
+      "returned": 93,
+      "total": 93
+    },
+    {
+      "query": "ocr in:description topic:pdf created:<=2024-12-29 stars:3..10000 fork:false is:public",
+      "returned": 71,
+      "total": 71
+    },
+    {
+      "query": "topic:document-analysis created:<=2024-12-29 stars:3..10000 fork:false is:public",
+      "returned": 68,
+      "total": 68
+    },
+    {
+      "query": "\"text detection\" in:description created:<=2024-12-29 stars:3..10000 fork:false is:public",
+      "returned": 100,
+      "total": 352
+    },
+    {
+      "query": "\"document layout\" in:description created:<=2024-12-29 stars:3..10000 fork:false is:public",
+      "returned": 44,
+      "total": 44
+    }
+  ],
+  "triage_shortlist": [
+    {
+      "number": 98,
+      "title": "Imagemagick memory usage/crash",
+      "source": "https://github.com/the-paperless-project/paperless/issues/98",
+      "opened": "2016-03-23",
+      "comments": 15,
+      "signals": [
+        "资源",
+        "失败"
+      ],
+      "triage_score": 6,
+      "repo": "the-paperless-project/paperless"
+    },
+    {
+      "number": 56,
+      "title": "Accuracy difference between local retraining model and pretrained one",
+      "source": "https://github.com/clovaai/deep-text-recognition-benchmark/issues/56",
+      "opened": "2019-08-15",
+      "comments": 11,
+      "signals": [
+        "资源",
+        "图像质量"
+      ],
+      "triage_score": 5,
+      "repo": "clovaai/deep-text-recognition-benchmark"
+    },
+    {
+      "number": 11,
+      "title": "No results from inference when using onnxruntime with TensorRT",
+      "source": "https://github.com/RapidAI/RapidOCR/issues/11",
+      "opened": "2021-07-08",
+      "comments": 7,
+      "signals": [
+        "资源",
+        "端侧"
+      ],
+      "triage_score": 5,
+      "repo": "RapidAI/RapidOCR"
+    },
+    {
+      "number": 15,
+      "title": "Android crashes after app launch",
+      "source": "https://github.com/doo/scanbot-sdk-example-xamarin-forms/issues/15",
+      "opened": "2019-03-14",
+      "comments": 4,
+      "signals": [
+        "版面",
+        "失败"
+      ],
+      "triage_score": 5,
+      "repo": "doo/scanbot-sdk-example-xamarin-forms"
+    },
+    {
+      "number": 842,
+      "title": "Deploy this repo's gh-pages branch via Vercel for faster mirroring serving for mainland China viewers.",
+      "source": "https://github.com/cirosantilli/china-dictatorship/issues/842",
+      "opened": "2022-06-25",
+      "comments": 3,
+      "signals": [
+        "资源",
+        "端侧"
+      ],
+      "triage_score": 5,
+      "repo": "cirosantilli/china-dictatorship"
+    },
+    {
+      "number": 5,
+      "title": "Working with images is great, but pdf does not work",
+      "source": "https://github.com/imanoop7/Ollama-OCR/issues/5",
+      "opened": "2024-12-26",
+      "comments": 17,
+      "signals": [
+        "失败"
+      ],
+      "triage_score": 3,
+      "repo": "imanoop7/Ollama-OCR"
+    },
+    {
+      "number": 23,
+      "title": "detail config of ablation studies",
+      "source": "https://github.com/ymy-k/DPText-DETR/issues/23",
+      "opened": "2023-06-06",
+      "comments": 8,
+      "signals": [
+        "资源"
+      ],
+      "triage_score": 3,
+      "repo": "ymy-k/DPText-DETR"
+    },
+    {
+      "number": 35,
+      "title": "How to evaluate text detection results without word level annotation",
+      "source": "https://github.com/clovaai/CRAFT-pytorch/issues/35",
+      "opened": "2019-08-13",
+      "comments": 7,
+      "signals": [
+        "资源"
+      ],
+      "triage_score": 3,
+      "repo": "clovaai/CRAFT-pytorch"
+    },
+    {
+      "number": 40,
+      "title": "Scene text OCR performance 有问题",
+      "source": "https://github.com/Ucas-HaoranWei/GOT-OCR2.0/issues/40",
+      "opened": "2024-09-14",
+      "comments": 6,
+      "signals": [
+        "资源"
+      ],
+      "triage_score": 3,
+      "repo": "Ucas-HaoranWei/GOT-OCR2.0"
+    },
+    {
+      "number": 7,
+      "title": "crash",
+      "source": "https://github.com/TUWien/ReadModules/issues/7",
+      "opened": "2017-02-14",
+      "comments": 4,
+      "signals": [
+        "失败"
+      ],
+      "triage_score": 3,
+      "repo": "TUWien/ReadModules"
+    }
+  ],
+  "repositories": [
+    {
+      "id": 2624543,
+      "repo": "rmtheis/android-ocr",
+      "url": "https://github.com/rmtheis/android-ocr",
+      "created_at": "2011-10-22",
+      "stars": 2224,
+      "archived": true,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 40,
+      "leads": [
+        {
+          "number": 40,
+          "title": " F-droid release crashes immediately",
+          "source": "https://github.com/rmtheis/android-ocr/issues/40",
+          "opened": "2016-01-29",
+          "comments": 3,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 3,
+          "title": "crash on Motorola Atrix using continuous feature",
+          "source": "https://github.com/rmtheis/android-ocr/issues/3",
+          "opened": "2012-04-03",
+          "comments": 2,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 96782683,
+      "repo": "doo/scanbot-sdk-example-xamarin-forms",
+      "url": "https://github.com/doo/scanbot-sdk-example-xamarin-forms",
+      "created_at": "2017-07-10",
+      "stars": 35,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 12,
+      "leads": [
+        {
+          "number": 15,
+          "title": "Android crashes after app launch",
+          "source": "https://github.com/doo/scanbot-sdk-example-xamarin-forms/issues/15",
+          "opened": "2019-03-14",
+          "comments": 4,
+          "signals": [
+            "版面",
+            "失败"
+          ],
+          "triage_score": 5
+        },
+        {
+          "number": 6,
+          "title": "Performance of Scanbot App",
+          "source": "https://github.com/doo/scanbot-sdk-example-xamarin-forms/issues/6",
+          "opened": "2018-09-21",
+          "comments": 2,
+          "signals": [
+            "资源",
+            "端侧"
+          ],
+          "triage_score": 5
+        }
+      ]
+    },
+    {
+      "id": 254386185,
+      "repo": "monniert/docExtractor",
+      "url": "https://github.com/monniert/docExtractor",
+      "created_at": "2020-04-09",
+      "stars": 89,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 21,
+      "leads": [
+        {
+          "number": 18,
+          "title": "Demo website down",
+          "source": "https://github.com/monniert/docExtractor/issues/18",
+          "opened": "2022-05-22",
+          "comments": 7,
+          "signals": [
+            "版面"
+          ],
+          "triage_score": 2
+        },
+        {
+          "number": 10,
+          "title": "Trying to train a Text Region detector but failed",
+          "source": "https://github.com/monniert/docExtractor/issues/10",
+          "opened": "2021-01-22",
+          "comments": 6,
+          "signals": [
+            "图像质量"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 208933690,
+      "repo": "xhzdeng/stela",
+      "url": "https://github.com/xhzdeng/stela",
+      "created_at": "2019-09-17",
+      "stars": 67,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 5,
+      "leads": [
+        {
+          "number": 9,
+          "title": "It seems that your rnms is wrong here",
+          "source": "https://github.com/xhzdeng/stela/issues/9",
+          "opened": "2020-03-16",
+          "comments": 1,
+          "signals": [
+            "版面"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 179233804,
+      "repo": "clovaai/deep-text-recognition-benchmark",
+      "url": "https://github.com/clovaai/deep-text-recognition-benchmark",
+      "created_at": "2019-04-03",
+      "stars": 3934,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 39,
+      "leads": [
+        {
+          "number": 56,
+          "title": "Accuracy difference between local retraining model and pretrained one",
+          "source": "https://github.com/clovaai/deep-text-recognition-benchmark/issues/56",
+          "opened": "2019-08-15",
+          "comments": 11,
+          "signals": [
+            "资源",
+            "图像质量"
+          ],
+          "triage_score": 5
+        },
+        {
+          "number": 26,
+          "title": "Difference in performance between online demo website and the offline code",
+          "source": "https://github.com/clovaai/deep-text-recognition-benchmark/issues/26",
+          "opened": "2019-07-10",
+          "comments": 7,
+          "signals": [
+            "资源",
+            "端侧"
+          ],
+          "triage_score": 5
+        }
+      ]
+    },
+    {
+      "id": 245279536,
+      "repo": "oritec/rn-scanner-android",
+      "url": "https://github.com/oritec/rn-scanner-android",
+      "created_at": "2020-03-05",
+      "stars": 6,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 564175209,
+      "repo": "abdur75648/urdu-synth",
+      "url": "https://github.com/abdur75648/urdu-synth",
+      "created_at": "2022-11-10",
+      "stars": 7,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 593241019,
+      "repo": "BengaliAI/BADLAD",
+      "url": "https://github.com/BengaliAI/BADLAD",
+      "created_at": "2023-01-25",
+      "stars": 16,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 895637778,
+      "repo": "imanoop7/Ollama-OCR",
+      "url": "https://github.com/imanoop7/Ollama-OCR",
+      "created_at": "2024-11-28",
+      "stars": 2788,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 4,
+      "leads": [
+        {
+          "number": 5,
+          "title": "Working with images is great, but pdf does not work",
+          "source": "https://github.com/imanoop7/Ollama-OCR/issues/5",
+          "opened": "2024-12-26",
+          "comments": 17,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 570036325,
+      "repo": "yushulx/flutter_document_scan_sdk",
+      "url": "https://github.com/yushulx/flutter_document_scan_sdk",
+      "created_at": "2022-11-24",
+      "stars": 4,
+      "archived": true,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 351248930,
+      "repo": "Schlafenhase/Document-Analyzer",
+      "url": "https://github.com/Schlafenhase/Document-Analyzer",
+      "created_at": "2021-03-24",
+      "stars": 4,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 98320253,
+      "repo": "Bartzi/stn-ocr",
+      "url": "https://github.com/Bartzi/stn-ocr",
+      "created_at": "2017-07-25",
+      "stars": 504,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 17,
+      "leads": [
+        {
+          "number": 3,
+          "title": "loss and accuracy was not normal when trained with 30 epochs",
+          "source": "https://github.com/Bartzi/stn-ocr/issues/3",
+          "opened": "2017-08-28",
+          "comments": 6,
+          "signals": [
+            "图像质量"
+          ],
+          "triage_score": 2
+        },
+        {
+          "number": 2,
+          "title": "plot_log not matched the log file format",
+          "source": "https://github.com/Bartzi/stn-ocr/issues/2",
+          "opened": "2017-08-25",
+          "comments": 4,
+          "signals": [
+            "图像质量"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 48320384,
+      "repo": "the-paperless-project/paperless",
+      "url": "https://github.com/the-paperless-project/paperless",
+      "created_at": "2015-12-20",
+      "stars": 7906,
+      "archived": true,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 18,
+      "leads": [
+        {
+          "number": 98,
+          "title": "Imagemagick memory usage/crash",
+          "source": "https://github.com/the-paperless-project/paperless/issues/98",
+          "opened": "2016-03-23",
+          "comments": 15,
+          "signals": [
+            "资源",
+            "失败"
+          ],
+          "triage_score": 6
+        },
+        {
+          "number": 447,
+          "title": "Parse error of some documents (not all)",
+          "source": "https://github.com/the-paperless-project/paperless/issues/447",
+          "opened": "2018-12-01",
+          "comments": 34,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 111558824,
+      "repo": "StanDimitroff/DocumentScanner",
+      "url": "https://github.com/StanDimitroff/DocumentScanner",
+      "created_at": "2017-11-21",
+      "stars": 70,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 3,
+      "leads": []
+    },
+    {
+      "id": 156731895,
+      "repo": "OpaitSoftware/TesseractStudio.Net",
+      "url": "https://github.com/OpaitSoftware/TesseractStudio.Net",
+      "created_at": "2018-11-08",
+      "stars": 63,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 6,
+      "leads": [
+        {
+          "number": 3,
+          "title": "Crashes on OCR and will not open again",
+          "source": "https://github.com/OpaitSoftware/TesseractStudio.Net/issues/3",
+          "opened": "2019-01-09",
+          "comments": 2,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 205832290,
+      "repo": "BobLd/DocumentLayoutAnalysis",
+      "url": "https://github.com/BobLd/DocumentLayoutAnalysis",
+      "created_at": "2019-09-02",
+      "stars": 637,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 1,
+      "leads": []
+    },
+    {
+      "id": 850919564,
+      "repo": "Ucas-HaoranWei/GOT-OCR2.0",
+      "url": "https://github.com/Ucas-HaoranWei/GOT-OCR2.0",
+      "created_at": "2024-09-02",
+      "stars": 8222,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 35,
+      "leads": [
+        {
+          "number": 40,
+          "title": "Scene text OCR performance 有问题",
+          "source": "https://github.com/Ucas-HaoranWei/GOT-OCR2.0/issues/40",
+          "opened": "2024-09-14",
+          "comments": 6,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 86331759,
+      "repo": "doo/scanbot-sdk-example-ionic",
+      "url": "https://github.com/doo/scanbot-sdk-example-ionic",
+      "created_at": "2017-03-27",
+      "stars": 49,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 6,
+      "leads": [
+        {
+          "number": 1,
+          "title": "Update sample to work with Ionic 3 (and Angular 4)",
+          "source": "https://github.com/doo/scanbot-sdk-example-ionic/issues/1",
+          "opened": "2017-09-19",
+          "comments": 4,
+          "signals": [
+            "端侧"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 408750607,
+      "repo": "pandora-analysis/pandora",
+      "url": "https://github.com/pandora-analysis/pandora",
+      "created_at": "2021-09-21",
+      "stars": 291,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 15,
+      "leads": []
+    },
+    {
+      "id": 23906679,
+      "repo": "joede/prjdoc",
+      "url": "https://github.com/joede/prjdoc",
+      "created_at": "2014-09-11",
+      "stars": 5,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 657732371,
+      "repo": "sb-ocr/diy-spacemouse",
+      "url": "https://github.com/sb-ocr/diy-spacemouse",
+      "created_at": "2023-06-23",
+      "stars": 1657,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 12,
+      "leads": []
+    },
+    {
+      "id": 101493732,
+      "repo": "Venka97/Document-Scanner",
+      "url": "https://github.com/Venka97/Document-Scanner",
+      "created_at": "2017-08-26",
+      "stars": 4,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 909109217,
+      "repo": "t0mpseN/RawMangaToOCR-PDF",
+      "url": "https://github.com/t0mpseN/RawMangaToOCR-PDF",
+      "created_at": "2024-12-27",
+      "stars": 6,
+      "archived": true,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 512139830,
+      "repo": "ymy-k/DPText-DETR",
+      "url": "https://github.com/ymy-k/DPText-DETR",
+      "created_at": "2022-07-09",
+      "stars": 204,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 19,
+      "leads": [
+        {
+          "number": 23,
+          "title": "detail config of ablation studies",
+          "source": "https://github.com/ymy-k/DPText-DETR/issues/23",
+          "opened": "2023-06-06",
+          "comments": 8,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 6,
+          "title": "Performance on ICDAR2015",
+          "source": "https://github.com/ymy-k/DPText-DETR/issues/6",
+          "opened": "2023-01-05",
+          "comments": 3,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 177108377,
+      "repo": "AnyListen/tools-ocr",
+      "url": "https://github.com/AnyListen/tools-ocr",
+      "created_at": "2019-03-22",
+      "stars": 3054,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 36,
+      "leads": [
+        {
+          "number": 1,
+          "title": "无法识别，调试代码返回的结果都是空串",
+          "source": "https://github.com/AnyListen/tools-ocr/issues/1",
+          "opened": "2019-03-25",
+          "comments": 4,
+          "signals": [
+            "端侧"
+          ],
+          "triage_score": 2
+        },
+        {
+          "number": 15,
+          "title": "识别英文的时候最后一个单词会和下一行的单词连在一起",
+          "source": "https://github.com/AnyListen/tools-ocr/issues/15",
+          "opened": "2019-06-21",
+          "comments": 2,
+          "signals": [
+            "图像质量"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 666000358,
+      "repo": "Docutain/docutain-sdk-example-react-native",
+      "url": "https://github.com/Docutain/docutain-sdk-example-react-native",
+      "created_at": "2023-07-13",
+      "stars": 4,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 831706674,
+      "repo": "pdfix/action-pdf-accessibility-paddle-docker",
+      "url": "https://github.com/pdfix/action-pdf-accessibility-paddle-docker",
+      "created_at": "2024-07-21",
+      "stars": 3,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 808038871,
+      "repo": "huridocs/pdf-table-of-contents-extractor",
+      "url": "https://github.com/huridocs/pdf-table-of-contents-extractor",
+      "created_at": "2024-05-30",
+      "stars": 21,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 386316098,
+      "repo": "RajSolai/TextSnatcher",
+      "url": "https://github.com/RajSolai/TextSnatcher",
+      "created_at": "2021-07-15",
+      "stars": 1393,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 17,
+      "leads": []
+    },
+    {
+      "id": 507804351,
+      "repo": "AndSonder/Document-Scanner",
+      "url": "https://github.com/AndSonder/Document-Scanner",
+      "created_at": "2022-06-27",
+      "stars": 16,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 50837950,
+      "repo": "TUWien/ReadModules",
+      "url": "https://github.com/TUWien/ReadModules",
+      "created_at": "2016-02-01",
+      "stars": 8,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 12,
+      "leads": [
+        {
+          "number": 7,
+          "title": "crash",
+          "source": "https://github.com/TUWien/ReadModules/issues/7",
+          "opened": "2017-02-14",
+          "comments": 4,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 79774986,
+      "repo": "oyxhust/ssd-text_detection",
+      "url": "https://github.com/oyxhust/ssd-text_detection",
+      "created_at": "2017-01-23",
+      "stars": 90,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 5,
+      "leads": []
+    },
+    {
+      "id": 326610757,
+      "repo": "RapidAI/RapidOCR",
+      "url": "https://github.com/RapidAI/RapidOCR",
+      "created_at": "2021-01-04",
+      "stars": 8946,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 10,
+      "leads": [
+        {
+          "number": 11,
+          "title": "No results from inference when using onnxruntime with TensorRT",
+          "source": "https://github.com/RapidAI/RapidOCR/issues/11",
+          "opened": "2021-07-08",
+          "comments": 7,
+          "signals": [
+            "资源",
+            "端侧"
+          ],
+          "triage_score": 5
+        },
+        {
+          "number": 16,
+          "title": "onnx转openvino出错",
+          "source": "https://github.com/RapidAI/RapidOCR/issues/16",
+          "opened": "2021-09-23",
+          "comments": 13,
+          "signals": [
+            "端侧"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 429393584,
+      "repo": "Krobys/document-scanner-fast",
+      "url": "https://github.com/Krobys/document-scanner-fast",
+      "created_at": "2021-11-18",
+      "stars": 16,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 2,
+      "leads": []
+    },
+    {
+      "id": 132747126,
+      "repo": "ConvertAPI/convertapi-library-python",
+      "url": "https://github.com/ConvertAPI/convertapi-library-python",
+      "created_at": "2018-05-09",
+      "stars": 90,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 26,
+      "leads": [
+        {
+          "number": 25,
+          "title": "HTTPSConnectionPool error",
+          "source": "https://github.com/ConvertAPI/convertapi-library-python/issues/25",
+          "opened": "2021-11-17",
+          "comments": 2,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 27,
+          "title": "Do not pass any TimeOut property to ConvertAPI and set HTTP Client timeout to 1800 seconds",
+          "source": "https://github.com/ConvertAPI/convertapi-library-python/issues/27",
+          "opened": "2022-05-11",
+          "comments": 2,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 789098698,
+      "repo": "ResearchComputingServices/Nipigon",
+      "url": "https://github.com/ResearchComputingServices/Nipigon",
+      "created_at": "2024-04-19",
+      "stars": 4,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 512334495,
+      "repo": "firerpa/lamda",
+      "url": "https://github.com/firerpa/lamda",
+      "created_at": "2022-07-10",
+      "stars": 8852,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 33,
+      "leads": [
+        {
+          "number": 2,
+          "title": "server安装出错, unsupported sdk",
+          "source": "https://github.com/firerpa/lamda/issues/2",
+          "opened": "2022-07-27",
+          "comments": 4,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 37,
+          "title": "Latest frida-server",
+          "source": "https://github.com/firerpa/lamda/issues/37",
+          "opened": "2023-03-10",
+          "comments": 3,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 464682800,
+      "repo": "john-rocky/AutoDocumentScanner",
+      "url": "https://github.com/john-rocky/AutoDocumentScanner",
+      "created_at": "2022-02-28",
+      "stars": 8,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 805858019,
+      "repo": "NitinReddy-A/PDF_Linguist",
+      "url": "https://github.com/NitinReddy-A/PDF_Linguist",
+      "created_at": "2024-05-25",
+      "stars": 8,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 743423681,
+      "repo": "UB-Mannheim/PagePlus",
+      "url": "https://github.com/UB-Mannheim/PagePlus",
+      "created_at": "2024-01-15",
+      "stars": 11,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 360278026,
+      "repo": "miaomiaosoft/PandaOCR.Pro",
+      "url": "https://github.com/miaomiaosoft/PandaOCR.Pro",
+      "created_at": "2021-04-21",
+      "stars": 1937,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 38,
+      "leads": []
+    },
+    {
+      "id": 277576205,
+      "repo": "Aman-zishan/DocScanner",
+      "url": "https://github.com/Aman-zishan/DocScanner",
+      "created_at": "2020-07-06",
+      "stars": 84,
+      "archived": true,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 16,
+      "leads": [
+        {
+          "number": 25,
+          "title": "Generation of pdf fails in some of the physical devices",
+          "source": "https://github.com/Aman-zishan/DocScanner/issues/25",
+          "opened": "2020-10-22",
+          "comments": 0,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 26,
+          "title": "Enhancement -> Add mediaQuery to grid view",
+          "source": "https://github.com/Aman-zishan/DocScanner/issues/26",
+          "opened": "2020-10-22",
+          "comments": 8,
+          "signals": [
+            "端侧"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 80383442,
+      "repo": "bookalope/InDesign-CEP",
+      "url": "https://github.com/bookalope/InDesign-CEP",
+      "created_at": "2017-01-30",
+      "stars": 16,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 6,
+      "leads": []
+    },
+    {
+      "id": 190153979,
+      "repo": "clovaai/CRAFT-pytorch",
+      "url": "https://github.com/clovaai/CRAFT-pytorch",
+      "created_at": "2019-06-04",
+      "stars": 3412,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 39,
+      "leads": [
+        {
+          "number": 35,
+          "title": "How to evaluate text detection results without word level annotation",
+          "source": "https://github.com/clovaai/CRAFT-pytorch/issues/35",
+          "opened": "2019-08-13",
+          "comments": 7,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 57,
+          "title": "Execution in docker image issue vgg16_bn.py",
+          "source": "https://github.com/clovaai/CRAFT-pytorch/issues/57",
+          "opened": "2019-10-15",
+          "comments": 7,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 376159104,
+      "repo": "ishaquehassan/document_scanner_flutter",
+      "url": "https://github.com/ishaquehassan/document_scanner_flutter",
+      "created_at": "2021-06-11",
+      "stars": 63,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 900355626,
+      "repo": "Melanee-Melanee/OCR-on-PDF",
+      "url": "https://github.com/Melanee-Melanee/OCR-on-PDF",
+      "created_at": "2024-12-08",
+      "stars": 64,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 204013073,
+      "repo": "WenmuZhou/PAN.pytorch",
+      "url": "https://github.com/WenmuZhou/PAN.pytorch",
+      "created_at": "2019-08-23",
+      "stars": 419,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 25,
+      "leads": []
+    },
+    {
+      "id": 33331247,
+      "repo": "cirosantilli/china-dictatorship",
+      "url": "https://github.com/cirosantilli/china-dictatorship",
+      "created_at": "2015-04-02",
+      "stars": 3431,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 29,
+      "leads": [
+        {
+          "number": 842,
+          "title": "Deploy this repo's gh-pages branch via Vercel for faster mirroring serving for mainland China viewers.",
+          "source": "https://github.com/cirosantilli/china-dictatorship/issues/842",
+          "opened": "2022-06-25",
+          "comments": 3,
+          "signals": [
+            "资源",
+            "端侧"
+          ],
+          "triage_score": 5
+        }
+      ]
+    },
+    {
+      "id": 141657676,
+      "repo": "fMeow/document-scanner",
+      "url": "https://github.com/fMeow/document-scanner",
+      "created_at": "2018-07-20",
+      "stars": 14,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 2,
+      "leads": []
+    },
+    {
+      "id": 867544533,
+      "repo": "mindsdb/aipdf",
+      "url": "https://github.com/mindsdb/aipdf",
+      "created_at": "2024-10-04",
+      "stars": 59,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 3,
+      "leads": []
+    }
+  ]
+}

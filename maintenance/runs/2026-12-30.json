@@ -1,0 +1,1225 @@
+{
+  "date": "2026-12-30",
+  "status": "complete",
+  "workflow_url": "https://github.com/liiizer/second-chance/actions/runs/52630944777",
+  "commit": "206c7201304538cf0a9b3632d38c8effeabe2abd",
+  "target": 50,
+  "scanned": 50,
+  "candidate_repositories": 582,
+  "cutoff": "2024-12-30",
+  "repos_with_old_issues": 33,
+  "repos_with_leads": 20,
+  "repos_without_issues_access": 1,
+  "revisited_from_previous_7_days": 0,
+  "queries": [
+    {
+      "query": "topic:ocr created:<=2024-12-30 stars:3..10000 fork:false is:public",
+      "returned": 100,
+      "total": 2563
+    },
+    {
+      "query": "ocr in:name,description created:<=2024-12-30 stars:3..10000 fork:false is:public",
+      "returned": 100,
+      "total": 5976
+    },
+    {
+      "query": "\"document scanner\" in:name,description created:<=2024-12-30 stars:3..10000 fork:false is:public",
+      "returned": 100,
+      "total": 231
+    },
+    {
+      "query": "topic:document-scanner created:<=2024-12-30 stars:3..10000 fork:false is:public",
+      "returned": 93,
+      "total": 93
+    },
+    {
+      "query": "ocr in:description topic:pdf created:<=2024-12-30 stars:3..10000 fork:false is:public",
+      "returned": 71,
+      "total": 71
+    },
+    {
+      "query": "topic:document-analysis created:<=2024-12-30 stars:3..10000 fork:false is:public",
+      "returned": 68,
+      "total": 68
+    },
+    {
+      "query": "\"text detection\" in:description created:<=2024-12-30 stars:3..10000 fork:false is:public",
+      "returned": 100,
+      "total": 353
+    },
+    {
+      "query": "\"document layout\" in:description created:<=2024-12-30 stars:3..10000 fork:false is:public",
+      "returned": 44,
+      "total": 44
+    }
+  ],
+  "triage_shortlist": [
+    {
+      "number": 2,
+      "title": "Looking for Suggestion",
+      "source": "https://github.com/longshangbang/SceneTextPapers/issues/2",
+      "opened": "2019-09-04",
+      "comments": 1,
+      "signals": [
+        "资源",
+        "图像质量",
+        "端侧"
+      ],
+      "triage_score": 7,
+      "repo": "longshangbang/SceneTextPapers"
+    },
+    {
+      "number": 43,
+      "title": "Document loading takes excessively long and no documents are found",
+      "source": "https://github.com/icereed/paperless-gpt/issues/43",
+      "opened": "2024-11-11",
+      "comments": 12,
+      "signals": [
+        "资源",
+        "失败"
+      ],
+      "triage_score": 6,
+      "repo": "icereed/paperless-gpt"
+    },
+    {
+      "number": 108,
+      "title": "Problem with additional navigation of search results",
+      "source": "https://github.com/scambier/obsidian-omnisearch/issues/108",
+      "opened": "2022-10-12",
+      "comments": 8,
+      "signals": [
+        "版面",
+        "失败"
+      ],
+      "triage_score": 5,
+      "repo": "scambier/obsidian-omnisearch"
+    },
+    {
+      "number": 28,
+      "title": "Word or segment position embeddings?",
+      "source": "https://github.com/jpWang/LiLT/issues/28",
+      "opened": "2022-11-21",
+      "comments": 6,
+      "signals": [
+        "资源",
+        "版面"
+      ],
+      "triage_score": 5,
+      "repo": "jpWang/LiLT"
+    },
+    {
+      "number": 50,
+      "title": "[Android] - App crashes when using the front camera",
+      "source": "https://github.com/WebsiteBeaver/react-native-document-scanner-plugin/issues/50",
+      "opened": "2023-01-12",
+      "comments": 4,
+      "signals": [
+        "端侧",
+        "失败"
+      ],
+      "triage_score": 5,
+      "repo": "WebsiteBeaver/react-native-document-scanner-plugin"
+    },
+    {
+      "number": 35,
+      "title": "FATAL EXCEPTION: RxCachedThreadScheduler-1",
+      "source": "https://github.com/mayuce/AndroidDocumentScanner/issues/35",
+      "opened": "2021-08-03",
+      "comments": 2,
+      "signals": [
+        "版面",
+        "失败"
+      ],
+      "triage_score": 5,
+      "repo": "mayuce/AndroidDocumentScanner"
+    },
+    {
+      "number": 45,
+      "title": "Check failed: error == cudaSuccess (2 vs. 0)  out of memory *** Check failure stack trace: *** Aborted (core dumped)",
+      "source": "https://github.com/mjq11302010044/RRPN/issues/45",
+      "opened": "2018-10-10",
+      "comments": 1,
+      "signals": [
+        "资源",
+        "版面"
+      ],
+      "triage_score": 5,
+      "repo": "mjq11302010044/RRPN"
+    },
+    {
+      "number": 267,
+      "title": "getting typeerror object of type 'NoneType' has no len()",
+      "source": "https://github.com/ocropus-archive/DUP-ocropy/issues/267",
+      "opened": "2017-11-30",
+      "comments": 12,
+      "signals": [
+        "图像质量",
+        "版面"
+      ],
+      "triage_score": 4,
+      "repo": "ocropus-archive/DUP-ocropy"
+    },
+    {
+      "number": 11,
+      "title": "Improve layout detection",
+      "source": "https://github.com/pd3f/pd3f/issues/11",
+      "opened": "2021-01-31",
+      "comments": 2,
+      "signals": [
+        "图像质量",
+        "版面"
+      ],
+      "triage_score": 4,
+      "repo": "pd3f/pd3f"
+    },
+    {
+      "number": 254,
+      "title": "[Windows] Crash upon taking a screenshot",
+      "source": "https://github.com/dynobo/normcap/issues/254",
+      "opened": "2022-08-29",
+      "comments": 16,
+      "signals": [
+        "失败"
+      ],
+      "triage_score": 3,
+      "repo": "dynobo/normcap"
+    }
+  ],
+  "repositories": [
+    {
+      "id": 832211416,
+      "repo": "Achno/gowall",
+      "url": "https://github.com/Achno/gowall",
+      "created_at": "2024-07-22",
+      "stars": 2355,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 4,
+      "leads": []
+    },
+    {
+      "id": 195237875,
+      "repo": "abhiwalia15/Document-Scanner-Using-OpenCV-Python",
+      "url": "https://github.com/abhiwalia15/Document-Scanner-Using-OpenCV-Python",
+      "created_at": "2019-07-04",
+      "stars": 25,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 464731720,
+      "repo": "jpWang/LiLT",
+      "url": "https://github.com/jpWang/LiLT",
+      "created_at": "2022-03-01",
+      "stars": 372,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 36,
+      "leads": [
+        {
+          "number": 28,
+          "title": "Word or segment position embeddings?",
+          "source": "https://github.com/jpWang/LiLT/issues/28",
+          "opened": "2022-11-21",
+          "comments": 6,
+          "signals": [
+            "资源",
+            "版面"
+          ],
+          "triage_score": 5
+        },
+        {
+          "number": 15,
+          "title": "The difference of results on the SER of FUNSD between the Table 2 and the Table 6 in the paper.",
+          "source": "https://github.com/jpWang/LiLT/issues/15",
+          "opened": "2022-08-18",
+          "comments": 2,
+          "signals": [
+            "资源",
+            "版面"
+          ],
+          "triage_score": 5
+        }
+      ]
+    },
+    {
+      "id": 156671128,
+      "repo": "longshangbang/SceneTextPapers",
+      "url": "https://github.com/longshangbang/SceneTextPapers",
+      "created_at": "2018-11-08",
+      "stars": 788,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 3,
+      "leads": [
+        {
+          "number": 2,
+          "title": "Looking for Suggestion",
+          "source": "https://github.com/longshangbang/SceneTextPapers/issues/2",
+          "opened": "2019-09-04",
+          "comments": 1,
+          "signals": [
+            "资源",
+            "图像质量",
+            "端侧"
+          ],
+          "triage_score": 7
+        }
+      ]
+    },
+    {
+      "id": 355559187,
+      "repo": "open-mmlab/mmocr",
+      "url": "https://github.com/open-mmlab/mmocr",
+      "created_at": "2021-04-07",
+      "stars": 4737,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 6,
+      "leads": [
+        {
+          "number": 858,
+          "title": "Not getting accuracy on MMRecognition SAR Model Training",
+          "source": "https://github.com/open-mmlab/mmocr/issues/858",
+          "opened": "2022-03-21",
+          "comments": 31,
+          "signals": [
+            "图像质量"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 624874261,
+      "repo": "Qengineering/PaddleOCR-Lite-Document",
+      "url": "https://github.com/Qengineering/PaddleOCR-Lite-Document",
+      "created_at": "2023-04-07",
+      "stars": 31,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 29996645,
+      "repo": "gojiplus/image-to-text",
+      "url": "https://github.com/gojiplus/image-to-text",
+      "created_at": "2015-01-29",
+      "stars": 16,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 61592267,
+      "repo": "shaoxiaohu/CVPR2016",
+      "url": "https://github.com/shaoxiaohu/CVPR2016",
+      "created_at": "2016-06-21",
+      "stars": 52,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 25888595,
+      "repo": "ocropus-archive/DUP-ocropy",
+      "url": "https://github.com/ocropus-archive/DUP-ocropy",
+      "created_at": "2014-10-28",
+      "stars": 3454,
+      "archived": true,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 24,
+      "leads": [
+        {
+          "number": 267,
+          "title": "getting typeerror object of type 'NoneType' has no len()",
+          "source": "https://github.com/ocropus-archive/DUP-ocropy/issues/267",
+          "opened": "2017-11-30",
+          "comments": 12,
+          "signals": [
+            "图像质量",
+            "版面"
+          ],
+          "triage_score": 4
+        },
+        {
+          "number": 87,
+          "title": "Is there a way to access confidence level? ",
+          "source": "https://github.com/ocropus-archive/DUP-ocropy/issues/87",
+          "opened": "2016-03-03",
+          "comments": 15,
+          "signals": [
+            "图像质量"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 173961134,
+      "repo": "mayuce/AndroidDocumentScanner",
+      "url": "https://github.com/mayuce/AndroidDocumentScanner",
+      "created_at": "2019-03-05",
+      "stars": 595,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 28,
+      "leads": [
+        {
+          "number": 35,
+          "title": "FATAL EXCEPTION: RxCachedThreadScheduler-1",
+          "source": "https://github.com/mayuce/AndroidDocumentScanner/issues/35",
+          "opened": "2021-08-03",
+          "comments": 2,
+          "signals": [
+            "版面",
+            "失败"
+          ],
+          "triage_score": 5
+        },
+        {
+          "number": 30,
+          "title": "Compatibility with OpenCV 4.3.0",
+          "source": "https://github.com/mayuce/AndroidDocumentScanner/issues/30",
+          "opened": "2021-02-10",
+          "comments": 3,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 266394847,
+      "repo": "pd3f/pd3f",
+      "url": "https://github.com/pd3f/pd3f",
+      "created_at": "2020-05-23",
+      "stars": 339,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 22,
+      "leads": [
+        {
+          "number": 11,
+          "title": "Improve layout detection",
+          "source": "https://github.com/pd3f/pd3f/issues/11",
+          "opened": "2021-01-31",
+          "comments": 2,
+          "signals": [
+            "图像质量",
+            "版面"
+          ],
+          "triage_score": 4
+        },
+        {
+          "number": 20,
+          "title": "Timeout or similar on some weird PDFs",
+          "source": "https://github.com/pd3f/pd3f/issues/20",
+          "opened": "2022-09-11",
+          "comments": 1,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 202401693,
+      "repo": "dynobo/normcap",
+      "url": "https://github.com/dynobo/normcap",
+      "created_at": "2019-08-14",
+      "stars": 2813,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 37,
+      "leads": [
+        {
+          "number": 254,
+          "title": "[Windows] Crash upon taking a screenshot",
+          "source": "https://github.com/dynobo/normcap/issues/254",
+          "opened": "2022-08-29",
+          "comments": 16,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 181,
+          "title": "appimage v3 beta",
+          "source": "https://github.com/dynobo/normcap/issues/181",
+          "opened": "2022-02-19",
+          "comments": 14,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 892914115,
+      "repo": "MiniAiLive/ID-DocumentLivenessDetection-Docker",
+      "url": "https://github.com/MiniAiLive/ID-DocumentLivenessDetection-Docker",
+      "created_at": "2024-11-23",
+      "stars": 12,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 768901734,
+      "repo": "HackingLZ/IndicatorOfCanary",
+      "url": "https://github.com/HackingLZ/IndicatorOfCanary",
+      "created_at": "2024-03-08",
+      "stars": 201,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 865857795,
+      "repo": "johnsonhk88/yolo-base-doc-layout-detection",
+      "url": "https://github.com/johnsonhk88/yolo-base-doc-layout-detection",
+      "created_at": "2024-10-01",
+      "stars": 10,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 137219689,
+      "repo": "githubharald/SimpleHTR",
+      "url": "https://github.com/githubharald/SimpleHTR",
+      "created_at": "2018-06-13",
+      "stars": 2196,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 36,
+      "leads": [
+        {
+          "number": 114,
+          "title": "Bad performance on self-written demo text line",
+          "source": "https://github.com/githubharald/SimpleHTR/issues/114",
+          "opened": "2021-08-02",
+          "comments": 3,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 105,
+          "title": "No accuracy, GPU option, char list fixed number",
+          "source": "https://github.com/githubharald/SimpleHTR/issues/105",
+          "opened": "2021-05-31",
+          "comments": 19,
+          "signals": [
+            "图像质量"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 85401804,
+      "repo": "mryndzionek/scanner",
+      "url": "https://github.com/mryndzionek/scanner",
+      "created_at": "2017-03-18",
+      "stars": 49,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 1,
+      "leads": []
+    },
+    {
+      "id": 482033188,
+      "repo": "AILab-UniFI/GNN-TableExtraction",
+      "url": "https://github.com/AILab-UniFI/GNN-TableExtraction",
+      "created_at": "2022-04-15",
+      "stars": 37,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 1,
+      "leads": []
+    },
+    {
+      "id": 171590855,
+      "repo": "WenmuZhou/PSENet.pytorch",
+      "url": "https://github.com/WenmuZhou/PSENet.pytorch",
+      "created_at": "2019-02-20",
+      "stars": 459,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 38,
+      "leads": [
+        {
+          "number": 35,
+          "title": "performance里的结果是训完600轮最终模型的结果，还是bestmodel的结果？",
+          "source": "https://github.com/WenmuZhou/PSENet.pytorch/issues/35",
+          "opened": "2019-09-21",
+          "comments": 2,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 301192992,
+      "repo": "YaoFANGUK/video-subtitle-extractor",
+      "url": "https://github.com/YaoFANGUK/video-subtitle-extractor",
+      "created_at": "2020-10-04",
+      "stars": 9847,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 35,
+      "leads": [
+        {
+          "number": 248,
+          "title": "使用2.0版本未调用GPU ，大佬帮看看是什么情况",
+          "source": "https://github.com/YaoFANGUK/video-subtitle-extractor/issues/248",
+          "opened": "2023-10-22",
+          "comments": 3,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 371726491,
+      "repo": "NaveenKumar9717/Document_Scnner",
+      "url": "https://github.com/NaveenKumar9717/Document_Scnner",
+      "created_at": "2021-05-28",
+      "stars": 3,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 580939247,
+      "repo": "AymurAI/backend",
+      "url": "https://github.com/AymurAI/backend",
+      "created_at": "2022-12-21",
+      "stars": 13,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 226042729,
+      "repo": "GXYM/DRRG",
+      "url": "https://github.com/GXYM/DRRG",
+      "created_at": "2019-12-05",
+      "stars": 269,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 23,
+      "leads": [
+        {
+          "number": 15,
+          "title": "Why the same method of training ctw1500, the recall rate is 10% lower than your result, and the accuracy rate is 5% lower. I want to improve this algorithm for graduation design, b",
+          "source": "https://github.com/GXYM/DRRG/issues/15",
+          "opened": "2020-12-23",
+          "comments": 2,
+          "signals": [
+            "图像质量"
+          ],
+          "triage_score": 2
+        },
+        {
+          "number": 20,
+          "title": "Why is the test picture effect not displayed? The program only displays indicators such as accuracy rate",
+          "source": "https://github.com/GXYM/DRRG/issues/20",
+          "opened": "2021-03-20",
+          "comments": 1,
+          "signals": [
+            "图像质量"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 810194768,
+      "repo": "yobix-ai/extractous",
+      "url": "https://github.com/yobix-ai/extractous",
+      "created_at": "2024-06-04",
+      "stars": 1788,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 15,
+      "leads": []
+    },
+    {
+      "id": 268086899,
+      "repo": "Raj2503/Document-Scanner",
+      "url": "https://github.com/Raj2503/Document-Scanner",
+      "created_at": "2020-05-30",
+      "stars": 3,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 866078466,
+      "repo": "arsath-eng/RAG1-NVIDIA-GENAI",
+      "url": "https://github.com/arsath-eng/RAG1-NVIDIA-GENAI",
+      "created_at": "2024-10-01",
+      "stars": 3,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 224799098,
+      "repo": "jiyuanzhang/Real-time-Text-Detection-DBNet",
+      "url": "https://github.com/jiyuanzhang/Real-time-Text-Detection-DBNet",
+      "created_at": "2019-11-29",
+      "stars": 96,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 6,
+      "leads": []
+    },
+    {
+      "id": 69169372,
+      "repo": "JinpengLI/deep_ocr",
+      "url": "https://github.com/JinpengLI/deep_ocr",
+      "created_at": "2016-09-25",
+      "stars": 1509,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 17,
+      "leads": []
+    },
+    {
+      "id": 140632112,
+      "repo": "Diastorm/rn-doc-scanner-android",
+      "url": "https://github.com/Diastorm/rn-doc-scanner-android",
+      "created_at": "2018-07-11",
+      "stars": 19,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 2,
+      "leads": []
+    },
+    {
+      "id": 811798013,
+      "repo": "microsoft/synthetic-rag-index",
+      "url": "https://github.com/microsoft/synthetic-rag-index",
+      "created_at": "2024-06-07",
+      "stars": 38,
+      "archived": true,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 1,
+      "leads": [
+        {
+          "number": 39,
+          "title": "Cost issue when testing",
+          "source": "https://github.com/microsoft/synthetic-rag-index/issues/39",
+          "opened": "2024-07-13",
+          "comments": 3,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 766009024,
+      "repo": "IBM-Labs/RADAR",
+      "url": "https://github.com/IBM-Labs/RADAR",
+      "created_at": "2024-03-02",
+      "stars": 79,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 2,
+      "leads": []
+    },
+    {
+      "id": 479997162,
+      "repo": "scambier/obsidian-omnisearch",
+      "url": "https://github.com/scambier/obsidian-omnisearch",
+      "created_at": "2022-04-10",
+      "stars": 2226,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 31,
+      "leads": [
+        {
+          "number": 108,
+          "title": "Problem with additional navigation of search results",
+          "source": "https://github.com/scambier/obsidian-omnisearch/issues/108",
+          "opened": "2022-10-12",
+          "comments": 8,
+          "signals": [
+            "版面",
+            "失败"
+          ],
+          "triage_score": 5
+        },
+        {
+          "number": 376,
+          "title": "[BUG] Android mobile / Crashes after installing obsidian for first time and tries to initialize the vault",
+          "source": "https://github.com/scambier/obsidian-omnisearch/issues/376",
+          "opened": "2024-05-20",
+          "comments": 7,
+          "signals": [
+            "端侧",
+            "失败"
+          ],
+          "triage_score": 5
+        }
+      ]
+    },
+    {
+      "id": 517179415,
+      "repo": "WebsiteBeaver/react-native-document-scanner-plugin",
+      "url": "https://github.com/WebsiteBeaver/react-native-document-scanner-plugin",
+      "created_at": "2022-07-23",
+      "stars": 470,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 36,
+      "leads": [
+        {
+          "number": 50,
+          "title": "[Android] - App crashes when using the front camera",
+          "source": "https://github.com/WebsiteBeaver/react-native-document-scanner-plugin/issues/50",
+          "opened": "2023-01-12",
+          "comments": 4,
+          "signals": [
+            "端侧",
+            "失败"
+          ],
+          "triage_score": 5
+        },
+        {
+          "number": 39,
+          "title": "BUG: Closing camera causes a native error - promise was null in onActivityResult",
+          "source": "https://github.com/WebsiteBeaver/react-native-document-scanner-plugin/issues/39",
+          "opened": "2022-12-06",
+          "comments": 3,
+          "signals": [
+            "端侧",
+            "失败"
+          ],
+          "triage_score": 5
+        }
+      ]
+    },
+    {
+      "id": 91985976,
+      "repo": "bryanoliveira/cpp-pdf2txt",
+      "url": "https://github.com/bryanoliveira/cpp-pdf2txt",
+      "created_at": "2017-05-21",
+      "stars": 4,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 184198184,
+      "repo": "courao/ocr.pytorch",
+      "url": "https://github.com/courao/ocr.pytorch",
+      "created_at": "2019-04-30",
+      "stars": 610,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 21,
+      "leads": []
+    },
+    {
+      "id": 861746639,
+      "repo": "icereed/paperless-gpt",
+      "url": "https://github.com/icereed/paperless-gpt",
+      "created_at": "2024-09-23",
+      "stars": 2927,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 4,
+      "leads": [
+        {
+          "number": 43,
+          "title": "Document loading takes excessively long and no documents are found",
+          "source": "https://github.com/icereed/paperless-gpt/issues/43",
+          "opened": "2024-11-11",
+          "comments": 12,
+          "signals": [
+            "资源",
+            "失败"
+          ],
+          "triage_score": 6
+        }
+      ]
+    },
+    {
+      "id": 95193591,
+      "repo": "Michaelvilleneuve/react-native-document-scanner",
+      "url": "https://github.com/Michaelvilleneuve/react-native-document-scanner",
+      "created_at": "2017-06-23",
+      "stars": 890,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 26,
+      "leads": [
+        {
+          "number": 5,
+          "title": "The screen with scanner freezes and app crashes",
+          "source": "https://github.com/Michaelvilleneuve/react-native-document-scanner/issues/5",
+          "opened": "2017-08-18",
+          "comments": 5,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 66,
+          "title": "IOS 13 Some crash or blank/White screen after capture",
+          "source": "https://github.com/Michaelvilleneuve/react-native-document-scanner/issues/66",
+          "opened": "2019-10-24",
+          "comments": 1,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 120932555,
+      "repo": "aryaminus/saram",
+      "url": "https://github.com/aryaminus/saram",
+      "created_at": "2018-02-09",
+      "stars": 53,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 3,
+      "leads": [
+        {
+          "number": 2,
+          "title": "Getting this error while executing the code.",
+          "source": "https://github.com/aryaminus/saram/issues/2",
+          "opened": "2018-03-14",
+          "comments": 2,
+          "signals": [
+            "版面"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 872427810,
+      "repo": "JulioZhao97/DocLayout-YOLO",
+      "url": "https://github.com/JulioZhao97/DocLayout-YOLO",
+      "created_at": "2024-10-14",
+      "stars": 3,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 142076747,
+      "repo": "microsoft/ailab",
+      "url": "https://github.com/microsoft/ailab",
+      "created_at": "2018-07-23",
+      "stars": 7844,
+      "archived": true,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 20,
+      "leads": [
+        {
+          "number": 5,
+          "title": "Responsive problem ",
+          "source": "https://github.com/microsoft/ailab/issues/5",
+          "opened": "2018-09-03",
+          "comments": 4,
+          "signals": [
+            "端侧"
+          ],
+          "triage_score": 2
+        },
+        {
+          "number": 8,
+          "title": "in 90deg,photo can not recognized",
+          "source": "https://github.com/microsoft/ailab/issues/8",
+          "opened": "2018-09-06",
+          "comments": 2,
+          "signals": [
+            "图像质量"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 96120754,
+      "repo": "doo/scanbot-sdk-example-xamarin",
+      "url": "https://github.com/doo/scanbot-sdk-example-xamarin",
+      "created_at": "2017-07-03",
+      "stars": 30,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 4,
+      "leads": [
+        {
+          "number": 4,
+          "title": "Error inflating BarcodeCameraView",
+          "source": "https://github.com/doo/scanbot-sdk-example-xamarin/issues/4",
+          "opened": "2019-01-25",
+          "comments": 3,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 8124488,
+      "repo": "edouard-lopez/pdf2djvu-ocr",
+      "url": "https://github.com/edouard-lopez/pdf2djvu-ocr",
+      "created_at": "2013-02-10",
+      "stars": 12,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 102595939,
+      "repo": "mjq11302010044/RRPN",
+      "url": "https://github.com/mjq11302010044/RRPN",
+      "created_at": "2017-09-06",
+      "stars": 434,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 18,
+      "leads": [
+        {
+          "number": 45,
+          "title": "Check failed: error == cudaSuccess (2 vs. 0)  out of memory *** Check failure stack trace: *** Aborted (core dumped)",
+          "source": "https://github.com/mjq11302010044/RRPN/issues/45",
+          "opened": "2018-10-10",
+          "comments": 1,
+          "signals": [
+            "资源",
+            "版面"
+          ],
+          "triage_score": 5
+        },
+        {
+          "number": 4,
+          "title": "required GPU Memory?",
+          "source": "https://github.com/mjq11302010044/RRPN/issues/4",
+          "opened": "2017-11-09",
+          "comments": 4,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 202970550,
+      "repo": "myhub/tr",
+      "url": "https://github.com/myhub/tr",
+      "created_at": "2019-08-18",
+      "stars": 1388,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": false,
+      "issue_read": "disabled",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 72265143,
+      "repo": "udiboy1209/cs663-document-scanner",
+      "url": "https://github.com/udiboy1209/cs663-document-scanner",
+      "created_at": "2016-10-29",
+      "stars": 13,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 426039190,
+      "repo": "ttop32/ImageScanOCR",
+      "url": "https://github.com/ttop32/ImageScanOCR",
+      "created_at": "2021-11-09",
+      "stars": 69,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 1,
+      "leads": []
+    },
+    {
+      "id": 710276604,
+      "repo": "junhoyeo/BetterOCR",
+      "url": "https://github.com/junhoyeo/BetterOCR",
+      "created_at": "2023-10-26",
+      "stars": 646,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 4,
+      "leads": []
+    },
+    {
+      "id": 114605454,
+      "repo": "zhoubear/open-paperless",
+      "url": "https://github.com/zhoubear/open-paperless",
+      "created_at": "2017-12-18",
+      "stars": 2557,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 5,
+      "leads": []
+    },
+    {
+      "id": 858437661,
+      "repo": "pencilresearch/OpenScanner",
+      "url": "https://github.com/pencilresearch/OpenScanner",
+      "created_at": "2024-09-16",
+      "stars": 1123,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 2,
+      "leads": []
+    },
+    {
+      "id": 154546769,
+      "repo": "ankanbhunia/AdverseBiNet",
+      "url": "https://github.com/ankanbhunia/AdverseBiNet",
+      "created_at": "2018-10-24",
+      "stars": 39,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    }
+  ]
+}

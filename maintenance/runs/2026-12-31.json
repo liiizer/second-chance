@@ -1,0 +1,1236 @@
+{
+  "date": "2026-12-31",
+  "status": "complete",
+  "workflow_url": "https://github.com/liiizer/second-chance/actions/runs/52857202560",
+  "commit": "206c7201304538cf0a9b3632d38c8effeabe2abd",
+  "target": 50,
+  "scanned": 50,
+  "candidate_repositories": 582,
+  "cutoff": "2024-12-31",
+  "repos_with_old_issues": 35,
+  "repos_with_leads": 20,
+  "repos_without_issues_access": 2,
+  "revisited_from_previous_7_days": 0,
+  "queries": [
+    {
+      "query": "topic:ocr created:<=2024-12-31 stars:3..10000 fork:false is:public",
+      "returned": 100,
+      "total": 2565
+    },
+    {
+      "query": "ocr in:name,description created:<=2024-12-31 stars:3..10000 fork:false is:public",
+      "returned": 100,
+      "total": 5978
+    },
+    {
+      "query": "\"document scanner\" in:name,description created:<=2024-12-31 stars:3..10000 fork:false is:public",
+      "returned": 100,
+      "total": 231
+    },
+    {
+      "query": "topic:document-scanner created:<=2024-12-31 stars:3..10000 fork:false is:public",
+      "returned": 93,
+      "total": 93
+    },
+    {
+      "query": "ocr in:description topic:pdf created:<=2024-12-31 stars:3..10000 fork:false is:public",
+      "returned": 71,
+      "total": 71
+    },
+    {
+      "query": "topic:document-analysis created:<=2024-12-31 stars:3..10000 fork:false is:public",
+      "returned": 69,
+      "total": 69
+    },
+    {
+      "query": "\"text detection\" in:description created:<=2024-12-31 stars:3..10000 fork:false is:public",
+      "returned": 100,
+      "total": 353
+    },
+    {
+      "query": "\"document layout\" in:description created:<=2024-12-31 stars:3..10000 fork:false is:public",
+      "returned": 44,
+      "total": 44
+    }
+  ],
+  "triage_shortlist": [
+    {
+      "number": 79,
+      "title": "Receiving error \"TypeError: can't pickle _thread.RLock objects\" ",
+      "source": "https://github.com/qurator-spk/eynollah/issues/79",
+      "opened": "2022-05-20",
+      "comments": 17,
+      "signals": [
+        "图像质量",
+        "版面",
+        "失败"
+      ],
+      "triage_score": 7,
+      "repo": "qurator-spk/eynollah"
+    },
+    {
+      "number": 167,
+      "title": "Performance degradation / Services stuck on downloading task file after upgrade to stable89",
+      "source": "https://github.com/CybercentreCanada/assemblyline/issues/167",
+      "opened": "2024-01-13",
+      "comments": 13,
+      "signals": [
+        "资源",
+        "失败"
+      ],
+      "triage_score": 6,
+      "repo": "CybercentreCanada/assemblyline"
+    },
+    {
+      "number": 107,
+      "title": "Heat maps shrinks and model fails to detect text during fine tuning",
+      "source": "https://github.com/backtime92/CRAFT-Reimplementation/issues/107",
+      "opened": "2022-12-03",
+      "comments": 0,
+      "signals": [
+        "资源",
+        "失败"
+      ],
+      "triage_score": 6,
+      "repo": "backtime92/CRAFT-Reimplementation"
+    },
+    {
+      "number": 523,
+      "title": "Transcription model producing empty output",
+      "source": "https://github.com/mittagessen/kraken/issues/523",
+      "opened": "2023-06-27",
+      "comments": 13,
+      "signals": [
+        "图像质量",
+        "失败"
+      ],
+      "triage_score": 5,
+      "repo": "mittagessen/kraken"
+    },
+    {
+      "number": 10731,
+      "title": "Can't escape full screen + menus stay closed (after upgrade to 5.12/5.13)",
+      "source": "https://github.com/JabRef/jabref/issues/10731",
+      "opened": "2023-12-27",
+      "comments": 188,
+      "signals": [
+        "失败"
+      ],
+      "triage_score": 3,
+      "repo": "JabRef/jabref"
+    },
+    {
+      "number": 75,
+      "title": "Manual Installation Issue on Ubuntu 20.04 LTS",
+      "source": "https://github.com/ciur/papermerge/issues/75",
+      "opened": "2020-08-19",
+      "comments": 15,
+      "signals": [
+        "资源"
+      ],
+      "triage_score": 3,
+      "repo": "ciur/papermerge"
+    },
+    {
+      "number": 42,
+      "title": "App Crashes on iOS 17.2.1 After Taking a Photo",
+      "source": "https://github.com/vicajilau/cunning_document_scanner/issues/42",
+      "opened": "2024-01-03",
+      "comments": 15,
+      "signals": [
+        "失败"
+      ],
+      "triage_score": 3,
+      "repo": "vicajilau/cunning_document_scanner"
+    },
+    {
+      "number": 64,
+      "title": "Unsupported activation: relu in function 'cv::dnn::darknet::ReadDarknetFromCfgStream'",
+      "source": "https://github.com/chineseocr/darknet-ocr/issues/64",
+      "opened": "2020-02-29",
+      "comments": 11,
+      "signals": [
+        "失败"
+      ],
+      "triage_score": 3,
+      "repo": "chineseocr/darknet-ocr"
+    },
+    {
+      "number": 46,
+      "title": "More timeout handling",
+      "source": "https://github.com/ucbepic/docetl/issues/46",
+      "opened": "2024-10-02",
+      "comments": 11,
+      "signals": [
+        "失败"
+      ],
+      "triage_score": 3,
+      "repo": "ucbepic/docetl"
+    },
+    {
+      "number": 147,
+      "title": "Deepl не переводит",
+      "source": "https://github.com/OneMoreGres/ScreenTranslator/issues/147",
+      "opened": "2023-04-06",
+      "comments": 7,
+      "signals": [
+        "失败"
+      ],
+      "triage_score": 3,
+      "repo": "OneMoreGres/ScreenTranslator"
+    }
+  ],
+  "repositories": [
+    {
+      "id": 297003752,
+      "repo": "gege-circle/.github",
+      "url": "https://github.com/gege-circle/.github",
+      "created_at": "2020-09-20",
+      "stars": 2184,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": false,
+      "issue_read": "disabled",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 169431160,
+      "repo": "emredurukn/betcalsa",
+      "url": "https://github.com/emredurukn/betcalsa",
+      "created_at": "2019-02-06",
+      "stars": 74,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 1,
+      "leads": []
+    },
+    {
+      "id": 869013537,
+      "repo": "ahmetkumass/contract-analyzer",
+      "url": "https://github.com/ahmetkumass/contract-analyzer",
+      "created_at": "2024-10-07",
+      "stars": 20,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 356391878,
+      "repo": "nathanaday/RealTime-OCR",
+      "url": "https://github.com/nathanaday/RealTime-OCR",
+      "created_at": "2021-04-09",
+      "stars": 197,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 1,
+      "leads": []
+    },
+    {
+      "id": 232151602,
+      "repo": "ciur/papermerge",
+      "url": "https://github.com/ciur/papermerge",
+      "created_at": "2020-01-06",
+      "stars": 2931,
+      "archived": true,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 38,
+      "leads": [
+        {
+          "number": 75,
+          "title": "Manual Installation Issue on Ubuntu 20.04 LTS",
+          "source": "https://github.com/ciur/papermerge/issues/75",
+          "opened": "2020-08-19",
+          "comments": 15,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 587,
+          "title": "OCR saying \"unsupported format\" for PDF and JPG file",
+          "source": "https://github.com/ciur/papermerge/issues/587",
+          "opened": "2024-01-31",
+          "comments": 11,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 307339674,
+      "repo": "felixdittrich92/Document_Scanner",
+      "url": "https://github.com/felixdittrich92/Document_Scanner",
+      "created_at": "2020-10-26",
+      "stars": 6,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 891005337,
+      "repo": "Okapi-dog/img-ocr-pdf",
+      "url": "https://github.com/Okapi-dog/img-ocr-pdf",
+      "created_at": "2024-11-19",
+      "stars": 4,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 2,
+      "leads": []
+    },
+    {
+      "id": 681023754,
+      "repo": "retsuh-bqw/SRFormer-Text-Det",
+      "url": "https://github.com/retsuh-bqw/SRFormer-Text-Det",
+      "created_at": "2023-08-21",
+      "stars": 69,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 16,
+      "leads": []
+    },
+    {
+      "id": 672537073,
+      "repo": "yuka-friends/Windrecorder",
+      "url": "https://github.com/yuka-friends/Windrecorder",
+      "created_at": "2023-07-30",
+      "stars": 3991,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 26,
+      "leads": [
+        {
+          "number": 190,
+          "title": "Automatic Flexible Screenshots Mode does not work | 自动灵活截图模式无法运行",
+          "source": "https://github.com/yuka-friends/Windrecorder/issues/190",
+          "opened": "2024-06-27",
+          "comments": 4,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 211,
+          "title": "Can't install, timeout connecting to https://pypi.tuna.tsinghua.edu.cn/simple",
+          "source": "https://github.com/yuka-friends/Windrecorder/issues/211",
+          "opened": "2024-07-29",
+          "comments": 4,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 81810059,
+      "repo": "beast/react-native-scan-doc",
+      "url": "https://github.com/beast/react-native-scan-doc",
+      "created_at": "2017-02-13",
+      "stars": 40,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 851522328,
+      "repo": "senurah/java-tess4J-ocr",
+      "url": "https://github.com/senurah/java-tess4J-ocr",
+      "created_at": "2024-09-03",
+      "stars": 6,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 1,
+      "leads": []
+    },
+    {
+      "id": 126129036,
+      "repo": "QAlexBall/Faster_RCNN_for_TextDetection",
+      "url": "https://github.com/QAlexBall/Faster_RCNN_for_TextDetection",
+      "created_at": "2018-03-21",
+      "stars": 64,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 786118500,
+      "repo": "heshengtao/comfyui_LLM_party",
+      "url": "https://github.com/heshengtao/comfyui_LLM_party",
+      "created_at": "2024-04-13",
+      "stars": 2394,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 24,
+      "leads": []
+    },
+    {
+      "id": 707381823,
+      "repo": "gramcracker40/LiveTest",
+      "url": "https://github.com/gramcracker40/LiveTest",
+      "created_at": "2023-10-19",
+      "stars": 10,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 826111692,
+      "repo": "ucbepic/docetl",
+      "url": "https://github.com/ucbepic/docetl",
+      "created_at": "2024-07-09",
+      "stars": 4362,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 11,
+      "leads": [
+        {
+          "number": 46,
+          "title": "More timeout handling",
+          "source": "https://github.com/ucbepic/docetl/issues/46",
+          "opened": "2024-10-02",
+          "comments": 11,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 3,
+          "title": "Add Support for PDF Input with OCR Capabilities",
+          "source": "https://github.com/ucbepic/docetl/issues/3",
+          "opened": "2024-09-17",
+          "comments": 13,
+          "signals": [
+            "图像质量"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 125308825,
+      "repo": "beacandler/R2CNN",
+      "url": "https://github.com/beacandler/R2CNN",
+      "created_at": "2018-03-15",
+      "stars": 81,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 4,
+      "leads": []
+    },
+    {
+      "id": 671266493,
+      "repo": "Dicklesworthstone/llm_aided_ocr",
+      "url": "https://github.com/Dicklesworthstone/llm_aided_ocr",
+      "created_at": "2023-07-26",
+      "stars": 3013,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 18,
+      "leads": [
+        {
+          "number": 8,
+          "title": "Failed to load tokenizer",
+          "source": "https://github.com/Dicklesworthstone/llm_aided_ocr/issues/8",
+          "opened": "2024-08-09",
+          "comments": 2,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 4,
+          "title": "Alternative offline LLMs",
+          "source": "https://github.com/Dicklesworthstone/llm_aided_ocr/issues/4",
+          "opened": "2024-05-11",
+          "comments": 3,
+          "signals": [
+            "端侧"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 388145419,
+      "repo": "wb-08/DocumentRecognize",
+      "url": "https://github.com/wb-08/DocumentRecognize",
+      "created_at": "2021-07-21",
+      "stars": 17,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 600025119,
+      "repo": "nicolasfeyer/KWS-SIFT",
+      "url": "https://github.com/nicolasfeyer/KWS-SIFT",
+      "created_at": "2023-02-10",
+      "stars": 4,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 295364195,
+      "repo": "ying09/TextFuseNet",
+      "url": "https://github.com/ying09/TextFuseNet",
+      "created_at": "2020-09-14",
+      "stars": 482,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 39,
+      "leads": [
+        {
+          "number": 69,
+          "title": "TEXTFUSENET_MUTIL_PATH_FUSE_ON",
+          "source": "https://github.com/ying09/TextFuseNet/issues/69",
+          "opened": "2021-08-15",
+          "comments": 3,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 49,
+          "title": "Use pre-trained model for prediction without GPU",
+          "source": "https://github.com/ying09/TextFuseNet/issues/49",
+          "opened": "2021-03-22",
+          "comments": 2,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 886992639,
+      "repo": "Nutlope/llama-ocr",
+      "url": "https://github.com/Nutlope/llama-ocr",
+      "created_at": "2024-11-12",
+      "stars": 2443,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 3,
+      "leads": []
+    },
+    {
+      "id": 507213985,
+      "repo": "EKYCSolutions/ekyc-id-android",
+      "url": "https://github.com/EKYCSolutions/ekyc-id-android",
+      "created_at": "2022-06-25",
+      "stars": 14,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 318279246,
+      "repo": "CybercentreCanada/assemblyline",
+      "url": "https://github.com/CybercentreCanada/assemblyline",
+      "created_at": "2020-12-03",
+      "stars": 590,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 29,
+      "leads": [
+        {
+          "number": 167,
+          "title": "Performance degradation / Services stuck on downloading task file after upgrade to stable89",
+          "source": "https://github.com/CybercentreCanada/assemblyline/issues/167",
+          "opened": "2024-01-13",
+          "comments": 13,
+          "signals": [
+            "资源",
+            "失败"
+          ],
+          "triage_score": 6
+        },
+        {
+          "number": 200,
+          "title": "add support for ghcr.io registry",
+          "source": "https://github.com/CybercentreCanada/assemblyline/issues/200",
+          "opened": "2024-02-26",
+          "comments": 17,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 205782503,
+      "repo": "backtime92/CRAFT-Reimplementation",
+      "url": "https://github.com/backtime92/CRAFT-Reimplementation",
+      "created_at": "2019-09-02",
+      "stars": 463,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 38,
+      "leads": [
+        {
+          "number": 107,
+          "title": "Heat maps shrinks and model fails to detect text during fine tuning",
+          "source": "https://github.com/backtime92/CRAFT-Reimplementation/issues/107",
+          "opened": "2022-12-03",
+          "comments": 0,
+          "signals": [
+            "资源",
+            "失败"
+          ],
+          "triage_score": 6
+        },
+        {
+          "number": 25,
+          "title": "training IC15 with pretrained model",
+          "source": "https://github.com/backtime92/CRAFT-Reimplementation/issues/25",
+          "opened": "2019-10-18",
+          "comments": 1,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 17634071,
+      "repo": "JabRef/jabref",
+      "url": "https://github.com/JabRef/jabref",
+      "created_at": "2014-03-11",
+      "stars": 5002,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 2,
+      "leads": [
+        {
+          "number": 10731,
+          "title": "Can't escape full screen + menus stay closed (after upgrade to 5.12/5.13)",
+          "source": "https://github.com/JabRef/jabref/issues/10731",
+          "opened": "2023-12-27",
+          "comments": 188,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 64012078,
+      "repo": "Aniruddha-Tapas/Document-Scanner",
+      "url": "https://github.com/Aniruddha-Tapas/Document-Scanner",
+      "created_at": "2016-07-23",
+      "stars": 366,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 3,
+      "leads": [
+        {
+          "number": 2,
+          "title": "Android Version below 5.0",
+          "source": "https://github.com/Aniruddha-Tapas/Document-Scanner/issues/2",
+          "opened": "2017-06-27",
+          "comments": 1,
+          "signals": [
+            "端侧"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 132746499,
+      "repo": "ConvertAPI/convertapi-library-dotnet",
+      "url": "https://github.com/ConvertAPI/convertapi-library-dotnet",
+      "created_at": "2018-05-09",
+      "stars": 27,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 14,
+      "leads": [
+        {
+          "number": 43,
+          "title": "Client Timeout not being followed",
+          "source": "https://github.com/ConvertAPI/convertapi-library-dotnet/issues/43",
+          "opened": "2022-09-23",
+          "comments": 4,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 24,
+          "title": "Do not pass any TimeOut to ConvertAPI and set HTTP Client timeout to 1800 seconds",
+          "source": "https://github.com/ConvertAPI/convertapi-library-dotnet/issues/24",
+          "opened": "2020-08-27",
+          "comments": 3,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 800083050,
+      "repo": "liamdugan/raid",
+      "url": "https://github.com/liamdugan/raid",
+      "created_at": "2024-05-13",
+      "stars": 230,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 1,
+      "leads": []
+    },
+    {
+      "id": 16645559,
+      "repo": "OneMoreGres/ScreenTranslator",
+      "url": "https://github.com/OneMoreGres/ScreenTranslator",
+      "created_at": "2014-02-08",
+      "stars": 1325,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 35,
+      "leads": [
+        {
+          "number": 147,
+          "title": "Deepl не переводит",
+          "source": "https://github.com/OneMoreGres/ScreenTranslator/issues/147",
+          "opened": "2023-04-06",
+          "comments": 7,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 88,
+          "title": "Segmentation fault in version 3.2.2",
+          "source": "https://github.com/OneMoreGres/ScreenTranslator/issues/88",
+          "opened": "2022-03-02",
+          "comments": 5,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 136644692,
+      "repo": "LuizFritsch/mobile-document-scanner",
+      "url": "https://github.com/LuizFritsch/mobile-document-scanner",
+      "created_at": "2018-06-08",
+      "stars": 6,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 286122161,
+      "repo": "klassif-ai/react-pdf-ner-annotator",
+      "url": "https://github.com/klassif-ai/react-pdf-ner-annotator",
+      "created_at": "2020-08-08",
+      "stars": 60,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 6,
+      "leads": [
+        {
+          "number": 9,
+          "title": "Example uses lots of memory?",
+          "source": "https://github.com/klassif-ai/react-pdf-ner-annotator/issues/9",
+          "opened": "2023-02-24",
+          "comments": 3,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 3,
+          "title": "The cloned project does not work. ",
+          "source": "https://github.com/klassif-ai/react-pdf-ner-annotator/issues/3",
+          "opened": "2021-02-23",
+          "comments": 1,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 597152661,
+      "repo": "eric-mitchell/detect-gpt",
+      "url": "https://github.com/eric-mitchell/detect-gpt",
+      "created_at": "2023-02-03",
+      "stars": 483,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 9,
+      "leads": []
+    },
+    {
+      "id": 761150311,
+      "repo": "Zipstack/unstract",
+      "url": "https://github.com/Zipstack/unstract",
+      "created_at": "2024-02-21",
+      "stars": 7530,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 454353181,
+      "repo": "vicajilau/cunning_document_scanner",
+      "url": "https://github.com/vicajilau/cunning_document_scanner",
+      "created_at": "2022-02-01",
+      "stars": 120,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 16,
+      "leads": [
+        {
+          "number": 42,
+          "title": "App Crashes on iOS 17.2.1 After Taking a Photo",
+          "source": "https://github.com/vicajilau/cunning_document_scanner/issues/42",
+          "opened": "2024-01-03",
+          "comments": 15,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 49,
+          "title": "Possible exception on low-end devices with Android",
+          "source": "https://github.com/vicajilau/cunning_document_scanner/issues/49",
+          "opened": "2024-03-02",
+          "comments": 3,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 244627146,
+      "repo": "huyhoang17/kuzushiji_recognition",
+      "url": "https://github.com/huyhoang17/kuzushiji_recognition",
+      "created_at": "2020-03-03",
+      "stars": 18,
+      "archived": true,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 1,
+      "leads": []
+    },
+    {
+      "id": 65629415,
+      "repo": "jugg1024/Text-Detection-with-FRCN",
+      "url": "https://github.com/jugg1024/Text-Detection-with-FRCN",
+      "created_at": "2016-08-13",
+      "stars": 164,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 3,
+      "leads": [
+        {
+          "number": 7,
+          "title": "cpu only train ",
+          "source": "https://github.com/jugg1024/Text-Detection-with-FRCN/issues/7",
+          "opened": "2017-09-26",
+          "comments": 0,
+          "signals": [
+            "端侧"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 211547440,
+      "repo": "chineseocr/darknet-ocr",
+      "url": "https://github.com/chineseocr/darknet-ocr",
+      "created_at": "2019-09-28",
+      "stars": 1158,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 23,
+      "leads": [
+        {
+          "number": 64,
+          "title": "Unsupported activation: relu in function 'cv::dnn::darknet::ReadDarknetFromCfgStream'",
+          "source": "https://github.com/chineseocr/darknet-ocr/issues/64",
+          "opened": "2020-02-29",
+          "comments": 11,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 87,
+          "title": "请问relu in function 'ReadDarknetFromCfgStream' 这个错误如何解决?",
+          "source": "https://github.com/chineseocr/darknet-ocr/issues/87",
+          "opened": "2020-04-27",
+          "comments": 1,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 766533813,
+      "repo": "rishadappat/MLKitDocumentScanner",
+      "url": "https://github.com/rishadappat/MLKitDocumentScanner",
+      "created_at": "2024-03-03",
+      "stars": 17,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 354230607,
+      "repo": "t0mer/ocr-docker",
+      "url": "https://github.com/t0mer/ocr-docker",
+      "created_at": "2021-04-03",
+      "stars": 76,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 20684149,
+      "repo": "subokita/Robust-Text-Detection",
+      "url": "https://github.com/subokita/Robust-Text-Detection",
+      "created_at": "2014-06-10",
+      "stars": 158,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 6,
+      "leads": []
+    },
+    {
+      "id": 35872353,
+      "repo": "mittagessen/kraken",
+      "url": "https://github.com/mittagessen/kraken",
+      "created_at": "2015-05-19",
+      "stars": 1136,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 32,
+      "leads": [
+        {
+          "number": 523,
+          "title": "Transcription model producing empty output",
+          "source": "https://github.com/mittagessen/kraken/issues/523",
+          "opened": "2023-06-27",
+          "comments": 13,
+          "signals": [
+            "图像质量",
+            "失败"
+          ],
+          "triage_score": 5
+        },
+        {
+          "number": 421,
+          "title": "Training score dropped",
+          "source": "https://github.com/mittagessen/kraken/issues/421",
+          "opened": "2023-01-29",
+          "comments": 39,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 381377066,
+      "repo": "life-in-the-air/MRZScanner",
+      "url": "https://github.com/life-in-the-air/MRZScanner",
+      "created_at": "2021-06-29",
+      "stars": 66,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 747770743,
+      "repo": "LATIS-DocumentAI-Team/DocumentAI-std",
+      "url": "https://github.com/LATIS-DocumentAI-Team/DocumentAI-std",
+      "created_at": "2024-01-24",
+      "stars": 3,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 2,
+      "leads": []
+    },
+    {
+      "id": 419811885,
+      "repo": "bennyboer/letter",
+      "url": "https://github.com/bennyboer/letter",
+      "created_at": "2021-10-21",
+      "stars": 3,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 11,
+      "leads": [
+        {
+          "number": 9,
+          "title": "Glyph shaping",
+          "source": "https://github.com/bennyboer/letter/issues/9",
+          "opened": "2022-07-08",
+          "comments": 1,
+          "signals": [
+            "版面"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 642032687,
+      "repo": "hiroi-sora/Umi-OCR_v2",
+      "url": "https://github.com/hiroi-sora/Umi-OCR_v2",
+      "created_at": "2023-05-17",
+      "stars": 930,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 40,
+      "leads": []
+    },
+    {
+      "id": 171544851,
+      "repo": "arthurflor23/text-segmentation",
+      "url": "https://github.com/arthurflor23/text-segmentation",
+      "created_at": "2019-02-19",
+      "stars": 123,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": false,
+      "issue_read": "disabled",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 412570562,
+      "repo": "rishabh3354/PDF2OCR",
+      "url": "https://github.com/rishabh3354/PDF2OCR",
+      "created_at": "2021-10-01",
+      "stars": 3,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 2,
+      "leads": [
+        {
+          "number": 1,
+          "title": "Error creating IO channel for /proc/self/mountinfo: Permission denied (g-file-error-quark, 2)",
+          "source": "https://github.com/rishabh3354/PDF2OCR/issues/1",
+          "opened": "2024-01-06",
+          "comments": 4,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 314538511,
+      "repo": "qurator-spk/eynollah",
+      "url": "https://github.com/qurator-spk/eynollah",
+      "created_at": "2020-11-20",
+      "stars": 420,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 16,
+      "leads": [
+        {
+          "number": 79,
+          "title": "Receiving error \"TypeError: can't pickle _thread.RLock objects\" ",
+          "source": "https://github.com/qurator-spk/eynollah/issues/79",
+          "opened": "2022-05-20",
+          "comments": 17,
+          "signals": [
+            "图像质量",
+            "版面",
+            "失败"
+          ],
+          "triage_score": 7
+        },
+        {
+          "number": 77,
+          "title": "Eynollah crashes while processing image",
+          "source": "https://github.com/qurator-spk/eynollah/issues/77",
+          "opened": "2022-05-17",
+          "comments": 9,
+          "signals": [
+            "图像质量",
+            "版面",
+            "失败"
+          ],
+          "triage_score": 7
+        }
+      ]
+    },
+    {
+      "id": 263868388,
+      "repo": "WenmuZhou/PytorchOCR",
+      "url": "https://github.com/WenmuZhou/PytorchOCR",
+      "created_at": "2020-05-14",
+      "stars": 1526,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 34,
+      "leads": [
+        {
+          "number": 118,
+          "title": "同样训练准确率一直为0",
+          "source": "https://github.com/WenmuZhou/PytorchOCR/issues/118",
+          "opened": "2020-11-12",
+          "comments": 9,
+          "signals": [
+            "图像质量"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 80422519,
+      "repo": "ebeyabraham/OpenCV-Projects",
+      "url": "https://github.com/ebeyabraham/OpenCV-Projects",
+      "created_at": "2017-01-30",
+      "stars": 14,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 7,
+      "leads": []
+    }
+  ]
+}

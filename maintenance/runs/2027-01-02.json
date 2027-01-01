@@ -1,0 +1,1146 @@
+{
+  "date": "2027-01-02",
+  "status": "complete",
+  "workflow_url": "https://github.com/liiizer/second-chance/actions/runs/53212165213",
+  "commit": "206c7201304538cf0a9b3632d38c8effeabe2abd",
+  "target": 50,
+  "scanned": 50,
+  "candidate_repositories": 584,
+  "cutoff": "2025-01-02",
+  "repos_with_old_issues": 33,
+  "repos_with_leads": 17,
+  "repos_without_issues_access": 0,
+  "revisited_from_previous_7_days": 0,
+  "queries": [
+    {
+      "query": "topic:ocr created:<=2025-01-02 stars:3..10000 fork:false is:public",
+      "returned": 100,
+      "total": 2567
+    },
+    {
+      "query": "ocr in:name,description created:<=2025-01-02 stars:3..10000 fork:false is:public",
+      "returned": 100,
+      "total": 5984
+    },
+    {
+      "query": "\"document scanner\" in:name,description created:<=2025-01-02 stars:3..10000 fork:false is:public",
+      "returned": 100,
+      "total": 231
+    },
+    {
+      "query": "topic:document-scanner created:<=2025-01-02 stars:3..10000 fork:false is:public",
+      "returned": 93,
+      "total": 93
+    },
+    {
+      "query": "ocr in:description topic:pdf created:<=2025-01-02 stars:3..10000 fork:false is:public",
+      "returned": 71,
+      "total": 71
+    },
+    {
+      "query": "topic:document-analysis created:<=2025-01-02 stars:3..10000 fork:false is:public",
+      "returned": 71,
+      "total": 71
+    },
+    {
+      "query": "\"text detection\" in:description created:<=2025-01-02 stars:3..10000 fork:false is:public",
+      "returned": 100,
+      "total": 353
+    },
+    {
+      "query": "\"document layout\" in:description created:<=2025-01-02 stars:3..10000 fork:false is:public",
+      "returned": 44,
+      "total": 44
+    }
+  ],
+  "triage_shortlist": [
+    {
+      "number": 21,
+      "title": "Build fails with duplicate entry: javax/inject/Inject.class",
+      "source": "https://github.com/doo/scanbot-sdk-example-android/issues/21",
+      "opened": "2016-12-28",
+      "comments": 7,
+      "signals": [
+        "端侧",
+        "失败"
+      ],
+      "triage_score": 5,
+      "repo": "doo/scanbot-sdk-example-android"
+    },
+    {
+      "number": 8,
+      "title": "Android Crash - 64 bit architecture missing",
+      "source": "https://github.com/NeutrinosPlatform/cordova-plugin-document-scanner/issues/8",
+      "opened": "2018-05-08",
+      "comments": 29,
+      "signals": [
+        "失败"
+      ],
+      "triage_score": 3,
+      "repo": "NeutrinosPlatform/cordova-plugin-document-scanner"
+    },
+    {
+      "number": 3,
+      "title": "Traing strategy",
+      "source": "https://github.com/masyagin1998/robin/issues/3",
+      "opened": "2019-05-15",
+      "comments": 12,
+      "signals": [
+        "资源"
+      ],
+      "triage_score": 3,
+      "repo": "masyagin1998/robin"
+    },
+    {
+      "number": 299,
+      "title": "Javascript heap out of memory",
+      "source": "https://github.com/axa-group/Parsr/issues/299",
+      "opened": "2020-01-15",
+      "comments": 7,
+      "signals": [
+        "资源"
+      ],
+      "triage_score": 3,
+      "repo": "axa-group/Parsr"
+    },
+    {
+      "number": 5,
+      "title": "Bug: constructor does not work in browser environment",
+      "source": "https://github.com/puffinsoft/jscanify/issues/5",
+      "opened": "2023-05-12",
+      "comments": 6,
+      "signals": [
+        "失败"
+      ],
+      "triage_score": 3,
+      "repo": "puffinsoft/jscanify"
+    },
+    {
+      "number": 62,
+      "title": "App Crashing while opening Camera, some part is not working correctly",
+      "source": "https://github.com/mishraaditya595/ScanIt/issues/62",
+      "opened": "2021-03-22",
+      "comments": 5,
+      "signals": [
+        "失败"
+      ],
+      "triage_score": 3,
+      "repo": "mishraaditya595/ScanIt"
+    },
+    {
+      "number": 8,
+      "title": "question about performance in DocAVQ",
+      "source": "https://github.com/anisha2102/docvqa/issues/8",
+      "opened": "2021-03-12",
+      "comments": 4,
+      "signals": [
+        "资源"
+      ],
+      "triage_score": 3,
+      "repo": "anisha2102/docvqa"
+    },
+    {
+      "number": 6,
+      "title": "it is seem too slowly of training speed?",
+      "source": "https://github.com/MichaelHL-ai/tensorflow_PSENet/issues/6",
+      "opened": "2019-03-28",
+      "comments": 2,
+      "signals": [
+        "资源"
+      ],
+      "triage_score": 3,
+      "repo": "MichaelHL-ai/tensorflow_PSENet"
+    },
+    {
+      "number": 9,
+      "title": "Does not work on python3",
+      "source": "https://github.com/jlsutherland/doc2text/issues/9",
+      "opened": "2016-08-31",
+      "comments": 2,
+      "signals": [
+        "失败"
+      ],
+      "triage_score": 3,
+      "repo": "jlsutherland/doc2text"
+    },
+    {
+      "number": 10,
+      "title": "Increase default TimeOut to 1000",
+      "source": "https://github.com/ConvertAPI/convertapi-library-java/issues/10",
+      "opened": "2020-08-26",
+      "comments": 1,
+      "signals": [
+        "失败"
+      ],
+      "triage_score": 3,
+      "repo": "ConvertAPI/convertapi-library-java"
+    }
+  ],
+  "repositories": [
+    {
+      "id": 129469738,
+      "repo": "yizt/cv-papers",
+      "url": "https://github.com/yizt/cv-papers",
+      "created_at": "2018-04-14",
+      "stars": 1092,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 772755480,
+      "repo": "shiv-eng/ML-Kit-Document-Scanner-App",
+      "url": "https://github.com/shiv-eng/ML-Kit-Document-Scanner-App",
+      "created_at": "2024-03-15",
+      "stars": 7,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 319335221,
+      "repo": "ispras/dedoc",
+      "url": "https://github.com/ispras/dedoc",
+      "created_at": "2020-12-07",
+      "stars": 742,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 199283525,
+      "repo": "Yuliang-Liu/Box_Discretization_Network",
+      "url": "https://github.com/Yuliang-Liu/Box_Discretization_Network",
+      "created_at": "2019-07-28",
+      "stars": 268,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 34,
+      "leads": [
+        {
+          "number": 15,
+          "title": "about The role of text segmentation branches",
+          "source": "https://github.com/Yuliang-Liu/Box_Discretization_Network/issues/15",
+          "opened": "2019-10-16",
+          "comments": 4,
+          "signals": [
+            "图像质量"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 163944509,
+      "repo": "XieZhiFa/IdCardOCR",
+      "url": "https://github.com/XieZhiFa/IdCardOCR",
+      "created_at": "2019-01-03",
+      "stars": 1137,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 29,
+      "leads": []
+    },
+    {
+      "id": 312255517,
+      "repo": "smaranjitghose/DocLense",
+      "url": "https://github.com/smaranjitghose/DocLense",
+      "created_at": "2020-11-12",
+      "stars": 162,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 20,
+      "leads": []
+    },
+    {
+      "id": 534552657,
+      "repo": "muhd-umer/pyramidtabnet",
+      "url": "https://github.com/muhd-umer/pyramidtabnet",
+      "created_at": "2022-09-09",
+      "stars": 28,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 240644121,
+      "repo": "JaMesLiMers/Document_layout_analysis",
+      "url": "https://github.com/JaMesLiMers/Document_layout_analysis",
+      "created_at": "2020-02-15",
+      "stars": 79,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 125475834,
+      "repo": "YCG09/chinese_ocr",
+      "url": "https://github.com/YCG09/chinese_ocr",
+      "created_at": "2018-03-16",
+      "stars": 2775,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 40,
+      "leads": []
+    },
+    {
+      "id": 284425039,
+      "repo": "mishraaditya595/ScanIt",
+      "url": "https://github.com/mishraaditya595/ScanIt",
+      "created_at": "2020-08-02",
+      "stars": 98,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 29,
+      "leads": [
+        {
+          "number": 62,
+          "title": "App Crashing while opening Camera, some part is not working correctly",
+          "source": "https://github.com/mishraaditya595/ScanIt/issues/62",
+          "opened": "2021-03-22",
+          "comments": 5,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 233063271,
+      "repo": "Anish-M-code/pdftotext",
+      "url": "https://github.com/Anish-M-code/pdftotext",
+      "created_at": "2020-01-10",
+      "stars": 24,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 3,
+      "leads": []
+    },
+    {
+      "id": 457430807,
+      "repo": "DS4SD/DocLayNet",
+      "url": "https://github.com/DS4SD/DocLayNet",
+      "created_at": "2022-02-09",
+      "stars": 477,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 14,
+      "leads": []
+    },
+    {
+      "id": 834564391,
+      "repo": "RQLuo/MixTeX-Latex-OCR",
+      "url": "https://github.com/RQLuo/MixTeX-Latex-OCR",
+      "created_at": "2024-07-27",
+      "stars": 1663,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 16,
+      "leads": []
+    },
+    {
+      "id": 100578685,
+      "repo": "ad-si/Perspectra",
+      "url": "https://github.com/ad-si/Perspectra",
+      "created_at": "2017-08-17",
+      "stars": 96,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 251129143,
+      "repo": "jfilter/pdf-scripts",
+      "url": "https://github.com/jfilter/pdf-scripts",
+      "created_at": "2020-03-29",
+      "stars": 73,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 151253353,
+      "repo": "fnzhan/Real-time-Scene-Text-Detection-and-Recognition-System",
+      "url": "https://github.com/fnzhan/Real-time-Scene-Text-Detection-and-Recognition-System",
+      "created_at": "2018-10-02",
+      "stars": 89,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 65873290,
+      "repo": "KevinGong2013/ChineseIDCardOCR",
+      "url": "https://github.com/KevinGong2013/ChineseIDCardOCR",
+      "created_at": "2016-08-17",
+      "stars": 1018,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 13,
+      "leads": []
+    },
+    {
+      "id": 906307431,
+      "repo": "nuvious/scanpi",
+      "url": "https://github.com/nuvious/scanpi",
+      "created_at": "2024-12-20",
+      "stars": 23,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 133849236,
+      "repo": "ConvertAPI/convertapi-library-ruby",
+      "url": "https://github.com/ConvertAPI/convertapi-library-ruby",
+      "created_at": "2018-05-17",
+      "stars": 13,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 14,
+      "leads": [
+        {
+          "number": 4,
+          "title": "Change default Timeout from 600 to 180",
+          "source": "https://github.com/ConvertAPI/convertapi-library-ruby/issues/4",
+          "opened": "2018-07-13",
+          "comments": 1,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 13,
+          "title": "Increase default TimeOut to 1000",
+          "source": "https://github.com/ConvertAPI/convertapi-library-ruby/issues/13",
+          "opened": "2020-08-26",
+          "comments": 1,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 501581502,
+      "repo": "mk314k/NepaliOCR",
+      "url": "https://github.com/mk314k/NepaliOCR",
+      "created_at": "2022-06-09",
+      "stars": 9,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 733253034,
+      "repo": "VikParuchuri/texify",
+      "url": "https://github.com/VikParuchuri/texify",
+      "created_at": "2023-12-18",
+      "stars": 1119,
+      "archived": true,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 4,
+      "leads": []
+    },
+    {
+      "id": 96573582,
+      "repo": "andrewdcampbell/OpenCV-Document-Scanner",
+      "url": "https://github.com/andrewdcampbell/OpenCV-Document-Scanner",
+      "created_at": "2017-07-07",
+      "stars": 646,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 1,
+      "leads": []
+    },
+    {
+      "id": 727250788,
+      "repo": "ZeroBone/OfficialEye",
+      "url": "https://github.com/ZeroBone/OfficialEye",
+      "created_at": "2023-12-04",
+      "stars": 7,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 6,
+      "leads": [
+        {
+          "number": 1,
+          "title": "Enforce a minimum amount of keypoints to be matched",
+          "source": "https://github.com/ZeroBone/OfficialEye/issues/1",
+          "opened": "2023-12-13",
+          "comments": 3,
+          "signals": [
+            "图像质量"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 309880833,
+      "repo": "Charmve/awesome-scene-text-detection",
+      "url": "https://github.com/Charmve/awesome-scene-text-detection",
+      "created_at": "2020-11-04",
+      "stars": 91,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 200653543,
+      "repo": "axa-group/Parsr",
+      "url": "https://github.com/axa-group/Parsr",
+      "created_at": "2019-08-05",
+      "stars": 6172,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 13,
+      "leads": [
+        {
+          "number": 299,
+          "title": "Javascript heap out of memory",
+          "source": "https://github.com/axa-group/Parsr/issues/299",
+          "opened": "2020-01-15",
+          "comments": 7,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 367,
+          "title": "Orchestrator TypeError",
+          "source": "https://github.com/axa-group/Parsr/issues/367",
+          "opened": "2020-03-24",
+          "comments": 6,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 673218403,
+      "repo": "Aadv1k/quickdoc",
+      "url": "https://github.com/Aadv1k/quickdoc",
+      "created_at": "2023-08-01",
+      "stars": 11,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 132746706,
+      "repo": "ConvertAPI/convertapi-library-java",
+      "url": "https://github.com/ConvertAPI/convertapi-library-java",
+      "created_at": "2018-05-09",
+      "stars": 22,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 12,
+      "leads": [
+        {
+          "number": 10,
+          "title": "Increase default TimeOut to 1000",
+          "source": "https://github.com/ConvertAPI/convertapi-library-java/issues/10",
+          "opened": "2020-08-26",
+          "comments": 1,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 13,
+          "title": "\"InvalidParameters\":{\"Timeout\":[\"The field Timeout must be between 10 and 1200.\"]}",
+          "source": "https://github.com/ConvertAPI/convertapi-library-java/issues/13",
+          "opened": "2020-12-09",
+          "comments": 1,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 386936443,
+      "repo": "BobLd/PublayNet-maskrcnn-mlnet",
+      "url": "https://github.com/BobLd/PublayNet-maskrcnn-mlnet",
+      "created_at": "2021-07-17",
+      "stars": 16,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 1,
+      "leads": []
+    },
+    {
+      "id": 60787328,
+      "repo": "kmonkeyhead/MORT",
+      "url": "https://github.com/kmonkeyhead/MORT",
+      "created_at": "2016-06-09",
+      "stars": 1877,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 18,
+      "leads": [
+        {
+          "number": 18,
+          "title": "Request to Add EasyOCR to MORT",
+          "source": "https://github.com/kmonkeyhead/MORT/issues/18",
+          "opened": "2023-10-07",
+          "comments": 3,
+          "signals": [
+            "图像质量"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 569120029,
+      "repo": "farimarwat/Document-Scanner",
+      "url": "https://github.com/farimarwat/Document-Scanner",
+      "created_at": "2022-11-22",
+      "stars": 21,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 319846460,
+      "repo": "Mathpix/mpx-cli",
+      "url": "https://github.com/Mathpix/mpx-cli",
+      "created_at": "2020-12-09",
+      "stars": 122,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 2,
+      "leads": []
+    },
+    {
+      "id": 389051866,
+      "repo": "GXYM/TextBPN",
+      "url": "https://github.com/GXYM/TextBPN",
+      "created_at": "2021-07-24",
+      "stars": 118,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 4,
+      "leads": []
+    },
+    {
+      "id": 135119136,
+      "repo": "Sanster/text_renderer",
+      "url": "https://github.com/Sanster/text_renderer",
+      "created_at": "2018-05-28",
+      "stars": 1460,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 38,
+      "leads": []
+    },
+    {
+      "id": 122965643,
+      "repo": "NeutrinosPlatform/cordova-plugin-document-scanner",
+      "url": "https://github.com/NeutrinosPlatform/cordova-plugin-document-scanner",
+      "created_at": "2018-02-26",
+      "stars": 86,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 39,
+      "leads": [
+        {
+          "number": 8,
+          "title": "Android Crash - 64 bit architecture missing",
+          "source": "https://github.com/NeutrinosPlatform/cordova-plugin-document-scanner/issues/8",
+          "opened": "2018-05-08",
+          "comments": 29,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 47,
+          "title": "App crash on Android - trying to draw too large",
+          "source": "https://github.com/NeutrinosPlatform/cordova-plugin-document-scanner/issues/47",
+          "opened": "2019-03-08",
+          "comments": 20,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 865172760,
+      "repo": "Ap6pack/PDF-Search-Plus",
+      "url": "https://github.com/Ap6pack/PDF-Search-Plus",
+      "created_at": "2024-09-30",
+      "stars": 5,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 719471736,
+      "repo": "OKC13/General-Documents-Layout-parser",
+      "url": "https://github.com/OKC13/General-Documents-Layout-parser",
+      "created_at": "2023-11-16",
+      "stars": 47,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 331918414,
+      "repo": "Sniper970119/dianping_spider",
+      "url": "https://github.com/Sniper970119/dianping_spider",
+      "created_at": "2021-01-22",
+      "stars": 1344,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 34,
+      "leads": []
+    },
+    {
+      "id": 36649895,
+      "repo": "doo/scanbot-sdk-example-android",
+      "url": "https://github.com/doo/scanbot-sdk-example-android",
+      "created_at": "2015-06-01",
+      "stars": 115,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 11,
+      "leads": [
+        {
+          "number": 21,
+          "title": "Build fails with duplicate entry: javax/inject/Inject.class",
+          "source": "https://github.com/doo/scanbot-sdk-example-android/issues/21",
+          "opened": "2016-12-28",
+          "comments": 7,
+          "signals": [
+            "端侧",
+            "失败"
+          ],
+          "triage_score": 5
+        },
+        {
+          "number": 15,
+          "title": "Crash on system start when license is invalid.",
+          "source": "https://github.com/doo/scanbot-sdk-example-android/issues/15",
+          "opened": "2016-07-18",
+          "comments": 3,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 911203011,
+      "repo": "DioCrafts/ai-book-summarizer",
+      "url": "https://github.com/DioCrafts/ai-book-summarizer",
+      "created_at": "2025-01-02",
+      "stars": 32,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 35877707,
+      "repo": "yestinsong/Text-Detection",
+      "url": "https://github.com/yestinsong/Text-Detection",
+      "created_at": "2015-05-19",
+      "stars": 108,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 0,
+      "leads": []
+    },
+    {
+      "id": 807452801,
+      "repo": "openrecall/openrecall",
+      "url": "https://github.com/openrecall/openrecall",
+      "created_at": "2024-05-29",
+      "stars": 2997,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 30,
+      "leads": [
+        {
+          "number": 54,
+          "title": "min. hardware requirements",
+          "source": "https://github.com/openrecall/openrecall/issues/54",
+          "opened": "2024-06-14",
+          "comments": 1,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 62,
+          "title": "Unable to install on M2 MacBook Air",
+          "source": "https://github.com/openrecall/openrecall/issues/62",
+          "opened": "2024-06-25",
+          "comments": 1,
+          "signals": [
+            "端侧"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 302617942,
+      "repo": "zynkware/Document-Scanning-Android-SDK",
+      "url": "https://github.com/zynkware/Document-Scanning-Android-SDK",
+      "created_at": "2020-10-09",
+      "stars": 220,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 6,
+      "leads": [
+        {
+          "number": 5,
+          "title": "Crashes in samsung devices",
+          "source": "https://github.com/zynkware/Document-Scanning-Android-SDK/issues/5",
+          "opened": "2022-02-02",
+          "comments": 1,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 280668447,
+      "repo": "anisha2102/docvqa",
+      "url": "https://github.com/anisha2102/docvqa",
+      "created_at": "2020-07-18",
+      "stars": 131,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 11,
+      "leads": [
+        {
+          "number": 8,
+          "title": "question about performance in DocAVQ",
+          "source": "https://github.com/anisha2102/docvqa/issues/8",
+          "opened": "2021-03-12",
+          "comments": 4,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 7,
+          "title": "Question in blogpost",
+          "source": "https://github.com/anisha2102/docvqa/issues/7",
+          "opened": "2021-03-02",
+          "comments": 6,
+          "signals": [
+            "版面"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 879555710,
+      "repo": "huseinzol05/dynamic-batch-RAG-pipeline",
+      "url": "https://github.com/huseinzol05/dynamic-batch-RAG-pipeline",
+      "created_at": "2024-10-28",
+      "stars": 14,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 1,
+      "leads": []
+    },
+    {
+      "id": 66786754,
+      "repo": "jlsutherland/doc2text",
+      "url": "https://github.com/jlsutherland/doc2text",
+      "created_at": "2016-08-28",
+      "stars": 1277,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 9,
+      "leads": [
+        {
+          "number": 9,
+          "title": "Does not work on python3",
+          "source": "https://github.com/jlsutherland/doc2text/issues/9",
+          "opened": "2016-08-31",
+          "comments": 2,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 30,
+          "title": "AttributeError: 'Page' object has no attribute 'image' ISSUE",
+          "source": "https://github.com/jlsutherland/doc2text/issues/30",
+          "opened": "2017-12-04",
+          "comments": 1,
+          "signals": [
+            "图像质量"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 627512878,
+      "repo": "puffinsoft/jscanify",
+      "url": "https://github.com/puffinsoft/jscanify",
+      "created_at": "2023-04-13",
+      "stars": 1798,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 25,
+      "leads": [
+        {
+          "number": 5,
+          "title": "Bug: constructor does not work in browser environment",
+          "source": "https://github.com/puffinsoft/jscanify/issues/5",
+          "opened": "2023-05-12",
+          "comments": 6,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 9,
+          "title": "Does not work inside vue.js or nuxt project",
+          "source": "https://github.com/puffinsoft/jscanify/issues/9",
+          "opened": "2023-06-20",
+          "comments": 6,
+          "signals": [
+            "失败"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 154698834,
+      "repo": "masyagin1998/robin",
+      "url": "https://github.com/masyagin1998/robin",
+      "created_at": "2018-10-25",
+      "stars": 183,
+      "archived": false,
+      "category": "PDF 文档",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 9,
+      "leads": [
+        {
+          "number": 3,
+          "title": "Traing strategy",
+          "source": "https://github.com/masyagin1998/robin/issues/3",
+          "opened": "2019-05-15",
+          "comments": 12,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        },
+        {
+          "number": 5,
+          "title": "Achieving Speed and Accuracy ",
+          "source": "https://github.com/masyagin1998/robin/issues/5",
+          "opened": "2019-07-06",
+          "comments": 2,
+          "signals": [
+            "图像质量"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 174074825,
+      "repo": "MichaelHL-ai/tensorflow_PSENet",
+      "url": "https://github.com/MichaelHL-ai/tensorflow_PSENet",
+      "created_at": "2019-03-06",
+      "stars": 483,
+      "archived": false,
+      "category": "文字检测",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 40,
+      "leads": [
+        {
+          "number": 6,
+          "title": "it is seem too slowly of training speed?",
+          "source": "https://github.com/MichaelHL-ai/tensorflow_PSENet/issues/6",
+          "opened": "2019-03-28",
+          "comments": 2,
+          "signals": [
+            "资源"
+          ],
+          "triage_score": 3
+        }
+      ]
+    },
+    {
+      "id": 15534164,
+      "repo": "antimatter15/ocrad.js",
+      "url": "https://github.com/antimatter15/ocrad.js",
+      "created_at": "2013-12-30",
+      "stars": 3512,
+      "archived": false,
+      "category": "OCR",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 17,
+      "leads": [
+        {
+          "number": 6,
+          "title": "Optimal font for Base64",
+          "source": "https://github.com/antimatter15/ocrad.js/issues/6",
+          "opened": "2014-03-10",
+          "comments": 2,
+          "signals": [
+            "图像质量"
+          ],
+          "triage_score": 2
+        }
+      ]
+    },
+    {
+      "id": 392749319,
+      "repo": "criistian14/flutter_document_scanner",
+      "url": "https://github.com/criistian14/flutter_document_scanner",
+      "created_at": "2021-08-04",
+      "stars": 48,
+      "archived": false,
+      "category": "扫描",
+      "issues_enabled": true,
+      "issue_read": "ok",
+      "historical_issues_examined": 4,
+      "leads": []
+    }
+  ]
+}
